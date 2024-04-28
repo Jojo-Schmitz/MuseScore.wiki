@@ -22,9 +22,9 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
 
 * The procedure is shown for Windows 10 and takes only a few minutes. Other O/S installations are similar.
 
-* Navigate to the GitHub Musescore repository [Jojo-Schmitz/MuseScore](https://github.com/Jojo-Schmitz/MuseScore) and **login** to GitHub.
+* Navigate to the GitHub Musescore repository [Jojo-Schmitz/MuseScore](https://github.com/Jojo-Schmitz/MuseScore) (well, you're here already) and **login** to GitHub.
 
-* Click on [**Actions**](https://github.com/Jojo-Schmitz/MuseScore/actions) to list All worksflows
+* Click on [**Actions**](https://github.com/Jojo-Schmitz/MuseScore/actions) to list "All worksflows"
     ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/2ce06e36-9e7b-48f4-8675-b0f4c70b272d)
 
 * Choose a **3.x** workflow that has a green tick showing successful completion and that matches your OS.
@@ -73,4 +73,4 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
 * You can make a shortcut on the Windows Start Menu by right-clicking the **.exe** file and then choosing **Pin to Start**
     ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
 
-This page has initialy been written by [@yonah_ag](https://github.com/yonah-ag), and got published on https://sites.google.com/view/musescore-3-evolution/.
+This page had initialy been written by [@yonah_ag](https://github.com/yonah-ag), and got published on https://sites.google.com/view/musescore-3-evolution/.
