@@ -83,8 +83,12 @@ See https://github.com/Jojo-Schmitz/MuseScore/wiki/MuseScore-3-Evolution-Changel
 
 See https://github.com/Jojo-Schmitz/MuseScore/issues
 
-* If you find bugs (esp. regressions vs. Mu3.6.2) please report them there, at https://github.com/Jojo-Schmitz/MuseScore/issues/new/choose.
+* If you find bugs (esp. regressions vs. Mu3.6.2), please report them there, at https://github.com/Jojo-Schmitz/MuseScore/issues/new/choose.
+
 * If there's a feature from Mu4 you're missing in 3.7.0, request them there too, please provide a link to the corresponding PR.
+
+* Bugs in Mu4 should get reported there (at least first), at https://github.com/musescore/MuseScore/issues/new/choose.
+   Same goes for features.
 
 # Pull requests
 
