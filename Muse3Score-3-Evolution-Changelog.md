@@ -1,0 +1,1 @@
+The fully change log is at https://github.com/musescore/MuseScore/compare/3.6.2...Jojo-Schmitz:MuseScore:3.x
