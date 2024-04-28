@@ -62,13 +62,13 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
 * The folder contents will look similar to this:
     ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/e4939d5a-dd60-4631-a616-b847af59ed02)
 
-* Open the bin folder and locate the **MuseScore3.exe** file.
+* Open the **bin** folder and locate the **MuseScore3.exe** file.
     ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/dd63a60e-af06-4621-a90c-4c4e7bb0fb71)
 
 * Double-click the file to run **MuseScore 3 Evolution**
     ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/1a482da5-82bb-4a0c-9052-ae87206d1b64)
 
-* Optional: Rename MuseScore3.exe to distinguish it from MuseScore 3.6.2, for example to **MuseScore 3 Evolution**.
+* Optional: Rename **MuseScore3.exe** to distinguish it from MuseScore 3.6.2, for example to **MuseScore 3 Evolution.exe**.
 
 * You can make a shortcut on the Windows Start Menu by right-clicking the **.exe** file and then choosing **Pin to Start**
     ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
