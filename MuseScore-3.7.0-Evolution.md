@@ -27,7 +27,7 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
 * Click on [**Actions**](https://github.com/Jojo-Schmitz/MuseScore/actions) to list "All worksflows"
     ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/2ce06e36-9e7b-48f4-8675-b0f4c70b272d)
 
-* Choose a **3.x** workflow that has a green tick showing successful completion and that matches your OS.
+* Choose a **3.x** workflow (preferably the top-most one) that has a green tick showing successful completion and that matches your OS.
 
 * Click on the workflow **title** to link to the workflow details page.
     ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/884e403c-b90a-4514-bca0-076121e98d34)
