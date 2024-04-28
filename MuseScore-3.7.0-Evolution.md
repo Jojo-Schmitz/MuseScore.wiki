@@ -73,3 +73,4 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
 * You can make a shortcut on the Windows Start Menu by right-clicking the **.exe** file and then choosing **Pin to Start**
     ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
 
+This page has initialy been written by [@yonah_ag](https://github.com/yonah-ag), and got published on https://sites.google.com/view/musescore-3-evolution/.
