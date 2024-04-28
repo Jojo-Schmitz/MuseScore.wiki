@@ -20,7 +20,7 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
 
 ## Installing Musescore 3.7.0
 
-* The procedure is shown for Windows 10 and takes only a few minutes. Other O/S installations are similar.
+* The procedure is shown for Windows 10 and takes only a few minutes. Other OS installations are similar.
 
 * Navigate to the GitHub Musescore repository [Jojo-Schmitz/MuseScore](https://github.com/Jojo-Schmitz/MuseScore) (well, you're here already) and **login** to GitHub.
 
