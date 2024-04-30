@@ -39,9 +39,9 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 ### Standard Music Font Layout (SMuFL) compatible Fonts.
 
 * SIL Font Licence
-  * Sebastian by Florian Kretlow
+  * Sebastian by Florian Kretlow:
     https://github.com/fkretlow/sebastian/releases
-  * Leipzig (verovio)
+  * Leipzig (verovio):
     https://github.com/rism-digital/verovio/tree/develop/fonts
   * Finale Smufl Fonts:
     https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
@@ -57,11 +57,11 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - Finale Ash Text
     - Finale Lyrics
     - Finale Jazz Text
-  * GoldenAge
+  * GoldenAge:
   https://github.com/benwiggy/GoldenAge
-  * eNote legato
+  * eNote legato:
   https://github.com/eNote-GmbH/Legato
-  * Ekmelos
+  * Ekmelos:
   http://www.ekmelic-music.org/en/extra/ekmelos.htm
   (should be smufl compliant, but does not work correctly on my system)
  
@@ -73,7 +73,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 * Commercial Fonts
   * Norfonts:
   https://norfonts.ma/en/product-tag/dorico/
-  * November 2. 
+  * November 2:
   https://www.klemm-music.de/notation/november2/en/index.php
   * Music Type Foundry.
     Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at&nbsp;$1.
