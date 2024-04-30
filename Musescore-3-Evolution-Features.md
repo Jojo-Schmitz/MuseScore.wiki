@@ -10,35 +10,28 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   Known restrictions:
   - Anything new in Mu4 (and not backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats) and may cause issues.
   - Parts are ignored, you'd need to generate them again.
-  - You'll see an "error" message like this:
-
-    ![Screenshot 2024-04-30 165213](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)
+  - You'll see an "error" message like this:<br>
+    ![Screenshot 2024-04-30 165213](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)<br>
     This isn't really an error, so just hit "Ignore" (see also issue [#173](../issues/173).
   - Saving a score online should work, but apparently it doesn't for everyone, see issue [#261](../issue/261), as a workaround use MuseScore 3.6.2 to do the upload.
 
-
 ## Using external SMuFL fonts
-
 
 ### How to use custom Scorefonts
   (Instructions taken from [here](https://github.com/Jojo-Schmitz/MuseScore/pull/82#issuecomment-1457911746))
-
   - Create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFont, etc.
   - Check Edit > Preferences > Folders if path to ScoreFonts is correct (a space in the name causes problems in Linux)
   - Get a SMuFL compatible font (e.g. Leipzig, Sebastian, Legato, etc.)
-  - Create a directory for each font with its name, e.g.:
-
+  - Create a directory for each font with its name, e.g.:<br>
     ├── legato<br>
     │   ├── Legato.otf<br>
-    │   └── metadata.json
-
+    │   └── metadata.json</br>
   - You need the font (.otf or .ttf) and a .json file. Rename the .json file to "metadata.json".
   - Restart MuseScore. 
   - You should be able to select the newly installed font via Format/Style/Score/Musical Symbols Font.
   - If there is no txt font available, you can always choose the text font from another package
   - If there are spaces in the font name (e.g; Golden Age), remove them as this does not work under Linux.
-    e.g.:
-
+    e.g.:<br>
     ├── goldenage<br>
     │   ├── GoldenAge.otf<br>
     │   └── metadata.json
@@ -46,13 +39,10 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 ### Standard Music Font Layout (SMuFL) compatible Fonts.
 
 * SIL Font Licence
-
   * Sebastian by Florian Kretlow
     https://github.com/fkretlow/sebastian/releases
-
   * Leipzig (verovio)
     https://github.com/rism-digital/verovio/tree/develop/fonts
-
   * Finale Smufl Fonts:
     https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
     - Finale Maestro 
@@ -83,21 +73,18 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 * Commercial Fonts
   * Norfonts:
   https://norfonts.ma/en/product-tag/dorico/
-
   * November 2. 
   https://www.klemm-music.de/notation/november2/en/index.php
-
   * Music Type Foundry.
-  Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at $1.
-	- MTF Arnold
-	- MTF Beethoven
-	- MTF Cadence
-	- MTF Haydn
-	- MTF Scorlatti
-
+    Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at $1.
+    - MTF Arnold
+    - MTF Beethoven
+    - MTF Cadence
+    - MTF Haydn
+    - MTF Scorlatti
   * Also sold LS Iris by Luis Salgueiro.	
-  But the business closed down.
-  It seems the fonts cannot be obtained anymore.
+    But the business closed down.
+    It seems the fonts cannot be obtained anymore.
 
 * Copyrighted
   * AloisenU and AloisenGrooveU
