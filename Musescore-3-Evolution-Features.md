@@ -12,7 +12,9 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - Parts are ignored, you'd need to generate them again.
 
   You'll see and "error" message like this:
+
   ![Screenshot 2024-04-30 165213](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)
+
   Just hit "Ignore".
 
 # Using external SMuFL fonts
