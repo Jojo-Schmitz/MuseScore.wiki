@@ -1,6 +1,6 @@
 # About MuseScore 3.7.0 (a.k.a. MuseScore 3 Evolution)
 
-The last official release of MuseScore 3 was 3.6.2 and this is still available for download from MuseScore's website. MuseScore 4 was released in December 2022 and is being continually developed. Some users still do not feel ready to migrate to MuseScore 4, mainly because of missing features which are important for their work. And some users simply can't Mu4, due to older Hardware and/or Operating Systems which Mu4 doesn't support any longer.
+The last official release of MuseScore 3 was 3.6.2 and this is still available for download from MuseScore's website. MuseScore 4 was released in December 2022 and is being continually developed. Some users still do not feel ready to migrate to MuseScore 4, mainly because of missing features which are important for their work, see https://musescore.org/en/node/334701. And some users simply can't Mu4, due to older Hardware and/or Operating Systems which Mu4 doesn't support any longer.
 
 Enter MuseScore 3.7.0. This is an on-going, unofficial development of 3.6.2 containing bug fixes and enhancements, including some features back-ported from MuseScore 4. The development of MS3.7.0 is hosted here on GitHub and is largely the work of Joachim 'Jojo' Schmitz, a well known contributor to many aspects of the MuseScore project, and it remains fully open source so that other developers can make contributions.
 
