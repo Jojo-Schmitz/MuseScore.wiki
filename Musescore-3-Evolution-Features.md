@@ -76,15 +76,13 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   * November 2. 
   https://www.klemm-music.de/notation/november2/en/index.php
   * Music Type Foundry.
-    Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at $1.
+    Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at<&nbsp>$1.
     - MTF Arnold
     - MTF Beethoven
     - MTF Cadence
     - MTF Haydn
     - MTF Scorlatti
-  * Also sold LS Iris by Luis Salgueiro.	
-    But the business closed down.
-    It seems the fonts cannot be obtained anymore.
+  * Also sold LS Iris by Luis Salgueiro. But the business closed down. It seems the fonts cannot be obtained anymore.
 
 * Copyrighted
   * AloisenU and AloisenGrooveU
