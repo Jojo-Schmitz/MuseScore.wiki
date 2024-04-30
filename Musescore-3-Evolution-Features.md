@@ -1,14 +1,14 @@
 This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet) have.
 
-* Reading/importing Mu4 scores
+# Reading/importing Mu4 scores
   As of today (30 May 2024) including all style settings (which have a counterpart in Mu3)
   Restrictions:
   - Anything new in Mu4 (and not backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats) and may cause issues.
   - Parts are ignored, you'd need to generate them again.
 
-* Using external SMuFL fonts
+# Using external SMuFL fonts
 
-** Howto use custom Scorefonts
+## Howto use custom Scorefonts
 
   - create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFonts ..
   - check Edit/.Preferences/Folders if path to ScoreFonts is correct (a space in name gives problems in Linux)
@@ -27,10 +27,9 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   │   ├── GoldenAge.otf
   │   └── metadata.json
 
-**Standard Music Font Layout (SMuFL) compatible Fonts.**
+## Standard Music Font Layout (SMuFL) compatible Fonts.
 
-**SIL Font Licence**
-
+### SIL Font Licence
 Sebastian by Florian Kretlow
 https://github.com/fkretlow/sebastian/releases
 
@@ -62,13 +61,13 @@ Ekmelos
 http://www.ekmelic-music.org/en/extra/ekmelos.htm
 (should be smufl compliant, but does not work correctly on my system)
  
-**Free (unknown licence)**
+### Free (unknown licence)
 
 Cap1800 
 remapped by Nor Eddine Bahha (Norfonts)
 download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
 
-**Commercial Fonts**
+### Commercial Fonts
 
 Norfonts:
 https://norfonts.ma/en/product-tag/dorico/
@@ -87,7 +86,7 @@ Also sold LS Iris by Luis Salgueiro
 But the business closed down.
 It seems the fonts cannot be obtained anymore.
 
-**Copyrighted:**
+### Copyrighted:
 
 AloisenU and AloisenGrooveU
 Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no JSON file provided.
