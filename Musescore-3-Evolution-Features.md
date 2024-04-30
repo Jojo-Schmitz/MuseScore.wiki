@@ -105,5 +105,11 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - [aloisenu_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10918441/aloisenu_json.zip)
     - [AloisenGrooveU_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10932162/AloisenGrooveU_json.zip)
 
+# [Tab Layout] Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff and [Make use of Capo Text in tab/linked tab scores.](https://github.com/Jojo-Schmitz/MuseScore/pull/403/commits/f86046d456f57107eabace31dafa9bbf7d91e855) 
+
+@[worldwideweary](https://github.com/worldwideweary/MuseScore/commits?author=worldwideweary)
+worldwideweary committed 3 weeks ago (still pending though)
+  See [#430](https://github.com/Jojo-Schmitz/MuseScore/pull/403)
+
 # Albums (still pending though)
   See [#79](https://github.com/Jojo-Schmitz/MuseScore/pull/79)
