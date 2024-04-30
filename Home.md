@@ -4,7 +4,7 @@
 * [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution)
 * [MuseScore 3 Evolution Changelog](MuseScore-3-Evolution-Changelog)
 * [Issues](../issues)
-  * If you find bugs (esp. regressions vs. Mu3.6.2), please report them at https://github.com/Jojo-Schmitz/MuseScore/issues/new/choose.
+  * If you find bugs (esp. regressions vs. Mu3.6.2), please report them [here](../issues/new/choose).
 
   * If there's a feature or bug fix from Mu4 you're missing in 3.7.0, request them there too, please provide a link to the corresponding PR.
 
