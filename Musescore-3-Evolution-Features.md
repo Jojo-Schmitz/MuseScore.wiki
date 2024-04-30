@@ -15,8 +15,8 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - get a Smufl compatible font (e.g. Leipzig, Sebastian, legato, ...)
   - make a directory for each font with it's name, e.g.:
 
-  ├── legato
-  │   ├── Legato.otf
+  ├── legato<br>
+  │   ├── Legato.otf<br>
   │   └── metadata.json
 
   You need the font (otf or ttf) and a json file. Rename the json file to "metadata.json"
@@ -25,8 +25,9 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   If there is no txt font available, you can always choose the text font from another package
   If there are spaces in the font name (e.g; Golden Age), remove them as this does not work under Linux.
   e.g.
-  ├── goldenage
-  │   ├── GoldenAge.otf
+
+  ├── goldenage<br>
+  │   ├── GoldenAge.otf<br>
   │   └── metadata.json
 
 ## Standard Music Font Layout (SMuFL) compatible Fonts.
