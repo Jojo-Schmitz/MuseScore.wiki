@@ -88,9 +88,9 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 	- MTF Haydn
 	- MTF Scorlatti
 
-    Also sold LS Iris by Luis Salgueiro	
-    But the business closed down.
-    It seems the fonts cannot be obtained anymore.
+  * Also sold LS Iris by Luis Salgueiro	
+  But the business closed down.
+  It seems the fonts cannot be obtained anymore.
 
 * Copyrighted:
 
