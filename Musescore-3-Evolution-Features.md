@@ -41,7 +41,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 * SIL Font Licence
   * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
-    (see issue [#405](../issue/405))
+    (See issue [#405](../issue/405))
   * Sebastian by Florian Kretlow:
     https://github.com/fkretlow/sebastian/releases
   * Leipzig (verovio):
