@@ -10,10 +10,13 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   Known restrictions:
   - Anything new in Mu4 (and not backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats) and may cause issues.
   - Parts are ignored, you'd need to generate them again.
+  - You'll see an "error" message like this:
 
-  You'll see and "error" message like this:
+    ![Screenshot 2024-04-30 165213](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)
 
-  ![Screenshot 2024-04-30 165213](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)
+    (see also issue [#173](../issues/173)
+
+  - Saving a score online should work, but apparently it doesn't for everyone, see issue [#261](../issue/261), as a workaround use MuseScore 3.6.2 to do the upload.
 
   Just hit "Ignore".
 
