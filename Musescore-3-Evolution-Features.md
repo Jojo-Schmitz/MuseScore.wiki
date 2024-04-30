@@ -10,10 +10,10 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 
 ** Howto use custom Scorefonts.**
 
-  -create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFonts ..
-  -check Edit/.Preferences/Folders if path to ScoreFonts is correct (a space in name gives problems in Linux)
-  -get a Smufl compatible font (e.g. Leipzig, Sebastian, legato, ...)
-  -make a directory for each font with it's name, e.g.:
+  - create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFonts ..
+  - check Edit/.Preferences/Folders if path to ScoreFonts is correct (a space in name gives problems in Linux)
+  - get a Smufl compatible font (e.g. Leipzig, Sebastian, legato, ...)
+  - make a directory for each font with it's name, e.g.:
   ├── legato
   │   ├── Legato.otf
   │   └── metadata.json
