@@ -1,10 +1,10 @@
 This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet) have.
 
-# Option to disable mouse-based note entry
+## Option to disable mouse-based note entry
   To be found in the Advanced preferences.
   Also a keyboard shortcut to toggle.
 
-# Reading/importing Mu4 scores
+## Reading/importing Mu4 scores
   As of today (30 May 2024) including all style settings (which have a counterpart in Mu3).
 
   Known restrictions:
@@ -19,10 +19,10 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - Saving a score online should work, but apparently it doesn't for everyone, see issue [#261](../issue/261), as a workaround use MuseScore 3.6.2 to do the upload.
 
 
-# Using external SMuFL fonts
+## Using external SMuFL fonts
 
 
-## How to use custom Scorefonts
+### How to use custom Scorefonts
   (Instructions taken from [here](https://github.com/Jojo-Schmitz/MuseScore/pull/82#issuecomment-1457911746))
 
   - Create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFont, etc.
@@ -45,7 +45,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     │   ├── GoldenAge.otf<br>
     │   └── metadata.json
 
-## Standard Music Font Layout (SMuFL) compatible Fonts.
+### Standard Music Font Layout (SMuFL) compatible Fonts.
 
 * SIL Font Licence
 
@@ -117,10 +117,10 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - [aloisenu_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10918441/aloisenu_json.zip)
     - [AloisenGrooveU_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10932162/AloisenGrooveU_json.zip)
 
-# Tab Layout improvements 
+## Tab Layout improvements 
   - Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff
   - Make use of Capo Text in tab/linked tab scores.
   Still pending though, see [#430](https://github.com/Jojo-Schmitz/MuseScore/pull/403)
 
-# Albums
+## Albums
   Still pending though, see [#79](https://github.com/Jojo-Schmitz/MuseScore/pull/79)
