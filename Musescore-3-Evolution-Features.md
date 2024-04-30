@@ -69,25 +69,20 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - Finale Ash Text
     - Finale Lyrics
     - Finale Jazz Text
-
   * GoldenAge
   https://github.com/benwiggy/GoldenAge
-
   * eNote legato
   https://github.com/eNote-GmbH/Legato
-
   * Ekmelos
   http://www.ekmelic-music.org/en/extra/ekmelos.htm
   (should be smufl compliant, but does not work correctly on my system)
  
 * Free (unknown licence)
-
   * Cap1800 
   remapped by Nor Eddine Bahha (Norfonts)
   download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
 
 * Commercial Fonts
-
   * Norfonts:
   https://norfonts.ma/en/product-tag/dorico/
 
@@ -106,8 +101,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   But the business closed down.
   It seems the fonts cannot be obtained anymore.
 
-* Copyrighted:
-
+* Copyrighted
   * AloisenU and AloisenGrooveU
   Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no .json file os provided.
   A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it does not work.
