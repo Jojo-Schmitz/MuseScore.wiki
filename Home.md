@@ -1,4 +1,4 @@
-#Welcome to the MuseScore 3 Evolution Wiki!
+# Welcome to the MuseScore 3 Evolution Wiki!
 
 # About MuseScore 3.7.0 (a.k.a. MuseScore 3 Evolution)
 
