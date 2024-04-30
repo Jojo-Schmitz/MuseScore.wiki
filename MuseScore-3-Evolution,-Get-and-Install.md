@@ -18,8 +18,8 @@
 
 * Navigate to the GitHub Musescore repository [Jojo-Schmitz/MuseScore](../../) (well, you're here already) and **login** to GitHub.
 
-* Click on [**Actions**](../../actions) to list "All worksflows"
-  ![image](../../assets/1786669/2ce06e36-9e7b-48f4-8675-b0f4c70b272d)
+* Click on [**Actions**](../actions) to list "All worksflows"
+  ![image](../assets/1786669/2ce06e36-9e7b-48f4-8675-b0f4c70b272d)
 
 * Choose a **3.x** workflow (preferably the top-most one) that has a green tick showing successful completion and that matches your OS.
 
