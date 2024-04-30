@@ -86,16 +86,17 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 	- MTF Cadence
 	- MTF Haydn
 	- MTF Scorlatti
+
   Also sold LS Iris by Luis Salgueiro	
   But the business closed down.
   It seems the fonts cannot be obtained anymore.
 
-### Copyrighted:
+* Copyrighted:
 
-AloisenU and AloisenGrooveU
-Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no JSON file provided.
-A json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => does not work
-Try the attached ones
+  * AloisenU and AloisenGrooveU
+  Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no JSON file provided.
+  A json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => does not work
+  Try the attached ones
 
-[aloisenu_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10918441/aloisenu_json.zip)
-[AloisenGrooveU_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10932162/AloisenGrooveU_json.zip)
+    - [aloisenu_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10918441/aloisenu_json.zip)
+    - [AloisenGrooveU_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10932162/AloisenGrooveU_json.zip)
