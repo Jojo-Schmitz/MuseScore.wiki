@@ -6,13 +6,13 @@ Enter MuseScore 3.7.0. This is an on-going, unofficial development of 3.6.2 cont
 
 Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without any problems. Mu3.7.0 and Mu3.6.2 do share their settings.
 
-* [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution,-Get-and-Install)
+## [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution,-Get-and-Install)
 
-* [MuseScore 3 Evolution Features](Musescore-3-Evolution-Features)
+## [MuseScore 3 Evolution Features](Musescore-3-Evolution-Features)
 
-* [MuseScore 3 Evolution Changelog](MuseScore-3-Evolution-Changelog)
+## [MuseScore 3 Evolution Changelog](MuseScore-3-Evolution-Changelog)
 
-* [Issues](../issues)
+## [Issues](../issues)
   * If you find bugs (esp. regressions vs. Mu3.6.2), please report them [here](../issues/new/choose).
 
   * If there's a feature or bug fix from Mu4 you're missing in 3.7.0, request them there too, please provide a link to the corresponding PR.
@@ -20,6 +20,6 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
   * Bugs and missing feature in Mu4 need to get reported upstream (at least there **first**), at https://github.com/musescore/MuseScore/issues/new/choose.
   Once that's done, it could also get reported/requested here, with an appropropriate link.
 
-* [Pull requests](../pulls)
+## [Pull requests](../pulls)
 
   If you'd like to supply fixes or features, do it there.
