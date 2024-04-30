@@ -6,7 +6,7 @@ Enter MuseScore 3.7.0. This is an on-going, unofficial development of 3.6.2 cont
 
 Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without any problems. Mu3.7.0 and Mu3.6.2 do share their settings.
 
-* [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution)
+* [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution,-Get-and-Install)
 
 * [MuseScore 3 Evolution Features](Musescore-3-Evolution-Features)
 
