@@ -1,3 +1,5 @@
+#Welcome to the MuseScore 3 Evolution Wiki!
+
 # About MuseScore 3.7.0 (a.k.a. MuseScore 3 Evolution)
 
 The last official release of MuseScore 3 was 3.6.2 and this is still available for download from MuseScore's website. MuseScore 4 was released in December 2022 and is being continually developed. Some users still do not feel ready to migrate to MuseScore 4, often because of [missing features](https://musescore.org/en/node/334701) which are important for their work, or because they dislike the new UI. And some users simply can't Mu4, due to older Hardware and/or Operating Systems which Mu4 doesn't support any longer (e.g. Windows 7 and 8.1).
