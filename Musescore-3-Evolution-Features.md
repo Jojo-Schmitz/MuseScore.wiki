@@ -32,15 +32,15 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 
 ## Standard Music Font Layout (SMuFL) compatible Fonts.
 
-### SIL Font Licence
+* SIL Font Licence
 
-* Sebastian by Florian Kretlow
-  https://github.com/fkretlow/sebastian/releases
+  * Sebastian by Florian Kretlow
+    https://github.com/fkretlow/sebastian/releases
 
-* Leipzig (verovio)
-  https://github.com/rism-digital/verovio/tree/develop/fonts
+  * Leipzig (verovio)
+    https://github.com/rism-digital/verovio/tree/develop/fonts
 
-* Finale Smufl Fonts: 
+  * Finale Smufl Fonts: 
     - Finale Maestro 
     - Finale Broadway
     - Finale Ash
@@ -55,40 +55,40 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - Finale Jazz Text
   https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
 
-* GoldenAge
+  * GoldenAge
   https://github.com/benwiggy/GoldenAge
 
-* eNote legato
+  * eNote legato
   https://github.com/eNote-GmbH/Legato
 
-* Ekmelos
+  * Ekmelos
   http://www.ekmelic-music.org/en/extra/ekmelos.htm
   (should be smufl compliant, but does not work correctly on my system)
  
-### Free (unknown licence)
+* Free (unknown licence)
 
-Cap1800 
-remapped by Nor Eddine Bahha (Norfonts)
-download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
+  * Cap1800 
+  remapped by Nor Eddine Bahha (Norfonts)
+  download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
 
-### Commercial Fonts
+* Commercial Fonts
 
-Norfonts:
-https://norfonts.ma/en/product-tag/dorico/
+  * Norfonts:
+  https://norfonts.ma/en/product-tag/dorico/
 
-November 2. 
-https://www.klemm-music.de/notation/november2/en/index.php
+  * November 2. 
+  https://www.klemm-music.de/notation/november2/en/index.php
 
-Music Type Foundry.
-Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at $1.
-	MTF Arnold
-	MTF Beethoven
-	MTF Cadence
-	MTF Haydn
-	MTF Scorlatti
-Also sold LS Iris by Luis Salgueiro	
-But the business closed down.
-It seems the fonts cannot be obtained anymore.
+  * Music Type Foundry.
+  Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at $1.
+	- MTF Arnold
+	- MTF Beethoven
+	- MTF Cadence
+	- MTF Haydn
+	- MTF Scorlatti
+  Also sold LS Iris by Luis Salgueiro	
+  But the business closed down.
+  It seems the fonts cannot be obtained anymore.
 
 ### Copyrighted:
 
