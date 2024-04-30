@@ -8,7 +8,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   As of today (30 May 2024) including all style settings (which have a counterpart in Mu3).
 
   Known restrictions:
-  - Anything new in Mu4 (and not backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats) and may cause issues.
+  - Anything new in Mu4 (and not backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats, new style setings, etc.) and may cause issues.
   - Parts are ignored, you'd need to generate them again.
   - You'll see an "error" message like this:<br>
     ![Screenshot 2024-04-30 165213](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)<br>
