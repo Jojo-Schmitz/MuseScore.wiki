@@ -4,8 +4,8 @@
 
 * A computer meeting the specification for running 3.6.2. (See [Musescore 3 Installation Guide](https://musescore.org/en/handbook/3/installation))
 
-* An OS which can extract .zip archives and .7z archives.
- -- or ---
+* An OS which can extract .zip archives and .7z archives<bt>
+ -- or --<br>
  7-Zip File Manager (free, open-source software available from [7-Zip](https://www.7-zip.org/))
 
 * A GitHub account for downloading Musescore 3.7.0 artifacts. (A free account is sufficient).
@@ -40,7 +40,7 @@
   ![image](../assets/1786669/bece3ae0-1682-4740-87c0-54be2c6cefe9)
 
 * Download the package to the Downloads folder on your computer.
-  ![image](../../assets/1786669/94d2614c-a115-43fb-a665-512faf38c6f6)
+  ![image](../assets/1786669/94d2614c-a115-43fb-a665-512faf38c6f6)
 
 * Extract the **.zip** file to produce a **.7z** file
   ![image](../assets/1786669/ad590b0e-878e-4bd4-bfb1-b15bc46e20cd)
