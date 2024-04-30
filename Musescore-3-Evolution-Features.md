@@ -20,7 +20,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 # Using external SMuFL fonts
 
 
-## Howto use custom Scorefonts (taken from [here](https://github.com/Jojo-Schmitz/MuseScore/pull/82#issuecomment-1457911746))
+## How to use custom Scorefonts (taken from [here](https://github.com/Jojo-Schmitz/MuseScore/pull/82#issuecomment-1457911746))
 
   - Create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFonts ...
   - Check Edit/.Preferences/Folders if path to ScoreFonts is correct (a space in name gives problems in Linux)
