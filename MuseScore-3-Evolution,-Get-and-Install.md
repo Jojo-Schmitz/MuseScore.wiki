@@ -1,4 +1,4 @@
-# How to get and install MuseScire 3 Evolution
+# How to get and install MuseScore 3 Evolution
 
 ## Pre-requisites for Installation
 
