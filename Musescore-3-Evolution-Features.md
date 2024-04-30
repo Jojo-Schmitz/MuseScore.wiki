@@ -16,9 +16,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - make a directory for each font with it's name, e.g.:
 
   ├── legato
-
   │   ├── Legato.otf
-
   │   └── metadata.json
 
   You need the font (otf or ttf) and a json file. Rename the json file to "metadata.json"
