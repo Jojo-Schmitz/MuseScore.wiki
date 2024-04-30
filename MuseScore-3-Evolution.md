@@ -74,28 +74,3 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
   ![image](https://github.com/Jojo-Schmitz/MuseScore/assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
 
 This page had initialy been written by [@yonah_ag](https://github.com/yonah-ag), and got published on https://sites.google.com/view/musescore-3-evolution/.
-
-# Features
-
-See https://github.com/Jojo-Schmitz/MuseScore/wiki/MuseScore-3-Evolution-Features
-
-# Changelog
-
-See https://github.com/Jojo-Schmitz/MuseScore/wiki/MuseScore-3-Evolution-Changelog
-
-# Issues
-
-See https://github.com/Jojo-Schmitz/MuseScore/issues
-
-* If you find bugs (esp. regressions vs. Mu3.6.2), please report them at https://github.com/Jojo-Schmitz/MuseScore/issues/new/choose.
-
-* If there's a feature or bug fix from Mu4 you're missing in 3.7.0, request them there too, please provide a link to the corresponding PR.
-
-* Bugs and missing feature in Mu4 need to get reported upstream (at least there **first**), at https://github.com/musescore/MuseScore/issues/new/choose.
-  Once that's done, it could also get reported/requested here, with an appropropriate link.
-
-# Pull requests
-
-See https://github.com/Jojo-Schmitz/MuseScore/pulls
-
-If you'd like to supply fixes or features, do it there.
