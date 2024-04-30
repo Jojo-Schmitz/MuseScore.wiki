@@ -8,7 +8,7 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
 
 ## [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution,-Get-and-Install)
 
-The name "Evolution" was shosen for a reason: this is (sort of) a rolling release, so check for updates often, at least once a week&nbbsp;;-)
+The name "Evolution" was shosen for a reason: this is (sort of) a rolling release, so check for updates often, at least once a week&nbsp;;-)
 
 ## [MuseScore 3 Evolution Features](Musescore-3-Evolution-Features)
 
