@@ -5,7 +5,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   Also a keyboard shortcut to toggle.
 
 ## Reading/importing Mu4 scores
-  __NEW__ As of today (30 May 2024) the Mu4 import includes all style settings (which have a counterpart in Mu3).
+  __NEW:__ As of today (30 May 2024) the Mu4 import includes all style settings (which have a counterpart in Mu3).
 
   Known restrictions:
   - Anything new in Mu4 (and not backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats, new style setings, etc.) and may cause issues.
