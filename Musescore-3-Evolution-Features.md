@@ -1,5 +1,9 @@
 This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet) have.
 
+# Option to disable mouse-based note entry
+  To be found in the Advanced preferences.
+  Also a keyboard shortcut to toggle.
+
 # Reading/importing Mu4 scores
   As of today (30 May 2024) including all style settings (which have a counterpart in Mu3)<br>
   Restrictions:
@@ -100,3 +104,6 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   Try the attached ones
     - [aloisenu_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10918441/aloisenu_json.zip)
     - [AloisenGrooveU_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10932162/AloisenGrooveU_json.zip)
+
+# Albums (still pending though)
+  See #79
