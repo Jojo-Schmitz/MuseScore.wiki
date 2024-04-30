@@ -55,7 +55,8 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   * Leipzig (verovio)
     https://github.com/rism-digital/verovio/tree/develop/fonts
 
-  * Finale Smufl Fonts: 
+  * Finale Smufl Fonts:
+    https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
     - Finale Maestro 
     - Finale Broadway
     - Finale Ash
@@ -68,8 +69,6 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - Finale Ash Text
     - Finale Lyrics
     - Finale Jazz Text
-
-    https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
 
   * GoldenAge
   https://github.com/benwiggy/GoldenAge
