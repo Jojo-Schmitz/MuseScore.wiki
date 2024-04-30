@@ -7,3 +7,94 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - Parts are ignored, you'd need to generate them again.
 
 * Using external SMuFL fonts
+
+**Howto use custom Scorefonts.**
+
+-create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFonts ..
+-check Edit/.Preferences/Folders if path to ScoreFonts is correct (a space in name gives problems in Linux)
+-get a Smufl compatible font (e.g. Leipzig, Sebastian, legato, ...)
+-make a directory for each font with it's name, e.g.:
+├── legato
+│   ├── Legato.otf
+│   └── metadata.json
+You need the font (otf or ttf) and a json file. Rename the json file to "metadata.json"
+Restart MuseScore. 
+You should be able to select the newly installed font via Format/Style/Score/Musical Symbols Font.
+If there is no txt font available, you can always choose the text font from another package
+If there are spaces in the font name (e.g; Golden Age), remove them as this does not work under Linux.
+e.g.
+├── goldenage
+│   ├── GoldenAge.otf
+│   └── metadata.json
+
+
+
+**Standard Music Font Layout (SMuFL) compatible Fonts.**
+
+**SIL Font Licence**
+
+Sebastian by Florian Kretlow
+https://github.com/fkretlow/sebastian/releases
+
+Leipzig (verovio)
+https://github.com/rism-digital/verovio/tree/develop/fonts
+
+Finale Smufl Fonts: 
+    Finale Maestro 
+    Finale Broadway
+    Finale Ash
+    Finale Engraver
+    Finale Jazz
+    Finale Legacy
+    Finale Maestro Text
+    Finale Broadway Legacy Text
+    Finale Broadway Text
+    Finale Ash Text
+    Finale Lyrics
+    Finale Jazz Text
+https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
+
+GoldenAge
+https://github.com/benwiggy/GoldenAge
+
+eNote legato
+https://github.com/eNote-GmbH/Legato
+
+Ekmelos
+http://www.ekmelic-music.org/en/extra/ekmelos.htm
+(should be smufl compliant, but does not work correctly on my system)
+ 
+**Free (unknown licence)**
+
+Cap1800 
+remapped by Nor Eddine Bahha (Norfonts)
+download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
+
+**Commercial Fonts**
+
+Norfonts:
+https://norfonts.ma/en/product-tag/dorico/
+
+November 2. 
+https://www.klemm-music.de/notation/november2/en/index.php
+
+Music Type Foundry.
+Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at $1.
+	MTF Arnold
+	MTF Beethoven
+	MTF Cadence
+	MTF Haydn
+	MTF Scorlatti
+Also sold LS Iris by Luis Salgueiro	
+But the business closed down.
+It seems the fonts cannot be obtained anymore.
+
+**Copyrighted:**
+
+AloisenU and AloisenGrooveU
+Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no JSON file provided.
+A json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => does not work
+Try the attached ones
+
+[aloisenu_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10918441/aloisenu_json.zip)
+[AloisenGrooveU_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10932162/AloisenGrooveU_json.zip)
