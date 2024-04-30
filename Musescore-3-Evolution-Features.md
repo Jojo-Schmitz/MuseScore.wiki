@@ -10,10 +10,10 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 
 ## Howto use custom Scorefonts (taken from [here](https://github.com/Jojo-Schmitz/MuseScore/pull/82#issuecomment-1457911746))
 
-  - create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFonts ..
-  - check Edit/.Preferences/Folders if path to ScoreFonts is correct (a space in name gives problems in Linux)
-  - get a Smufl compatible font (e.g. Leipzig, Sebastian, legato, ...)
-  - make a directory for each font with it's name, e.g.:
+  - Create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFonts ...
+  - Check Edit/.Preferences/Folders if path to ScoreFonts is correct (a space in name gives problems in Linux)
+  - Get a Smufl compatible font (e.g. Leipzig, Sebastian, legato, ...)
+  - Make a directory for each font with it's name, e.g.:
 
     ├── legato<br>
     │   ├── Legato.otf<br>
@@ -88,7 +88,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 	- MTF Haydn
 	- MTF Scorlatti
 
-  * Also sold LS Iris by Luis Salgueiro	
+  * Also sold LS Iris by Luis Salgueiro.	
   But the business closed down.
   It seems the fonts cannot be obtained anymore.
 
