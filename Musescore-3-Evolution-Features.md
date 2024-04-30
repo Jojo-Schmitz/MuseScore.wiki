@@ -33,36 +33,37 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 ## Standard Music Font Layout (SMuFL) compatible Fonts.
 
 ### SIL Font Licence
-Sebastian by Florian Kretlow
-https://github.com/fkretlow/sebastian/releases
 
-Leipzig (verovio)
-https://github.com/rism-digital/verovio/tree/develop/fonts
+* Sebastian by Florian Kretlow
+  https://github.com/fkretlow/sebastian/releases
 
-Finale Smufl Fonts: 
-    Finale Maestro 
-    Finale Broadway
-    Finale Ash
-    Finale Engraver
-    Finale Jazz
-    Finale Legacy
-    Finale Maestro Text
-    Finale Broadway Legacy Text
-    Finale Broadway Text
-    Finale Ash Text
-    Finale Lyrics
-    Finale Jazz Text
-https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
+* Leipzig (verovio)
+  https://github.com/rism-digital/verovio/tree/develop/fonts
 
-GoldenAge
-https://github.com/benwiggy/GoldenAge
+* Finale Smufl Fonts: 
+    - Finale Maestro 
+    - Finale Broadway
+    - Finale Ash
+    - Finale Engraver
+    - Finale Jazz
+    - Finale Legacy
+    - Finale Maestro Text
+    - Finale Broadway Legacy Text
+    - Finale Broadway Text
+    - Finale Ash Text
+    - Finale Lyrics
+    - Finale Jazz Text
+  https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
 
-eNote legato
-https://github.com/eNote-GmbH/Legato
+* GoldenAge
+  https://github.com/benwiggy/GoldenAge
 
-Ekmelos
-http://www.ekmelic-music.org/en/extra/ekmelos.htm
-(should be smufl compliant, but does not work correctly on my system)
+* eNote legato
+  https://github.com/eNote-GmbH/Legato
+
+* Ekmelos
+  http://www.ekmelic-music.org/en/extra/ekmelos.htm
+  (should be smufl compliant, but does not work correctly on my system)
  
 ### Free (unknown licence)
 
