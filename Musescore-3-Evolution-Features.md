@@ -5,7 +5,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   Also a keyboard shortcut to toggle.
 
 # Reading/importing Mu4 scores
-  As of today (30 May 2024) including all style settings (which have a counterpart in Mu3)
+  As of today (30 May 2024) including all style settings (which have a counterpart in Mu3).
 
   Known restrictions:
   - Anything new in Mu4 (and not backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats) and may cause issues.
@@ -23,25 +23,25 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 ## How to use custom Scorefonts
   (Instructions taken from [here](https://github.com/Jojo-Schmitz/MuseScore/pull/82#issuecomment-1457911746))
 
-  - Create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFonts ...
-  - Check Edit/.Preferences/Folders if path to ScoreFonts is correct (a space in name gives problems in Linux)
-  - Get a Smufl compatible font (e.g. Leipzig, Sebastian, legato, ...)
-  - Make a directory for each font with it's name, e.g.:
+  - Create new directory 'ScoreFonts', on the same level as Scores, Plugins, SoundFont, etc.
+  - Check Edit > Preferences > Folders if path to ScoreFonts is correct (a space in the name causes problems in Linux)
+  - Get a SMuFL compatible font (e.g. Leipzig, Sebastian, Legato, etc.)
+  - Create a directory for each font with its name, e.g.:
 
     ├── legato<br>
     │   ├── Legato.otf<br>
     │   └── metadata.json
 
-  You need the font (otf or ttf) and a json file. Rename the json file to "metadata.json"
-  Restart MuseScore. 
-  You should be able to select the newly installed font via Format/Style/Score/Musical Symbols Font.
-  If there is no txt font available, you can always choose the text font from another package
-  If there are spaces in the font name (e.g; Golden Age), remove them as this does not work under Linux.
-  e.g.:
+  - You need the font (.otf or .ttf) and a .json file. Rename the .json file to "metadata.json".
+  - Restart MuseScore. 
+  - You should be able to select the newly installed font via Format/Style/Score/Musical Symbols Font.
+  - If there is no txt font available, you can always choose the text font from another package
+  - If there are spaces in the font name (e.g; Golden Age), remove them as this does not work under Linux.
+    e.g.:
 
-  ├── goldenage<br>
-  │   ├── GoldenAge.otf<br>
-  │   └── metadata.json
+    ├── goldenage<br>
+    │   ├── GoldenAge.otf<br>
+    │   └── metadata.json
 
 ## Standard Music Font Layout (SMuFL) compatible Fonts.
 
@@ -108,14 +108,17 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 * Copyrighted:
 
   * AloisenU and AloisenGrooveU
-  Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no JSON file provided.
-  A json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => does not work
-  Try the attached ones
+  Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no .json file os provided.
+  A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it does not work.
+
+  Try the attached ones:
     - [aloisenu_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10918441/aloisenu_json.zip)
     - [AloisenGrooveU_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10932162/AloisenGrooveU_json.zip)
 
-# [Tab Layout] Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff and Make use of Capo Text in tab/linked tab scores.
-   Still pending though, see [#430](https://github.com/Jojo-Schmitz/MuseScore/pull/403)
+# Tab Layout improvements 
+  - Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff
+  - Make use of Capo Text in tab/linked tab scores.
+  Still pending though, see [#430](https://github.com/Jojo-Schmitz/MuseScore/pull/403)
 
 # Albums
   Still pending though, see [#79](https://github.com/Jojo-Schmitz/MuseScore/pull/79)
