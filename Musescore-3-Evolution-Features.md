@@ -69,7 +69,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - Finale Lyrics
     - Finale Jazz Text
 
-  https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
+    https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
 
   * GoldenAge
   https://github.com/benwiggy/GoldenAge
