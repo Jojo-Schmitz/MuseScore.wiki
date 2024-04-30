@@ -20,7 +20,7 @@ The name "Evolution" was chosen for a reason: this is (sort of) a rolling releas
 
   * If you find bugs (esp. regressions vs. Mu3.6.2), please report them [here](../issues/new/choose).
   * If there's a feature or bug fix from Mu4 you're missing in 3.7.0, request them there too, please provide a link to the corresponding PR.
-  * Bugs and missing feature in Mu4 need to get reported upstream (at least there **first**), at https://github.com/musescore/MuseScore/issues/new/choose.
+  * Bugs and missing feature in Mu4 need to get reported upstream (at least there **too** and best first), at https://github.com/musescore/MuseScore/issues/new/choose.
   Once that's done, it could also get reported/requested here, with an appropropriate link.
 
 ## [Pull requests](../pulls)
