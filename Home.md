@@ -11,6 +11,6 @@
   * Bugs and missing feature in Mu4 need to get reported upstream (at least there **first**), at https://github.com/musescore/MuseScore/issues/new/choose.
   Once that's done, it could also get reported/requested here, with an appropropriate link.
 
-# [Pull requests](pulls)
+* [Pull requests](../pulls)
 
   If you'd like to supply fixes or features, do it there.
