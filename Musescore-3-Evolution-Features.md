@@ -14,9 +14,13 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - check Edit/.Preferences/Folders if path to ScoreFonts is correct (a space in name gives problems in Linux)
   - get a Smufl compatible font (e.g. Leipzig, Sebastian, legato, ...)
   - make a directory for each font with it's name, e.g.:
+
   ├── legato
+
   │   ├── Legato.otf
+
   │   └── metadata.json
+
   You need the font (otf or ttf) and a json file. Rename the json file to "metadata.json"
   Restart MuseScore. 
   You should be able to select the newly installed font via Format/Style/Score/Musical Symbols Font.
