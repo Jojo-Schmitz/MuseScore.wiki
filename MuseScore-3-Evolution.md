@@ -75,6 +75,10 @@ Musescore 3.7.0 can be run alongside Mu3.6.2 and Mu4 (and Mu1 and Mu2) without a
 
 This page had initialy been written by [@yonah_ag](https://github.com/yonah-ag), and got published on https://sites.google.com/view/musescore-3-evolution/.
 
+# Features
+
+See https://github.com/Jojo-Schmitz/MuseScore/wiki/MuseScore-3-Evolution-Features
+
 # Changelog
 
 See https://github.com/Jojo-Schmitz/MuseScore/wiki/MuseScore-3-Evolution-Changelog
