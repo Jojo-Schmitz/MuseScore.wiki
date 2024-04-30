@@ -106,4 +106,4 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - [AloisenGrooveU_json.zip](https://github.com/Jojo-Schmitz/MuseScore/files/10932162/AloisenGrooveU_json.zip)
 
 # Albums (still pending though)
-  See #79
+  See [#79](https://github.com/Jojo-Schmitz/MuseScore/pull/79)
