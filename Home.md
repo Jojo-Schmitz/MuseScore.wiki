@@ -1,8 +1,11 @@
 # Welcome to the MuseScore 3 Evolution wiki!
 
-* [MuseScore 3 Evolution Features](Musescore-3-Evolution-Features)
 * [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution)
+
+* [MuseScore 3 Evolution Features](Musescore-3-Evolution-Features)
+
 * [MuseScore 3 Evolution Changelog](MuseScore-3-Evolution-Changelog)
+
 * [Issues](../issues)
   * If you find bugs (esp. regressions vs. Mu3.6.2), please report them [here](../issues/new/choose).
 
