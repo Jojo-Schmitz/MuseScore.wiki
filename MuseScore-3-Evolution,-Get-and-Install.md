@@ -62,7 +62,7 @@
 * Double-click the file to run **MuseScore 3 Evolution**
   ![image](../assets/1786669/1a482da5-82bb-4a0c-9052-ae87206d1b64)
 
-* Optional: Rename **MuseScore3.exe** to distinguish it from MuseScore 3.6.2, for example to **MuseScore 3 Evolution.exe**.
+* Optional: Rename **MuseScore3.exe** to distinguish it from MuseScore 3.6.2, for example to **MuseScore 3 Evolution.exe**, or, to prevent spaces in the name, **MuseScore3Evo.exe**.
 
 * You can make a shortcut on the Windows Start Menu by right-clicking the **.exe** file and then choosing **Pin to Start**
   ![image](../assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
