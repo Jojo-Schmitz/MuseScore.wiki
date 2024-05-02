@@ -8,7 +8,7 @@ Enter MuseScore 3.7.0. This is an on-going, unofficial development of 3.6.2 cont
 
 Musescore 3.7.0 can be run alongside 3.6.2 and Mu4 (and Mu1 and Mu2) without any problems. MuseScore 3.7.0 and 3.6.2 do share their settings though, so a "Revert to factory settings" on one resets the other too.
 
-## [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution,-Get-and-Install)
+## [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution,-Get-and-Install)<a href="#note1" id="note1ref"><sup>1</sup></a>
 
 The name "Evolution" was chosen for a good reason: this is (sort of) a rolling release, so check for updates often, at least once a week&nbsp;;-)
 
@@ -30,4 +30,4 @@ The name "Evolution" was chosen for a good reason: this is (sort of) a rolling r
   If you'd like to supply fixes or features, do it there.
 
 ***
-<a id="note1" href="#note1ref"><sup>1</sup></a> taken from https://sites.google.com/view/musescore-3-evolution/
+<a id="note1" href="#note1ref"><sup>1</sup></a> As taken from https://sites.google.com/view/musescore-3-evolution/.
