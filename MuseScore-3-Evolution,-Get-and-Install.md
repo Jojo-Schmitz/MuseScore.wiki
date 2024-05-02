@@ -1,4 +1,4 @@
-# How to get and install MuseScore 3 Evolution<a href="#note1" id="note1ref"><sup>1</sup></a>
+# How to get and install MuseScore 3 Evolution<a href="#note1" id="note1ref"><sup>1)</sup></a>
 
 ## Pre-requisites for Installation
 
@@ -68,4 +68,4 @@
   ![image](../assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
 
 ***
-<a id="note1" href="#note1ref"><sup>1</sup></a> This page had initialy been written by [@yonah_ag](/yonah-ag), and originally got published on https://sites.google.com/view/musescore-3-evolution/.
+<a id="note1" href="#note1ref"><sup>1)</sup></a> This page had initialy been written by [@yonah_ag](/yonah-ag), and originally got published on https://sites.google.com/view/musescore-3-evolution/.
