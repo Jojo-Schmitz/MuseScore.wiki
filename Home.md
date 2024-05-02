@@ -4,11 +4,11 @@
 
 The last official release of MuseScore 3 was 3.6.2 and this is still available for download from MuseScore's website. MuseScore 4 was released in December 2022 and is being continually developed. Some users still do not feel ready to migrate to MuseScore 4, often because of [missing features](https://musescore.org/en/node/334701) which are important for their work, or because they dislike the new UI. And some users simply can't Mu4, due to older Hardware and/or Operating Systems which Mu4 doesn't support any longer (e.g. Windows 7 and 8.1).
 
-Enter MuseScore 3.7.0. This is an on-going, unofficial development of 3.6.2 containing bug fixes and enhancements, including some features back-ported from MuseScore 4. The development of MuseScore 3.7.0 is hosted here on GitHub and is largely the work of Joachim 'Jojo' Schmitz, a well known contributor to many aspects of the MuseScore project<a href="#note1" id="note1ref"><sup>1)</sup></a>, and it remains fully open source so that other developers can make contributions.
+Enter MuseScore 3.7.0. This is an on-going, unofficial development of 3.6.2 containing bug fixes and enhancements, including some features back-ported from MuseScore 4. The development of MuseScore 3.7.0 is hosted here on GitHub and is largely the work of Joachim 'Jojo' Schmitz, a well known contributor to many aspects of the MuseScore project<a href="#note1" id="note1ref"><sup>*)</sup></a>, and it remains fully open source so that other developers can make contributions.
 
 Musescore 3.7.0 can be run alongside 3.6.2 and Mu4 (and Mu1 and Mu2) without any problems. MuseScore 3.7.0 and 3.6.2 do share their settings though, so a "Revert to factory settings" on one resets the other too.
 
-## [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution,-Get-and-Install)<a href="#note1" id="note1ref"><sup>1)</sup></a>
+## [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution,-Get-and-Install)<a href="#note1" id="note1ref"><sup>*)</sup></a>
 
 The name "Evolution" was chosen for a good reason: this is (sort of) a rolling release, so check for updates often, at least once a week&nbsp;;-)
 
@@ -30,4 +30,4 @@ The name "Evolution" was chosen for a good reason: this is (sort of) a rolling r
   If you'd like to supply fixes or features, do it there.
 
 ***
-<a id="note1" href="#note1ref"><sup>1)</sup></a> As taken from [@yonah_ag](/yonah-ag)'s https://sites.google.com/view/musescore-3-evolution/.
+<a id="note1" href="#note1ref"><sup>*)</sup></a> As taken from [@yonah_ag](/yonah-ag)'s https://sites.google.com/view/musescore-3-evolution/.
