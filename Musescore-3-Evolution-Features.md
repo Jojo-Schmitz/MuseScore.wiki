@@ -98,10 +98,10 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 ## Tab Layout improvements 
   - Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff
   - Make use of Capo Text in tab/linked tab scores.
-  Still pending though, see [#430](../../pull/403) and its build artifacts.
+  Still pending though, see [#430](../pull/403) and its build artifacts.
 
 ## Albums
-  Still pending though, see [#79](../../pull/79) and its build artifacts.
+  Still pending though, see [#79](../pull/79) and its build artifacts.
 
 ***
-<a id="note1" href="#note1ref"><sup>*)</sup></a> Instructions taken from [here](../../pull/82#issuecomment-1457911746)
+<a id="note1" href="#note1ref"><sup>*)</sup></a> Instructions taken from [here](../pull/82#issuecomment-1457911746)
