@@ -30,4 +30,4 @@ The name "Evolution" was chosen for a good reason: this is (sort of) a rolling r
   If you'd like to supply fixes or features, do it there.
 
 ***
-<a id="note1" href="#note1ref"><sup>1</sup></a> As taken from https://sites.google.com/view/musescore-3-evolution/.
+<a id="note1" href="#note1ref"><sup>1</sup></a> As taken from [@yonah_ag](/yonah-ag)'s https://sites.google.com/view/musescore-3-evolution/.
