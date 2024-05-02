@@ -1,4 +1,4 @@
-# How to get and install MuseScore 3 Evolution
+# How to get and install MuseScore 3 Evolution<a href="#note1" id="note1ref"><sup>1</sup></a>
 
 ## Pre-requisites for Installation
 
@@ -67,4 +67,5 @@
 * You can make a shortcut on the Windows Start Menu by right-clicking the **.exe** file and then choosing **Pin to Start**
   ![image](../assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
 
-This page had initialy been written by [@yonah_ag](/yonah-ag), and originally got published on https://sites.google.com/view/musescore-3-evolution/.
+***
+<a id="note1" href="#note1ref"><sup>1</sup></a> This page had initialy been written by [@yonah_ag](/yonah-ag), and originally got published on https://sites.google.com/view/musescore-3-evolution/.
