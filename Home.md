@@ -27,7 +27,7 @@ The name "Evolution" was chosen for a good reason: this is (sort of) a rolling r
 
 ## [Pull requests](../pulls)
 
-  If you'd like to supply fixes or features, do it there.
+  If you'd like to supply fixes or features, do it here.
 
 ***
 <a id="note1" href="#note1ref"><sup>*)</sup></a> As taken from [@yonah_ag](/yonah-ag)'s https://sites.google.com/view/musescore-3-evolution/.
