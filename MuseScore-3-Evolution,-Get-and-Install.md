@@ -14,7 +14,7 @@
 
 ## Installing Musescore 3.7.0
 
-* The procedure is shown for Windows 10 and takes only a few minutes. Other O/S installations are similar.
+* The procedure is shown for Windows 10 and takes only a few minutes. Other O/S installations are similar, although for macOS there have been reported some mixed results (to put it mildly), so for that please check [this forum post](https://musescore.org/en/node/347226#comment-1244134)
 
 * Navigate to the GitHub Musescore repository [Jojo-Schmitz/MuseScore](../) (well, you're here already) and **login** to GitHub.
 
