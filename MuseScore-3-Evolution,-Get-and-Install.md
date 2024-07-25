@@ -4,13 +4,13 @@
 
 * A computer meeting the specification for running 3.6.2. (See [Musescore 3 Installation Guide](https://musescore.org/en/handbook/3/installation))
 
-* An OS which can extract .zip archives and .7z archives<bt>
+* An OS which can extract .zip archives and .7z archives (like the latest Windows 11)<bt>
  -- or --<br>
  7-Zip File Manager (free, open-source software available from [7-Zip](https://www.7-zip.org/))
 
 * A GitHub account for downloading Musescore 3.7.0 artifacts. (A free account is sufficient).
 
-* Up to date antivirus since this is always a sensible precaution when installing software.
+* Up to date antivirus, since this is always a sensible precaution when installing software.
 
 ## Installing Musescore 3.7.0
 
