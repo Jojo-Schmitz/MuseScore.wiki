@@ -32,7 +32,7 @@
 
   Note 1: This download requires that you are logged in to GitHub.
 
-  Note 2: For some configurations of Windows the 64-bit version can be problematic (e.g. missing plugins, [crash on Save Online](https://github.com/Jojo-Schmitz/MuseScore/issues/261)) or not suitable at all (e.g in a 32-bit Windows 7).
+  Note 2: For some configurations of Windows the 64-bit version can be problematic (e.g. missing plugins, [crash on Save Online](https://github.com/Jojo-Schmitz/MuseScore/issues/261)) or not suitable at all (e.g. in a 32-bit Windows 7).
           If this happens then use the 32-bit package (x86) instead.
 
   Note 3: The package names will be different for MacOS and Linux.
