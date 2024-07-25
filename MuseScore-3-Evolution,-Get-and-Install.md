@@ -4,7 +4,7 @@
 
 * A computer meeting the specification for running 3.6.2. (See [Musescore 3 Installation Guide](https://musescore.org/en/handbook/3/installation))
 
-* An OS which can extract .zip archives and .7z archives (like the latest Windows 11)<bt>
+* An OS which can extract .zip archives **and** .7z archives (like the latest Windows 11)<bt>
  -- or --<br>
  7-Zip File Manager (free, open-source software available from [7-Zip](https://www.7-zip.org/))
 
