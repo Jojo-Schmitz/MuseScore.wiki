@@ -21,7 +21,7 @@
 * Click on [**Actions**](../actions) to list "All worksflows"
   ![image](../assets/1786669/2ce06e36-9e7b-48f4-8675-b0f4c70b272d)
 
-* Choose a **3.x** workflow (preferably the top-most one) that has a green tick showing successful completion (on all builds of that group!) and that matches your OS. There now are 'nightly builds' happening every night at 4am GMT (finished about 10-30 minutes later), easily identified by their names, CI_Linux, CI_MacOS and CI_Windows.
+* Choose a **3.x** workflow (preferably the top-most one) that has a green tick showing successful completion (on all builds of that group!) and that matches your OS. There now are 'nightly builds' happening every night at 4am GMT (finished about 10-30 minutes later), easily identified by their names, "Build: Linux", "Build: macOS" and "Build: Windows".
 
 * Click on the workflow **title** to link to the workflow details page.
   ![image](../assets/1786669/884e403c-b90a-4514-bca0-076121e98d34)
