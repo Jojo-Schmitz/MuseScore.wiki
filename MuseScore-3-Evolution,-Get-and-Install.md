@@ -28,7 +28,7 @@
 
 ### Workflow Details
 
-* In the Artifacts area of the workflow details click on the 64-bit package (x64) to download it.
+* In the Artifacts area of the workflow details (scroll down the page to see it) click on the 64-bit package (x64) to download it.
 
   Note 1: This download requires that you are logged in to GitHub.
 
