@@ -50,7 +50,7 @@
 
 * Move this new folder to a more suitable location since the downloads folder is typically only used as a staging area.
 
-* Any folder can be used, (e.g. **Program Files**), but not a cloud sync'd folder, (OneDrive, DropBox etc). You may be asked for confirmation.
+* Any folder can be used, (e.g. **Documents**), but not a cloud sync'd folder, (OneDrive, DropBox etc). You may be asked for confirmation.
   ![image](../assets/1786669/d46d2a90-52f1-4357-b437-00d54018ec82)
 
 * The folder contents will look similar to this:
