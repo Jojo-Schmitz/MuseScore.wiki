@@ -14,7 +14,8 @@
 
 ## Installing Musescore 3.7.0
 
-* The procedure is shown for Windows 10 and takes only a few minutes. Other O/S installations are similar, although for macOS there have been reported some mixed results (to put it mildly), so for that please check [this forum post](https://musescore.org/en/node/347226#comment-1244134)
+* The procedure is shown for Windows 10 and takes only a few minutes. Other O/S installations are similar, although for macOS there have been reported some mixed results (to put it mildly), so for that please check [this forum post](https://musescore.org/en/node/347226#comment-1244134).
+See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-test-builds, it describes basically the same thing, but does so also for Linux and macOS, just not specificially for MuseScore 3.7 Evolution.
 
 * Navigate to the GitHub Musescore repository [Jojo-Schmitz/MuseScore](../) (well, you're here already) and **login** to GitHub.
 
@@ -66,9 +67,6 @@
 
 * You can make a shortcut on the Windows Start Menu by right-clicking the **.exe** file and then choosing **Pin to Start**
   ![image](../assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
-
-
-See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-test-builds, it describes basically the same thing, but does so also for Linux and macOS.
 
 ***
 <a id="note1" href="#note1ref"><sup>*)</sup></a> This page had initialy been written by [@yonah_ag](/yonah-ag), and originally got published on https://sites.google.com/view/musescore-3-evolution/.
