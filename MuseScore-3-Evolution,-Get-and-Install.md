@@ -67,5 +67,8 @@
 * You can make a shortcut on the Windows Start Menu by right-clicking the **.exe** file and then choosing **Pin to Start**
   ![image](../assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
 
+
+See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-test-builds, it describes basically the same thing
+
 ***
 <a id="note1" href="#note1ref"><sup>*)</sup></a> This page had initialy been written by [@yonah_ag](/yonah-ag), and originally got published on https://sites.google.com/view/musescore-3-evolution/.
