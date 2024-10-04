@@ -66,6 +66,8 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   * Ekmelos:
   http://www.ekmelic-music.org/en/extra/ekmelos.htm
   (should be smufl compliant, but does not work correctly on my system)
+  * Valerio by Ben Byram-Wigfield (aka benwiggy):
+  https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064
  
 * Free (unknown licence)
   * Cap1800 
