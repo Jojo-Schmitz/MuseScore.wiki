@@ -45,41 +45,41 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     https://github.com/fkretlow/sebastian/releases
   * Leipzig (verovio):
     https://github.com/rism-digital/verovio/tree/develop/fonts
-  * Finale Smufl Fonts:
+  * Finale SMuFL Fonts:
     https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
-    - Finale Maestro 
-    - Finale Broadway
     - Finale Ash
+    - Finale Ash Text
+    - Finale Broadway (meanwhile built in)
+    - Finale Broadway Legacy Text
+    - Finale Broadway Text (meanwhile built in)
     - Finale Engraver
     - Finale Jazz
-    - Finale Legacy
-    - Finale Maestro Text
-    - Finale Broadway Legacy Text
-    - Finale Broadway Text
-    - Finale Ash Text
-    - Finale Lyrics
     - Finale Jazz Text
+    - Finale Legacy
+    - Finale Lyrics
+    - Finale Maestro (meanwhile built in)
+    - Finale Maestro Text (meanwhile built in)
   * GoldenAge:
-  https://github.com/benwiggy/GoldenAge
+    https://github.com/benwiggy/GoldenAge
   * eNote legato:
-  https://github.com/eNote-GmbH/Legato
+    https://github.com/eNote-GmbH/Legato
   * Ekmelos:
-  http://www.ekmelic-music.org/en/extra/ekmelos.htm
-  (should be smufl compliant, but does not work correctly on my system)
+    http://www.ekmelic-music.org/en/extra/ekmelos.htm
+    (should be smufl compliant, but does not work correctly on my system)
   * Valerio by Ben Byram-Wigfield (aka benwiggy):
-  See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064
-  Remember to rename (copy) Valerio.json to metadata.json.
+    See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064
+    Remember to rename (copy) Valerio.json to metadata.json.
  
 * Free (unknown licence)
   * Cap1800 
-  remapped by Nor Eddine Bahha (Norfonts)
-  download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
+    remapped by Nor Eddine Bahha (Norfonts)
+    download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
 
 * Commercial Fonts
   * Norfonts:
-  https://norfonts.ma/en/product-tag/dorico/
+    https://norfonts.ma/en/product-tag/dorico/
   * November 2:
-  https://www.klemm-music.de/notation/november2/en/index.php
+    https://www.klemm-music.de/notation/november2/en/index.php
   * Music Type Foundry.
     Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at&nbsp;$1.
     - MTF Arnold
@@ -91,17 +91,17 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 
 * Copyrighted
   * AloisenU and AloisenGrooveU
-  Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no .json file os provided.
-  A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it does not work.
+    Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no .json file os provided.
+    A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it does not work.
 
-  Try the attached ones:
-    - [aloisenu_json.zip](../files/10918441/aloisenu_json.zip)
-    - [AloisenGrooveU_json.zip](../files/10932162/AloisenGrooveU_json.zip)
+    Try the attached ones:
+      - [aloisenu_json.zip](../files/10918441/aloisenu_json.zip)
+      - [AloisenGrooveU_json.zip](../files/10932162/AloisenGrooveU_json.zip)
 
 ## Tab Layout improvements 
   - Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff
   - Make use of Capo Text in tab/linked tab scores.
-  Still pending though, see [#430](../pull/403) and its build artifacts.
+    Still pending though, see [#430](../pull/403) and its build artifacts.
 
 ## Albums
   Still pending though, see [#79](../pull/79) and its build artifacts.
