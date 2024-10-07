@@ -41,10 +41,6 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
     (See issue [#405](../issue/405))
-  * Sebastian by Florian Kretlow:
-    https://github.com/fkretlow/sebastian/releases
-  * Leipzig (verovio):
-    https://github.com/rism-digital/verovio/tree/develop/fonts
   * Finale SMuFL Fonts:
     https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
     - Finale Ash
@@ -56,15 +52,19 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - Finale Jazz
     - Finale Jazz Text
     - Finale Legacy
-    - Finale Lyrics
+    - Finale Lyrics (a text font, so doesn't really belong here)
     - Finale Maestro (meanwhile built in)
     - Finale Maestro Text (meanwhile built in)
   * GoldenAge:
     https://github.com/benwiggy/GoldenAge
-  * eNote legato:
-    https://github.com/eNote-GmbH/Legato
   * Ekmelos:
     http://www.ekmelic-music.org/en/extra/ekmelos.htm
+  * eNote legato:
+    https://github.com/eNote-GmbH/Legato
+  * Leipzig (verovio):
+    https://github.com/rism-digital/verovio/tree/develop/fonts
+  * Sebastian by Florian Kretlow:
+    https://github.com/fkretlow/sebastian/releases
   * Valerio by Ben Byram-Wigfield (aka benwiggy):
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064
     Remember to rename (copy) Valerio.json to metadata.json.
@@ -75,10 +75,6 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
 
 * Commercial Fonts
-  * Norfonts:
-    https://norfonts.ma/en/product-tag/dorico/
-  * November 2:
-    https://www.klemm-music.de/notation/november2/en/index.php
   * Music Type Foundry.
     Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at&nbsp;$1.
     - MTF Arnold
@@ -87,6 +83,10 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     - MTF Haydn
     - MTF Scorlatti
   * Also sold LS Iris by Luis Salgueiro. But the business closed down. It seems the fonts cannot be obtained anymore.
+  * Norfonts:
+    https://norfonts.ma/en/product-tag/dorico/
+  * November 2:
+    https://www.klemm-music.de/notation/november2/en/index.php
 
 * Copyrighted
   * AloisenU and AloisenGrooveU
