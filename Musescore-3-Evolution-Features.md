@@ -91,9 +91,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 * Copyrighted
   * AloisenU and AloisenGrooveU
     Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no .json file os provided.
-    A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it does not work.
-
-    Try the attached ones:
+    A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it may not work. Instead you can try the attached ones:
       - [aloisenu_json.zip](../files/10918441/aloisenu_json.zip)
       - [AloisenGrooveU_json.zip](../files/10932162/AloisenGrooveU_json.zip)
 
