@@ -13,7 +13,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - You'll see an "error" message like this:<br>
     ![Screenshot 2024-04-30 165213](../assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)<br>
     This isn't really an error, so just hit "Ignore" (see also issue [#173](../issues/173).
-  - Saving a score online should work (it does for me), but apparently it doesn't for everyone, see issue [#261](../issue/261), as a workaround use MuseScore 3.6.2 to do the upload.
+  - Saving a score online should work (it does for me), but apparently it doesn't for everyone, see issue [#261](../issues/261), as a workaround use MuseScore 3.6.2 to do the upload.
 
 ## Using external SMuFL fonts
 
