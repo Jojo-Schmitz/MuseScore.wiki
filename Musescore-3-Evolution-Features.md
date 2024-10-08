@@ -40,7 +40,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 * SIL Font Licence
   * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
-    (See issue [#405](../issues/405))
+    (Workaround for issue [#405](../issues/405))
   * Finale SMuFL Fonts:
     https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
     - Finale Ash
@@ -66,8 +66,8 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   * Sebastian by Florian Kretlow:
     https://github.com/fkretlow/sebastian/releases
   * Valerio by Ben Byram-Wigfield (aka benwiggy):
-    See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.
-    Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.
+    See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
+    Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.<br>
     See also [#328](../pull/328), which fixes an issue with this font's stems.
  
 * Free (unknown licence)
