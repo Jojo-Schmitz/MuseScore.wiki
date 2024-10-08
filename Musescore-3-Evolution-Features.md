@@ -68,6 +68,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   * Valerio by Ben Byram-Wigfield (aka benwiggy):
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.
+    See also [#328](../pull/328), which fixes an issue with this font's stems.
  
 * Free (unknown licence)
   * Cap1800 
