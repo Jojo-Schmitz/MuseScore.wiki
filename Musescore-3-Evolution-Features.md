@@ -30,7 +30,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     ├── Sebastian<br>
     │   ├── Sebastian Text.otf<br>
     │   ├── Sebastian.otf<br>
-    │   └── metadata.json</br>
+    │   └── metadata.json<br>
   - You need the font (.otf or .ttf) and a .json file. Rename the .json file to "metadata.json".
   - Restart MuseScore. 
   - You should be able to select the newly installed font via Format/Style/Score/Musical Symbols Font.
@@ -39,7 +39,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     e.g.:<br>
     ├── GoldenAge<br>
     │   ├── GoldenAge.otf<br>
-    │   └── metadata.json
+    │   └── metadata.json<br>
 
 ### Standard Music Font Layout (SMuFL) compatible Fonts.
 
