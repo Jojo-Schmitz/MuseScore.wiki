@@ -26,7 +26,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - Create a directory for each font with its name, e.g.:<br>
     ├── Legato<br>
     │   ├── Legato.otf<br>
-    │   └── metadata.json</br>
+    │   └── metadata.json<br>
     ├── Sebastian<br>
     │   ├── Sebastian Text.otf<br>
     │   ├── Sebastian.otf<br>
