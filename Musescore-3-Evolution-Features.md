@@ -24,10 +24,10 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - Check Edit > Preferences > Folders if path to ScoreFonts is correct (a space in the name causes problems in Linux)
   - Get a SMuFL compatible font (e.g. Leipzig, Sebastian, Legato, etc.)
   - Create a directory for each font with its name, e.g.:<br>
-    ├── legato<br>
+    ├── Legato<br>
     │   ├── Legato.otf<br>
     │   └── metadata.json</br>
-    ├── legato<br>
+    ├── Sebastian<br>
     │   ├── Sebastian Text.otf<br>
     │   ├── Sebastian.otf<br>
     │   └── metadata.json</br>
@@ -37,7 +37,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - If there is no text font available, you can always choose the text font from another package.
   - If there are spaces in the font name (e.g; Golden Age), remove them, as this does not seem to work under Linux.
     e.g.:<br>
-    ├── goldenage<br>
+    ├── GoldenAge<br>
     │   ├── GoldenAge.otf<br>
     │   └── metadata.json
 
