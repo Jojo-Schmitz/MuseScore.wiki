@@ -35,7 +35,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
   - Restart MuseScore. 
   - You should be able to select the newly installed font(s) via Format > Style > Score > Musical Symbols Font (and ... Musical Text Font).
   - If there is no text font available, you can always choose the text font from another package.
-  - If there are spaces in the font name (e.g; Golden Age), remove them, as this does not seem to work under Linux.
+  - If there are spaces in the font name (e.g; Golden Age), remove them, as this does not seem to work well under Linux.
     e.g.:<br>
     ├── GoldenAge<br>
     │   ├── GoldenAge.otf<br>
