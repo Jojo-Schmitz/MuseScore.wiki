@@ -27,15 +27,14 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     ├── legato<br>
     │   ├── Legato.otf<br>
     │   └── metadata.json</br>
-  - You need the font (.otf or .ttf) and a .json file. Rename the .json file to "metadata.json".
-  - Restart MuseScore. 
-  - You should be able to select the newly installed font via Format/Style/Score/Musical Symbols Font.
-  - If there is no txt font available, you can always choose the text font from another package. If there is,
-    place like this:<br>
     ├── legato<br>
     │   ├── Sebastian Text.otf<br>
     │   ├── Sebastian.otf<br>
     │   └── metadata.json</br>
+  - You need the font (.otf or .ttf) and a .json file. Rename the .json file to "metadata.json".
+  - Restart MuseScore. 
+  - You should be able to select the newly installed font via Format/Style/Score/Musical Symbols Font.
+  - If there is no text font available, you can always choose the text font from another package.
   - If there are spaces in the font name (e.g; Golden Age), remove them, as this does not seem to work under Linux.
     e.g.:<br>
     ├── goldenage<br>
