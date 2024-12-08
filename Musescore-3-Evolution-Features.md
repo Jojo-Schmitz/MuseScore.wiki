@@ -33,7 +33,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     │   └── metadata.json<br>
   - You need the font(s) (.otf or .ttf) and a .json file. Rename the musical symbols font's .json file to "metadata.json" (the .jason for the musical text file gets ignored anyhow), see above.
   - Restart MuseScore. 
-  - You should be able to select the newly installed font via Format/Style/Score/Musical Symbols Font.
+  - You should be able to select the newly installed font via Format > Style > Score > Musical Symbols Font (and ... Musical Txte Fonts).
   - If there is no text font available, you can always choose the text font from another package.
   - If there are spaces in the font name (e.g; Golden Age), remove them, as this does not seem to work under Linux.
     e.g.:<br>
