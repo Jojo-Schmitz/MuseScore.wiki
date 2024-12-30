@@ -7,6 +7,7 @@
 * An OS which can extract .zip archives **and** .7z archives (like the latest Windows 11)<br>
  -- or --<br>
  The 7-Zip File Manager (free, open-source software available from [7-Zip](https://www.7-zip.org/))
+ If you're fine with using a PortableApp: 7-Zip os not needed, it comes as a self-extracting archive in a .zip archive.
 
 * A GitHub account for downloading Musescore 3.7.0 artifacts. (A free account is sufficient).
 
@@ -22,19 +23,20 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 * Click on [**Actions**](../actions) to list "All worksflows"
   ![image](../assets/1786669/2ce06e36-9e7b-48f4-8675-b0f4c70b272d)
 
-* Choose a **3.x** workflow (preferably the top-most one) that has a green tick showing successful completion (on all builds of that group!) and that matches your OS. There now are 'nightly builds' happening every night at 4am GMT (finished about 10-30 minutes later), easily identified by their names, "Build: Linux", "Build: macOS" and "Build: Windows".
+* Choose a **3.x** workflow (preferably the top-most one) that has a green tick showing successful completion (on all builds of that group!) and that matches your OS. There now are 'nightly builds' happening every night at 4am GMT (finished about 10-30 minutes later), easily identified by their names, "Build: Linux / Check: Iunit tests (mtests)", "Build: macOS" and "Build: Windows".
 
 * Click on the workflow **title** to link to the workflow details page.
   ![image](../assets/1786669/884e403c-b90a-4514-bca0-076121e98d34)
 
 ### Workflow Details
 
-* In the Artifacts area of the workflow details (scroll down the page to see it) click on the 64-bit package (x64) to download it.
+* In the Artifacts area of the workflow details (scroll down the page to see it) click on the 64-bit package (Mu3.7_xxxxxxxxx_Win64_3.x) to download it.
 
   Note 1: This download requires that you are logged in to GitHub.
 
-  Note 2: For some configurations of Windows the 64-bit version can be problematic (e.g. missing plugins, [crash on Save Online](https://github.com/Jojo-Schmitz/MuseScore/issues/261)) or not suitable at all (e.g. in a 32-bit Windows 7).
-          If this happens then use the 32-bit package (x86) instead.
+  Note 2: For some configurations of Windows the 64-bit version can be problematic (e.g. missing plugins) or not suitable at all (e.g. in a 32-bit Windows 7).
+          If this happens then use the 32-bit package (Mu3.7_xxxxxxxxx_Win32_3.x) instead.
+          Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_WinPortable_3.x), it is also 32-bit (and also using Qt 5.9 rather than Qt 5.12).
 
   Note 3: The package names will be different for MacOS and Linux.
 
@@ -45,9 +47,11 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
 * Extract the **.zip** file to produce a **.7z** file
   ![image](../assets/1786669/ad590b0e-878e-4bd4-bfb1-b15bc46e20cd)
+  For the PortableApp extract the **.zip** file o produce a **.exe** file
 
 * Extract the **.7z** file to produce a folder with the same name as the **.7z** file
   ![image](../assets/1786669/18b70f32-9739-4a3b-b621-49d995bccb94)
+  For the PortableApp run the **.exe** file
 
 * Move this new folder to a more suitable location since the downloads folder is typically only used as a staging area.
 
@@ -59,9 +63,11 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
 * Open the **bin** folder and locate the **MuseScore3.exe** file.
   ![image](../assets/1786669/dd63a60e-af06-4621-a90c-4c4e7bb0fb71)
+  For the PortableApp open the folder you specified when running the **.exe**
 
 * Double-click the file to run **MuseScore 3 Evolution**
   ![image](../assets/1786669/1a482da5-82bb-4a0c-9052-ae87206d1b64)
+  For the PortableApp double click MuseScorePortable.exe
 
 * Optional: Rename **MuseScore3.exe** to distinguish it from MuseScore 3.6.2, for example to **MuseScore 3 Evolution.exe**, or, to prevent spaces in the name, **MuseScore3Evo.exe**.
 
