@@ -7,7 +7,7 @@
 * An OS which can extract .zip archives **and** .7z archives (like the latest Windows 11)<br>
  -- or --<br>
  The 7-Zip File Manager (free, open-source software available from [7-Zip](https://www.7-zip.org/))
- If you're fine with using a PortableApp: 7-Zip os not needed, it comes as a self-extracting archive in a .zip archive.
+ If you're fine with using a PortableApp: 7-Zip is not needed, it comes as a self-extracting archive in a .zip archive.
 
 * A GitHub account for downloading Musescore 3.7.0 artifacts. (A free account is sufficient).
 
@@ -32,13 +32,13 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
 * In the Artifacts area of the workflow details (scroll down the page to see it) click on the 64-bit package (Mu3.7_xxxxxxxxx_Win64_3.x) to download it. 
   It uses Qt 5.15, unlike 3.x up to 3.6.2, this, among other things like many bug fixes, allows for ECMAScript 7 syntax in plugins.
-  <!-- Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win64Portable_3.x), it is also 64-bit (and is also using Qt 5.15).-->
+  Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win64Portable_3.x), it is also 64-bit (and is also using Qt 5.15).
 
   Note 1: This download requires that you are logged in to GitHub.
 
   Note 2: For some configurations of Windows the 64-bit version can be problematic (e.g. missing plugins) or not suitable at all (e.g. in a 32-bit Windows 7).
           If this happens then use the 32-bit package (Mu3.7_xxxxxxxxx_Win32_3.x) instead (it uses Qt 5.9 rather than Qt 5.15, just like all 3.x up to 3.6.2 did).
-          Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win<!--32-->Portable_3.x), it is also 32-bit (and is also using Qt 5.9 rather than Qt 5.15).
+          Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win32Portable_3.x), it is also 32-bit (and is also using Qt 5.9).
 
   Note 3: The package names will be different for MacOS and Linux.
 
