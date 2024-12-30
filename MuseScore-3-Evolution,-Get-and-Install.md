@@ -36,7 +36,7 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
   Note 2: For some configurations of Windows the 64-bit version can be problematic (e.g. missing plugins) or not suitable at all (e.g. in a 32-bit Windows 7).
           If this happens then use the 32-bit package (Mu3.7_xxxxxxxxx_Win32_3.x) instead.
-          Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_WinPortable_3.x), it is also 32-bit (and also using Qt 5.9 rather than Qt 5.12).
+          Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_WinPortable_3.x), it is also 32-bit (and also using Qt 5.9 rather than Qt 5.15).
 
   Note 3: The package names will be different for MacOS and Linux.
 
