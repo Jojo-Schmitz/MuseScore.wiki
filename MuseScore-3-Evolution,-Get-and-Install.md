@@ -6,8 +6,8 @@
 
 * An OS which can extract .zip archives **and** .7z archives (like the latest Windows 11)<br>
  -- or --<br>
- The 7-Zip File Manager (free, open-source software available from [7-Zip](https://www.7-zip.org/))
- If you're fine with using a PortableApp: 7-Zip is not needed, it comes as a self-extracting archive in a .zip archive.
+ The 7-Zip File Manager (free, open-source software available from [7-Zip](https://www.7-zip.org/)).
+ If you're fine with using a PortableApp: 7-Zip is not needed, it comes as a self-extracting archive inside a .zip archive.
 
 * A GitHub account for downloading Musescore 3.7.0 artifacts. (A free account is sufficient).
 
