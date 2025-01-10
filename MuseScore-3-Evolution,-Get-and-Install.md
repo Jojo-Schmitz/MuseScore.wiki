@@ -15,7 +15,7 @@
 
 ## Installing Musescore 3.7.0
 
-* The procedure is shown for Windows 10 and takes only a few minutes. Other O/S installations are similar, although for macOS there have been reported some mixed results, esp. for Macs using Apple silicone AKA M1/M2, so for that please check [this forum post](https://musescore.org/en/node/347226#comment-1244134). Seems the (no)sound issue has been resolved now, the lack of notarization not (yet) though.
+* The procedure is shown for Windows 10 and takes only a few minutes. Other O/S installations are similar, although for macOS there have been reported some mixed results, esp. for Macs using Apple silicone AKA M1/M2, so for that please check [this forum post](https://musescore.org/en/node/347226#comment-1244134). Seems the (no) sound issue has been resolved now, the lack of notarization too has been resolved now!
 See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-test-builds, it describes basically the same thing, but does so also for Linux and macOS, just not specificially for MuseScore 3.7 Evolution.
 
 * Navigate to the GitHub Musescore repository [Jojo-Schmitz/MuseScore](../) (well, you're here already) and **login** to GitHub.
