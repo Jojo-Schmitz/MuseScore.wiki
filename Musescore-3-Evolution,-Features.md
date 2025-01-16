@@ -9,7 +9,7 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 
   Known restrictions:
   - Anything new in Mu4 (and not yet backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats, new style settings, etc.) and so get lost, but also may cause other issues ([report](../issues/new) them!).
-  - Parts are ignored, you'd need to generate and format them again.
+  - Linked parts are ignored, you'd need to generate and format them again.
   - You'll see an "error" message like this:<br>
     ![Screenshot 2024-04-30 165213](../assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)<br>
     This isn't really an error, so just hit "Ignore" (see also issue [#173](../issues/173).
