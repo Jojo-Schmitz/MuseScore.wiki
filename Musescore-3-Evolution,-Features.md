@@ -2,7 +2,8 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 
 ## Option to disable new score wizard
   To be found 'ui/application/useNewWizard' in the Advanced preferences.
-  Contributed by [@coding-moding](/coding-moding) . [#690](../../issues/690)
+  Contributed by [@coding-moding](/coding-moding) .
+  (see also issue [#690](../../issues/690))
 
 ## Option to disable mouse-based note entry
   To be found in the Advanced preferences.
