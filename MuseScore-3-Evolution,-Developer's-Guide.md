@@ -1,0 +1,1 @@
+# MuseScore 3 Evolution, Developer's Guide
