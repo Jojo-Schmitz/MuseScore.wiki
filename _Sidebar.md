@@ -4,4 +4,4 @@
 - [[Features]]
 - [[Issues]]
 - [[Pull requests]]
-- [[Developer's guide]]
+- [[Developers' guide]]
