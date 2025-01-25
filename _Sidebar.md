@@ -5,4 +5,4 @@
 - [Issues](../issues)
 - [Pull requests](../pulls)
 - [[Developers' guide]]
-    -[[]]
+    -[[Setting up a development environment]]
