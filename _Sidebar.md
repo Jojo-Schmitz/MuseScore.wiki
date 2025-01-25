@@ -2,6 +2,6 @@
 - [[Get and install]]
 - [[Changelog]]
 - [[Features]]
-- [[Issues]]
-- [[Pull requests]]
+- [Issues](../issues)
+- [Pull requests](../pulls)
 - [[Developers' guide]]
