@@ -1,11 +1,11 @@
-## For Windows 10/11 with Visual Studio 2022 & Qt 5.12.2
+## For Windows 10/11 with Visual Studio and Qt
 
 ### Overview
 
 1. Install Prerequisites
 
-   * Microsoft Visual Studio 2022  
-   * Qt 5.12.2  
+   * Microsoft Visual Studio 
+   * Qt
    * JACK  
    * 7-Zip  
    * Additional Dependencies  
