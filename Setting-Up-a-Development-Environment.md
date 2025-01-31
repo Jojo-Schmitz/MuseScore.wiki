@@ -18,7 +18,7 @@
 
 You can skip download and installation of components that you already have installed on your computer.  
 
-####  1.1 Download Software Components
+###  1.1 Download Software Components
 
 * Create a local folder on your computer that is not sync'd to a cloud service.  
 * Download **Microsoft Visual Studio Community 2022**  
@@ -51,6 +51,30 @@ You now have all the required software in your downloads folder:
 
 ![dev01](https://github.com/user-attachments/assets/c3141b0d-c803-4ffc-9abc-322a1ca39f84)
 
-####  1.2 Install Software Components
+###  1.2 Install Software Components
 
-_Work in Progresss_
+Install the software components to non cloud sync'd locations on your computer.
+
+---
+
+#### 1.2.1 Install Microsoft Visual Studio 2022
+
+  * Run the installer from the downloads folder.
+  * On the **Workloads** tab select Desktop Development with C++
+  
+![vs01](https://github.com/user-attachments/assets/4dd789dd-0684-42aa-b918-15421c45b106)
+
+  * Click on **Install** to complete the installation.
+
+---
+
+#### 1.2.2 Install Qt 5.15.2
+
+  * Run the online installer from the download folder.
+  * A Qt account is required to install the software.
+  * Use your existing Qt account details or create a new (free) account from the installer by using the **Sign up** option.
+  * At the **Installation Folder** step make sure to choose **Custom Installation** then click **Next**  
+
+![qt01](https://github.com/user-attachments/assets/2d3b362f-7e94-4b0b-8ba4-cf2139b8199c)
+
+_work in progress..._
