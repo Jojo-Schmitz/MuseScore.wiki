@@ -83,4 +83,16 @@ Install the software components to non cloud sync'd locations on your computer.
 
 ![qt01](https://github.com/user-attachments/assets/2d3b362f-7e94-4b0b-8ba4-cf2139b8199c)
 
+  * At **Select Components** tick **Archive** then press **Filter** to show older versions of Qt.  
+  * Select **Qt 5.15.2** and other components as shown.
+
+![qt02](https://github.com/user-attachments/assets/6b32002f-9163-416c-933d-87c934b6f9f3)
+
+Click **Next** then follow the installation through to the end. (This install can take a little while.)
+
+---
+
+#### 1.2.3 Install JACK
+
+
 _work in progress..._
