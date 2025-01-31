@@ -14,5 +14,5 @@
 
 3.  Build MuseScore
 
-###  1. Install Prerequisites
+###  1. Download and Install Prerequisites
 
