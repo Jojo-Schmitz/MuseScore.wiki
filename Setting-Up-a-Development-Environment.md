@@ -14,6 +14,8 @@
 
 3.  Build MuseScore 3.7 Evolution
 
+---
+
 ### 1. Software Components
 
 You can skip download and installation of components that you already have installed on your computer.  
@@ -50,6 +52,8 @@ You can skip download and installation of components that you already have insta
 You now have all the required software in your downloads folder:  
 
 ![dev01](https://github.com/user-attachments/assets/c3141b0d-c803-4ffc-9abc-322a1ca39f84)
+
+---
 
 ###  1.2 Install Software Components
 
