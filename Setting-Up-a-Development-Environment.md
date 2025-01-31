@@ -20,6 +20,8 @@
 
 You can skip download and installation of components that you already have installed on your computer.  
 
+---
+
 ###  1.1 Download Software Components
 
 * Create a local folder on your computer that is not sync'd to a cloud service.  
