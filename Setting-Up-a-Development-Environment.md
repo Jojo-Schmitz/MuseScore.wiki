@@ -2,7 +2,7 @@
 
 ### Overview
 
-1. Install Prerequisites
+1. Download and Install Prerequisites
 
    * Microsoft Visual Studio 
    * Qt
