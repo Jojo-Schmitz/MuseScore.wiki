@@ -94,5 +94,18 @@ Click **Next** then follow the installation through to the end. (This install ca
 
 #### 1.2.3 Install JACK
 
+  * Run the installer. Follow the prompts.
+
+![jack](https://github.com/user-attachments/assets/1e744f00-26af-4cec-9ce8-1e45a5c5111e)
+
+---
+
+#### 1.2.4 Install 7-Zip
+
+  * Run the installer. Follow the prompts.
+
+![7zip](https://github.com/user-attachments/assets/966f535c-25fc-4735-b2fc-697399f1b695)
+
+---
 
 _work in progress..._
