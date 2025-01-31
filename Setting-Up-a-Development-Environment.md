@@ -12,7 +12,7 @@
 
 2.  Download MuseScore 3.7 Evolution Source Code
 
-3.  Build MuseScore 3.7 Evolution
+3.  Build MuseScore 3 Evolution
 
 ---
 
@@ -108,4 +108,20 @@ Click **Next** then follow the installation through to the end. (This install ca
 
 ---
 
-_work in progress..._
+#### 1.2.5 Extract the Dependencies
+
+  * Open the downloaded **dependencies.7z** file and select **Extract** to extract the contents.
+  * This create a **dependencies** folder with these contents:  
+
+![depd01](https://github.com/user-attachments/assets/10e3f4a9-f39f-4d21-9f61-d3286f373956)
+
+---
+
+This completes the software installation.  
+The next step is to download the MuseScore 3.7.0 source code and to configure Visual Studio to build the executable.
+
+---
+
+### 2. Download MuseScore 3.7 Evolution
+
+_work in progress_
