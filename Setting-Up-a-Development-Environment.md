@@ -115,7 +115,7 @@ Click **Next** then follow the installation through to the end. (This install ca
 
 ![depd01](https://github.com/user-attachments/assets/10e3f4a9-f39f-4d21-9f61-d3286f373956)
 
-  * The **libx86** folder can be deleted since it is not needed to 64-bit builds.
+  * The **libx86** folder can be deleted since it is not needed for 64-bit builds.
 
 ---
 
