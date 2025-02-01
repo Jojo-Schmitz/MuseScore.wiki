@@ -10,9 +10,9 @@
    * 7-Zip  
    * MuseScore 3 Dependencies  
 
-2.  Download MuseScore 3.7 Evolution Source Code
+2.  Download MuseScore 3.7 Source Code
 
-3.  Build MuseScore 3.7 Evolution
+3.  Build MuseScore 3.7
 
 ---
 
@@ -151,6 +151,8 @@ The page should look like this:
 
 ![fork03](https://github.com/user-attachments/assets/d5bc5959-a525-4801-aaba-deb9122d06cc)
 
+---
+
 ### 2.2 Cloning your personal fork to your local computer
 
   * Open Visual Studio 2022
@@ -171,10 +173,20 @@ The page should look like this:
 
   * Close Visual Studio
 
+---
+
 ### 2.3 Add the MuseScore 3 dependencies to your local repo
 
   * Move the **dependencies** folder created in step 1.2.5 into your cloned repo.
 
-![Repo03](https://github.com/user-attachments/assets/1634bc14-76bf-46dd-800d-b828268c9f5d)
+![Repo03](https://github.com/user-attachments/assets/8b9f5b30-84ac-4eca-843c-a4d45ba7acab)
+
+---
+
+The MuseScore source code and all dependencies are now ready for a build
+
+---
+
+### 3. Build MuseScore 3.7
 
 _work in progress_
