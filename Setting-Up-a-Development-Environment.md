@@ -170,3 +170,12 @@ The page should look like this:
 ![Repo02](https://github.com/user-attachments/assets/7b6da9ab-f5bc-4377-8133-698ec3076e53)
 
   * Close Visual Studio
+
+### 2.3 Add the MuseScore 3 dependencies to your local repo
+
+  * Move the **dependencies** folder created in step 1.2.5 into your cloned repo.
+
+![Repo03](https://github.com/user-attachments/assets/1634bc14-76bf-46dd-800d-b828268c9f5d)
+
+
+
