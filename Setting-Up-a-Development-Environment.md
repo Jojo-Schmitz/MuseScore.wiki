@@ -183,6 +183,16 @@ The page should look like this:
 
 ---
 
+### 2.4 Configure Qt in Visual Studio
+
+  * Open Visual Studio
+  * From the **Extensions** menu select **Qt VS Tools** and then **Qt Versions**
+  * Click on **Autodetect** to finish the setup
+
+![vs02](https://github.com/user-attachments/assets/1285c1f8-13ac-4cb7-aa13-9e6d937e2cf7)
+
+---
+
 The MuseScore source code and all dependencies are now ready for a build
 
 ---
