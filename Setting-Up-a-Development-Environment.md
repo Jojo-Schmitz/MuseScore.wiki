@@ -1,4 +1,4 @@
-## For Windows 10/11 with Visual Studio and Qt
+## For Windows 10/11 with Visual Studio 2022 and Qt 5.15.2
 
 ### Overview
 
