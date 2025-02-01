@@ -8,7 +8,7 @@
    * Qt
    * JACK  
    * 7-Zip  
-   * Additional Dependencies  
+   * MuseScore 3 Dependencies  
 
 2.  Download MuseScore 3.7 Evolution Source Code
 
