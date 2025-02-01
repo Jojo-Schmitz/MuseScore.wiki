@@ -193,7 +193,7 @@ The page should look like this:
 
 ---
 
-The MuseScore source code and all dependencies are now ready for a build
+The MuseScore source code and all dependencies are now ready for a build.
 
 ---
 
