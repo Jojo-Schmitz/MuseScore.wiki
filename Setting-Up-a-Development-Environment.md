@@ -1,4 +1,4 @@
-## For Windows 10/11 with Visual Studio 2022 and Qt 5.15.2
+## Windows 10/11 with Visual Studio 2022 and Qt 5.15.2
 
 ### Overview
 
@@ -199,4 +199,24 @@ The MuseScore source code and all dependencies are now ready for a build
 
 ### 3. Build MuseScore 3.7
 
-_work in progress_
+### 3.1 Run CMake
+
+  * In Visual Studio click on **File** then **Open** then **Folder**
+  * Select your MuseScore 3.7 Repo folder
+  * This will start **CMake** which should complete with the message **CMake generation finished**
+
+![CMake01](https://github.com/user-attachments/assets/48efd342-c5d3-461b-80e4-4a95138026cf)
+
+  * Set the **Target System** to **Local Machine** and **Configuration** to **x64 Release**
+
+![CMake02](https://github.com/user-attachments/assets/65331bd4-4dd2-476d-ab02-6aa9859c5899)
+
+  * This will re-run **CMake** which should again finish with **CMake generation finished**
+  * From the **Build** menu select **Build All**
+  * This will process the local repo and should complete with the message **Build All succeeded.**
+  * From the **Build** menu select **Install mscore** which should finish with **Install succeeded.**
+
+![Build01](https://github.com/user-attachments/assets/a3a910ce-0216-451a-bafc-55965393b754)
+
+  * This create MuseScore3.exe in the folder indicated before the **Install succeeded** message.
+  * Your personal version of MuseScore 3.7 Evolution is ready to run!
