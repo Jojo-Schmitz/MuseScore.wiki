@@ -12,7 +12,7 @@
 
 2.  Download MuseScore 3.7 Evolution Source Code
 
-3.  Build MuseScore 3 Evolution
+3.  Build MuseScore 3.7 Evolution
 
 ---
 
