@@ -122,6 +122,33 @@ The next step is to download the MuseScore 3.7.0 source code and to configure Vi
 
 ---
 
-### 2. Download MuseScore 3.7 Evolution
+### 2. Download MuseScore 3.7 Evolution Source Code
+
+  * The source code is hosted on **GitHub** in a repository owned by **Jojo Schmitz**.
+  * You first need to make your own GitHub copy of this repository. This is called a **fork**.
+  * Then you need to clone your copy to your local computer.
+
+### 2.1 Forking the MuseScore 3.x Repository
+
+  * Sign in to [GitHub](https://github.com/)
+  * If you don't already have an account then [sign up for a free account](https://github.com/)
+  * Navigate to the main MuseScore 3.x repository [Jojo-Schmitz/MuseScore](https://github.com/Jojo-Schmitz/MuseScore)
+
+The page should look like this:  
+  
+![GitHub01](https://github.com/user-attachments/assets/4c554ba0-d9dc-458e-98b9-37e689c9ab49)
+
+  * Click on the **Fork** button near the top-right of the page
+  * Choose a name for your copy of this repository and tick **Copy the master branch only**
+
+![fork02](https://github.com/user-attachments/assets/24b03b92-2ff0-4eb7-ab05-fddd6ad3dc03)
+
+  * Click the **Create Fork** button at the bottom-right.
+  * It only takes seconds to create the fork.  
+  * This is your own personal copy of the MuseScore 3.x repository and it is ready to be cloned to your local computer.
+
+![fork03](https://github.com/user-attachments/assets/d5bc5959-a525-4801-aaba-deb9122d06cc)
+
+### 2.2 Cloning your personal fork to your local computer
 
 _work in progress_
