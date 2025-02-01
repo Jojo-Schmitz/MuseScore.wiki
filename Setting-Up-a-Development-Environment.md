@@ -115,6 +115,8 @@ Click **Next** then follow the installation through to the end. (This install ca
 
 ![depd01](https://github.com/user-attachments/assets/10e3f4a9-f39f-4d21-9f61-d3286f373956)
 
+  * The **libx86** folder can be deleted since it is not needed to 64-bit builds.
+
 ---
 
 This completes the software installation.  
@@ -151,4 +153,20 @@ The page should look like this:
 
 ### 2.2 Cloning your personal fork to your local computer
 
-_work in progress_
+  * Open Visual Studio 2022
+  * Choose **Continue without code**
+  * On the main menu select **Git** then **Clone Repository**
+  * Copy and paste the URL of your personal MuseScore 3.x repository into the **Repository location** field.
+  * Select a path for your local copy in the **Path** field  
+
+    * Note: The details shown below are only my examples
+    * Make sure to use the values for your personal repository and preferred path
+
+![Repo01](https://github.com/user-attachments/assets/b504b4f0-2f2a-4d95-a14b-01847875ba0b)
+
+  * Click the **Clone** button
+  * Wait while your repository is cloned from GitHub to your local computer
+
+![Repo02](https://github.com/user-attachments/assets/7b6da9ab-f5bc-4377-8133-698ec3076e53)
+
+  * Close Visual Studio
