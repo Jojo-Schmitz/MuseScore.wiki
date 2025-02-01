@@ -24,8 +24,7 @@ You can skip download and installation of components that you already have insta
 
 ###  1.1 Download Software Components
 
-* Create a local folder on your computer that is not sync'd to a cloud service.  
-(For example **C:\MS3\Downloads** would be suitable)  
+* Create a local folder on your computer that is not sync'd to a cloud service. (Example: **C:\MS3\Downloads**)  
 * Download **Microsoft Visual Studio Community 2022**  
   This version is free for contribution to open source projects: [Microsoft Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/)  
 
