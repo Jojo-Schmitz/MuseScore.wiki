@@ -251,9 +251,11 @@ The MuseScore source code and all dependencies are now ready for a build.
   * This create MuseScore3.exe in the folder indicated before the **Install succeeded** message.
   * Your personal version of **MuseScore 3.7 Evolution** is ready to run!
 
+---
+
 ### 4. Helpers
 
-This is a list of optional settings, components etc. and some links to learning material
+This is a list of optional settings, components etc. and links to learning material
 
 #### 4.1 Using Qt Creator to edit .ui items
 
