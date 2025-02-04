@@ -72,6 +72,17 @@ Install the software components to non cloud sync'd locations on your computer.
 
   * Click on **Install** to complete the installation.
 
+#### Add the Qt VS Tools Extension
+
+  * Open Visual Studio
+  * On the Extension menu select **Manage Extensions**
+  * In the search box enter **Qt**
+  * Install the Qt Visual Studio Tools from Qt Group
+
+![vs03](https://github.com/user-attachments/assets/3255148f-bfb3-495b-92f1-d3d0d03e566a)
+
+  * Close Visual Studio when requested to trigger the installation of this extension.
+
 ---
 
 #### 1.2.2 Install Qt 5.15.2
@@ -89,6 +100,23 @@ Install the software components to non cloud sync'd locations on your computer.
 ![qt02](https://github.com/user-attachments/assets/6b32002f-9163-416c-933d-87c934b6f9f3)
 
 Click **Next** then follow the installation through to the end. (This install can take a little while.)
+
+#### Add Qt to the Windows System Path
+
+  * Open Windows Settings and search for **env**
+  * Select **Edit the system environment variables**
+
+![sys01](https://github.com/user-attachments/assets/a6dc3945-e81e-4c94-8d43-84305c675557)
+
+  * Click the **Environment Variables** button
+  * In **System Variables**, select **Path** then **Edit**
+  * Add the path of your Qt bin folder on the first blank line
+  * You can type it in manually or browse for it
+  * Example: (but use the Qt bin folder path from your own Qt installation)
+
+![sys02](https://github.com/user-attachments/assets/65b97e6e-df50-4536-b8fc-35769a338f35)
+
+  * Click **OK** then **OK** to confirm the change
 
 ---
 
