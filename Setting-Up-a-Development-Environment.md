@@ -114,7 +114,7 @@ Click **Next** then follow the installation through to the end. (This install ca
   * In **System Variables**, select **Path** then **Edit**
   * Add the path of your Qt bin folder on the first blank line
   * You can type it in manually or browse for it
-  * Example: (but use the Qt bin folder path from your own Qt installation)
+  * Example:
 
 ![sys02](https://github.com/user-attachments/assets/65b97e6e-df50-4536-b8fc-35769a338f35)
 
@@ -271,4 +271,6 @@ This is a list of optional settings, components etc. and links to learning mater
 
 #### 4.2 Learning Material
 
-_4.2 = work in progress_
+  * [GitHub Docs](https://docs.github.com/en)  
+
+  * [Microsoft Visual Studio 2022 with C++](https://learn.microsoft.com/en-us/cpp/?view=msvc-170)  
