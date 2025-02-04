@@ -14,6 +14,8 @@
 
 3.  Build MuseScore 3.7
 
+4.  Helpers (optional)
+
 ---
 
 ### 1. Software Components
@@ -248,3 +250,23 @@ The MuseScore source code and all dependencies are now ready for a build.
 
   * This create MuseScore3.exe in the folder indicated before the **Install succeeded** message.
   * Your personal version of **MuseScore 3.7 Evolution** is ready to run!
+
+### 4. Helpers
+
+This is a list of optional settings, components etc. and some links to learning material
+
+#### 4.1 Using Qt Creator to edit .ui items
+
+  * Qt Creator can be used in standalone mode to edit .ui items seen in the solution, or it can be integrated into Visual Studio.
+  * To use standalone, simply open Qt Creator from the Windows start menu.
+  * To integrate Qt Creator with Visual Studio
+    * Right-click a **.ui** item in Visual Studio and select **Open With...**
+    * Select **Add** then enter the path of your Qt Creator **bin** folder
+    * Select **Set as Default** then press **OK**
+    * **.ui** items will now open in Qt Creator from within Visual Studio
+
+![qt03](https://github.com/user-attachments/assets/1a30f5bc-aa82-4733-9314-d10208b15f34)
+
+#### 4.2 Learning Material
+
+_4.2 = work in progress_
