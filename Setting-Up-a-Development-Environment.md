@@ -171,9 +171,9 @@ The page should look like this:
 ![GitHub01](https://github.com/user-attachments/assets/4c554ba0-d9dc-458e-98b9-37e689c9ab49)
 
   * Click on the **Fork** button near the top-right of the page
-  * Choose a name for your copy of this repository and tick **Copy the master branch only**
+  * Choose a name for your copy of the repository
 
-![fork02](https://github.com/user-attachments/assets/24b03b92-2ff0-4eb7-ab05-fddd6ad3dc03)
+![fork02](https://github.com/user-attachments/assets/428ae1e3-b2c1-4d3c-a0b4-b5836b6d5ab9)
 
   * Click the **Create Fork** button at the bottom-right.
   * It only takes seconds to create the fork.  
