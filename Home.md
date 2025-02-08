@@ -8,7 +8,7 @@ So enter MuseScore 3.7.0. This is an on-going, unofficial development of 3.6.2 c
 
 Musescore 3.7.0 can be 'installed' alongside 3.6.2 and Mu4 (and Mu1 and Mu2) without any problems. MuseScore 3.7.0 and 3.6.2 do share their settings though (unless you use the PortableApps version), so a "Revert to factory settings" on one resets the other one too and they cannot be run in parallel.
 
-## [How to get and install MuseScore 3 Evolution](MuseScore-3-Evolution,-Get-and-Install)<a href="#note1" id="note1ref"><sup>*)</sup></a>
+## [How to get and install MuseScore 3 Evolution](Get-and-Install)<a href="#note1" id="note1ref"><sup>*)</sup></a>
 
 The name "Evolution" was chosen for a good reason: this is (sort of) a rolling release, so check for updates often, at least once a week&nbsp;;-)
 
