@@ -4,4 +4,4 @@ TODO: A condensed changelog should get added here, one day...
 
 Quite a lot has been done to MusicXML im- and export, to bring this version on par with Mu4.
 
-See also [MuseScore 3 Evolution Features](Musescore-3-Evolution-Features)
+See also [MuseScore 3 Evolution Features](Features)
