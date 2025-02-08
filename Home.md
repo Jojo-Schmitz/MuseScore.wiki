@@ -12,11 +12,11 @@ Musescore 3.7.0 can be 'installed' alongside 3.6.2 and Mu4 (and Mu1 and Mu2) wit
 
 The name "Evolution" was chosen for a good reason: this is (sort of) a rolling release, so check for updates often, at least once a week&nbsp;;-)
 
-## [MuseScore 3 Evolution Changelog](MuseScore-3-Evolution-Changelog)
+## [MuseScore 3 Evolution Changelog](Changelog)
 
  (Not much to see yet)
 
-## [MuseScore 3 Evolution Features](Musescore-3-Evolution-Features)
+## [MuseScore 3 Evolution Features](Features)
 
 ## [Issues](../issues)
 
