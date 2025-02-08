@@ -274,3 +274,5 @@ This is a list of optional settings, components etc. and links to learning mater
   * [GitHub Docs](https://docs.github.com/en)  
 
   * [Microsoft Visual Studio 2022 with C++](https://learn.microsoft.com/en-us/cpp/?view=msvc-170)  
+
+  * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/en/handbook/developers-handbook/finding-your-way-around/git-workflow)
