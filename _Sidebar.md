@@ -1,4 +1,4 @@
-- [MuseScore 3.7 Evolution](../)
+- [MuseScore 3.7 Evolution](../wiki)
 - [[Get and install]]
 - [[Changelog]]
 - [[Features]]
