@@ -14,7 +14,7 @@
 
 3.  Build MuseScore 3.7
 
-4.  Helpers (optional)
+4.  Helpers
 
 ---
 
