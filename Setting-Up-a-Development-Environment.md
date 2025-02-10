@@ -145,7 +145,7 @@ Click **Next** then follow the installation through to the end. (This install ca
 
 ![depd01](https://github.com/user-attachments/assets/10e3f4a9-f39f-4d21-9f61-d3286f373956)
 
-  * The **libx86** folder can be deleted since it is not needed for 64-bit builds.
+  * The **libx86** folder can be deleted, if you don't intend to build for 32-bit Windows.
 
 ---
 
@@ -257,15 +257,15 @@ The MuseScore source code and all dependencies are now ready for a build.
 
 This is a list of optional settings, components etc. and links to learning material
 
-#### 4.1 Using Qt Creator to edit .ui items
+#### 4.1 Using Qt Designer to edit .ui items
 
-  * Qt Creator can be used in standalone mode to edit .ui items seen in the solution, or it can be integrated into Visual Studio.
-  * To use standalone, simply open Qt Creator from the Windows start menu.
+  * Qt Designer can be used in standalone mode, directly or via Qt Creator, to edit .ui items seen in the solution, or it can be integrated into Visual Studio.
+  * To use standalone, simply open Qt Designer from the Windows start menu or via right-click on a .ui file and "Open with".
   * To integrate Qt Creator with Visual Studio
     * Right-click a **.ui** item in Visual Studio and select **Open With...**
-    * Select **Add** then enter the path of your Qt Creator **bin** folder
+    * Select **Add** then enter the path of your Qt Designer **bin** folder
     * Select **Set as Default** then press **OK**
-    * **.ui** items will now open in Qt Creator from within Visual Studio
+    * **.ui** items will now open in Qt Designer from within Visual Studio
 
 ![qt03](https://github.com/user-attachments/assets/1a30f5bc-aa82-4733-9314-d10208b15f34)
 
