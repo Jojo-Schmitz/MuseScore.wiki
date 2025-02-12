@@ -99,7 +99,10 @@ Install the software components to non cloud sync'd locations on your computer.
   * At **Select Components** tick **Archive** then press **Filter** to show older versions of Qt.  
   * Select **Qt 5.15.2** and other components as shown.
 
+    Note: Qt Design **Studio** is not needed, Qt Designer is, but comes as part of Qt Creator
+
 ![qt02](https://github.com/user-attachments/assets/6b32002f-9163-416c-933d-87c934b6f9f3)
+
 
 Click **Next** then follow the installation through to the end. (This install can take a little while.)
 
