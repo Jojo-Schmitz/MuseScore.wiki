@@ -251,8 +251,10 @@ The MuseScore source code and all dependencies are now ready for a build.
 
 ![Build01](https://github.com/user-attachments/assets/a3a910ce-0216-451a-bafc-55965393b754)
 
-  * This create MuseScore3.exe in the folder indicated before the **Install succeeded** message.
+  * This creates MuseScore3.exe in the folder indicated before the **Install succeeded** message.
   * Your personal version of **MuseScore 3.7 Evolution** is ready to run!
+
+    Note: only ever run MuseScore from the Install location, never from the Build location
 
 ---
 
@@ -262,7 +264,7 @@ This is a list of optional settings, components etc. and links to learning mater
 
 #### 4.1 Using Qt Designer to edit .ui items
 
-  * Qt Designer can be used in standalone mode, directly or via Qt Creator, to edit .ui items seen in the solution, or it can be integrated into Visual Studio.
+  * Qt Designer can be used in standalone mode, directly or via Qt Creator (which it is a part of), to edit .ui items seen in the solution, or it can be integrated into Visual Studio.
   * To use standalone, simply open Qt Designer from the Windows start menu or via right-click on a .ui file and "Open with".
   * To integrate Qt Creator with Visual Studio
     * Right-click a **.ui** item in Visual Studio and select **Open With...**
@@ -274,8 +276,8 @@ This is a list of optional settings, components etc. and links to learning mater
 
 #### 4.2 Learning Material
 
-  * [GitHub Docs](https://docs.github.com/en)  
+  * [GitHub Docs](https://docs.github.com)  
 
-  * [Microsoft Visual Studio 2022 with C++](https://learn.microsoft.com/en-us/cpp/?view=msvc-170)  
+  * [Microsoft Visual Studio 2022 with C++](https://learn.microsoft.com/cpp/?view=msvc-170)  
 
-  * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/en/handbook/developers-handbook/finding-your-way-around/git-workflow)
+  * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/handbook/developers-handbook/finding-your-way-around/git-workflow)
