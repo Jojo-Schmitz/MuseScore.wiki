@@ -4,7 +4,7 @@
 
 1. Download and Install Software Components
 
-   * Microsoft Visual Studio 
+   * Microsoft Visual Studio
    * Qt
    * JACK  
    * 7-Zip  
@@ -148,18 +148,18 @@ Click **Next** then follow the installation through to the end. (This install ca
 
 ![depd01](https://github.com/user-attachments/assets/10e3f4a9-f39f-4d21-9f61-d3286f373956)
 
-  * The **libx86** folder can be deleted, if you don't intend to build for 32-bit Windows.
+  * The **libx86** folder can get deleted, if you don't intend to build for 32-bit Windows. Likewise for the libx64 folder and 64-bit Windows.
 
 ---
 
 This completes the software installation.  
-The next step is to download the MuseScore 3.7.0 source code and to configure Visual Studio to build the executable.
+The next step is to download the MuseScore 3.7.0 source code and to configure Visual Studio to build the MuseScore executable.
 
 ---
 
 ### 2. Download MuseScore 3.7 Evolution Source Code
 
-  * The source code is hosted on **GitHub** in a repository owned by **Jojo Schmitz**.
+  * The source code is hosted on **GitHub** in a repository owned by **Joachim 'Jojo' Schmitz**.
   * You first need to make your own GitHub copy of this repository. This is called a **fork**.
   * Then you need to clone your copy to your local computer.
 
@@ -186,7 +186,7 @@ The page should look like this:
 
 ---
 
-### 2.2 Cloning your personal fork to your local computer
+### 2.2 Cloning Your Personal Fork to Your Local Computer
 
   * Open Visual Studio 2022
   * Choose **Continue without code**
@@ -208,7 +208,7 @@ The page should look like this:
 
 ---
 
-### 2.3 Add the MuseScore 3 dependencies to your local repo
+### 2.3 Add the MuseScore 3 Dependencies to Your Local Repo
 
   * Move the **dependencies** folder created in step 1.2.5 into your cloned repo.
 
@@ -262,7 +262,7 @@ The MuseScore source code and all dependencies are now ready for a build.
 
 This is a list of optional settings, components etc. and links to learning material
 
-#### 4.1 Using Qt Designer to edit .ui items
+#### 4.1 Using Qt Designer to Edit .ui Items
 
   * Qt Designer can be used in standalone mode, directly or via Qt Creator (which it is a part of), to edit .ui items seen in the solution, or it can be integrated into Visual Studio.
   * To use standalone, simply open Qt Designer from the Windows start menu or via right-click on a .ui file and "Open with".
