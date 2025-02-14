@@ -285,4 +285,6 @@ This is a list of optional settings, components etc. and links to learning mater
 
   * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/handbook/developers-handbook/finding-your-way-around/git-workflow)  
 
+  * [CMake in Visual Studio 2022](https://learn.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170)  
+
   * [A CMake Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
