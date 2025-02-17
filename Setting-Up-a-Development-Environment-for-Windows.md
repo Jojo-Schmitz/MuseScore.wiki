@@ -182,14 +182,14 @@ The page should look like this:
 ![fork02](https://github.com/user-attachments/assets/428ae1e3-b2c1-4d3c-a0b4-b5836b6d5ab9)
 
   * Click the **Create Fork** button at the bottom-right.
-  * It only takes seconds to create the fork.  
-  * This is your own personal copy of the MuseScore 3.x repository and it is ready to be cloned to your local computer.
+  * It only takes seconds to create your new repository, which is a copy of Jojo's 3.x branch.  
+  * Your repository is now ready to be cloned to your local computer.
 
 ![fork03](https://github.com/user-attachments/assets/d5bc5959-a525-4801-aaba-deb9122d06cc)
 
 ---
 
-### 2.2 Cloning Your Personal Repository to Your Local Computer
+### 2.2 Cloning Your Repository to Your Local Computer
 
   * Open Visual Studio 2022
   * Choose **Continue without code**
