@@ -189,7 +189,7 @@ The page should look like this:
 
 ---
 
-### 2.2 Cloning Your Personal Fork to Your Local Computer
+### 2.2 Cloning Your Personal Repository to Your Local Computer
 
   * Open Visual Studio 2022
   * Choose **Continue without code**
