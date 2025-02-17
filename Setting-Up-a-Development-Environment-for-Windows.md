@@ -166,7 +166,7 @@ The next step is to download the MuseScore 3.7.0 source code and to configure Vi
   * You first need to make your own GitHub copy of this repository. This is called a **fork**.
   * Then you need to clone your copy to your local computer.
 
-### 2.1 Forking the MuseScore 3.x Repository
+### 2.1 Forking the MuseScore 3.x Branch
 
   * Sign in to [GitHub](https://github.com/)
   * If you don't already have an account then [sign up for a free account](https://github.com/)
