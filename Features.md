@@ -87,6 +87,8 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
 
 * Commercial Fonts
+  * Chaconne Ex (the font from the Japanese version of Finale):
+    https://stonemusic.stores.jp/items/67176151ce1b810155a57f25
   * Music Type Foundry.
     Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at&nbsp;$1.
     - MTF Arnold
@@ -106,6 +108,8 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it may not work. Instead you can try the attached ones:
       - [aloisenu_json.zip](../files/10918441/aloisenu_json.zip)
       - [AloisenGrooveU_json.zip](../files/10932162/AloisenGrooveU_json.zip)
+
+For a preview of the fonts, see https://elbsound.studio/music-font-comparison.php
 
 ## Tab Layout improvements 
   - Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff
