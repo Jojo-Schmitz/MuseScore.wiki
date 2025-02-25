@@ -1,1 +1,1 @@
-* [Setting up a Development Environment for What Windows](https://github.com/Jojo-Schmitz/MuseScore/wiki/Setting-Up-a-Development-Environment-for-Windows)
+* [Setting up a Development Environment for Windows](https://github.com/Jojo-Schmitz/MuseScore/wiki/Setting-Up-a-Development-Environment-for-Windows)
