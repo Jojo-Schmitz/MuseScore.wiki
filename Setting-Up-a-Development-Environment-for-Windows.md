@@ -14,8 +14,6 @@
 
 3.  Build MuseScore 3.7
 
-4.  Helpers
-
 ---
 
 ### 1. Software Components
@@ -258,35 +256,3 @@ The MuseScore source code and all dependencies are now ready for a build.
   * Your personal version of **MuseScore 3.7 Evolution** is ready to run!
 
     Note: only ever run MuseScore from the Install location, never from the Build location
-
----
-
-### 4. Helpers
-
-This is a list of optional settings, components etc. and links to learning material
-
-#### 4.1 Using Qt Designer to Edit .ui Items
-
-  * Qt Designer can be used in standalone mode, directly or via Qt Creator (which it is a part of), to edit .ui items seen in the solution, or it can be integrated into Visual Studio.
-  * To use standalone, simply open Qt Designer from the Windows start menu or via right-click on a .ui file and "Open with".
-  * To integrate Qt Creator with Visual Studio
-    * Right-click a **.ui** item in Visual Studio and select **Open With...**
-    * Select **Add** then enter the path of your Qt Designer **bin** folder
-    * Select **Set as Default** then press **OK**
-    * **.ui** items will now open in Qt Designer from within Visual Studio
-
-![qt03](https://github.com/user-attachments/assets/1a30f5bc-aa82-4733-9314-d10208b15f34)
-
-#### 4.2 Learning Material
-
-  * [GitHub Docs](https://docs.github.com)  
-
-  * [Microsoft Visual Studio 2022 with C++](https://learn.microsoft.com/cpp/?view=msvc-170)  
-
-  * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/handbook/developers-handbook/finding-your-way-around/git-workflow)  
-
-  *  [Git in Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/version-control/git-with-visual-studio?view=vs-2022)  
-
-  * [CMake in Visual Studio 2022](https://learn.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170)  
-
-  * [A CMake Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
