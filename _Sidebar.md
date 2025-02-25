@@ -6,3 +6,4 @@
 - [Pull requests](../pulls)
 - [[Developers' guide]]
     - [[Setting up a development environment for Windows]]
+    - [[Documentation for Developers]]
