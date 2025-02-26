@@ -14,16 +14,12 @@
 
 ## 2. Links to Learning Material
 
-  * [GitHub Docs](https://docs.github.com)  
-
-  *  [Git in Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/version-control/git-with-visual-studio?view=vs-2022)  
-
+  * [GitHub Docs](https://docs.github.com)
+  * [Git in Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/version-control/git-with-visual-studio?view=vs-2022)  
   * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/handbook/developers-handbook/finding-your-way-around/git-workflow)  
-
-  * [CMake in Visual Studio 2022](https://learn.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170)  
-
+  * [CMake Official Homepage](https://cmake.org/)
   * [A CMake Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)  
-
+  * [CMake in Visual Studio 2022](https://learn.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170)  
   * [Microsoft Visual Studio 2022 with C++](https://learn.microsoft.com/cpp/?view=msvc-170)  
 
   * [MuseScore Plugins API](https://musescore.github.io/MuseScore_PluginAPI_Docs/plugins/html/class_ms_1_1_plugin_a_p_i_1_1_plugin_a_p_i.html)
