@@ -1,6 +1,6 @@
-### 1. Optional settings, components etc.
+## 1. Optional settings, components etc.
 
-#### 1.1 Using Qt Designer to Edit .ui Items
+### 1.1 Using Qt Designer to Edit .ui Items
 
   * Qt Designer can be used in standalone mode, directly or via Qt Creator (which it is a part of), to edit .ui items seen in the solution, or it can be integrated into Visual Studio.
   * To use standalone, simply open Qt Designer from the Windows start menu or via right-click on a .ui file and "Open with".
@@ -12,7 +12,7 @@
 
 ![qt03](https://github.com/user-attachments/assets/1a30f5bc-aa82-4733-9314-d10208b15f34)
 
-### 2. Links to Learning Material
+## 2. Links to Learning Material
 
   * [GitHub Docs](https://docs.github.com)  
 
