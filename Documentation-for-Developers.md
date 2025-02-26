@@ -1,4 +1,11 @@
-## 1. Optional settings, components etc.
+### Contents
+
+1. Optional Settings and Components
+2. Links to Learning Materials
+
+---
+  
+## 1. Optional Settings and Components
 
 ### 1.1 Using Qt Designer to Edit .ui Items
 
@@ -12,7 +19,7 @@
 
 ![qt03](https://github.com/user-attachments/assets/1a30f5bc-aa82-4733-9314-d10208b15f34)
 
-## 2. Links to Learning Material
+## 2. Links to Learning Materials
 
   * [GitHub Docs](https://docs.github.com)
   * [Git in Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/version-control/git-with-visual-studio?view=vs-2022)  
