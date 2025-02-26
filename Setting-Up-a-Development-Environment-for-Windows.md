@@ -253,6 +253,6 @@ The MuseScore source code and all dependencies are now ready for a build.
 ![Build01](https://github.com/user-attachments/assets/a3a910ce-0216-451a-bafc-55965393b754)
 
   * This creates MuseScore3.exe in the folder indicated before the **Install succeeded** message.
-  * Your personal version of **MuseScore 3.7 Evolution** is ready to run!
+  * Your local version of **MuseScore 3.7 Evolution** is ready to run!
 
     Note: Run MuseScore from the install location, not from the build location.
