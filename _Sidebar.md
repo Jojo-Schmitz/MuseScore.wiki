@@ -4,6 +4,6 @@
 - [[Features]]
 - [Issues](../issues)
 - [Pull requests](../pulls)
-- [[Developers' guide]]
+- [[Developers' Guide]]
     - [[Setting up a development environment for Windows]]
     - [[Documentation for Developers]]
