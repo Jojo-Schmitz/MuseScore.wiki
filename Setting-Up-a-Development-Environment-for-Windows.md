@@ -255,4 +255,4 @@ The MuseScore source code and all dependencies are now ready for a build.
   * This creates MuseScore3.exe in the folder indicated before the **Install succeeded** message.
   * Your personal version of **MuseScore 3.7 Evolution** is ready to run!
 
-    Note: only ever run MuseScore from the Install location, never from the Build location
+    Note: Run MuseScore from the install location, not from the Build location.
