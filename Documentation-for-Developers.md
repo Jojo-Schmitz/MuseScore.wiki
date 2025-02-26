@@ -9,9 +9,9 @@
 
 ### 1.1 Using Qt Designer to Edit .ui Items
 
-  * Qt Designer can be used in standalone mode, directly or via Qt Creator (which it is a part of), to edit .ui items seen in the solution, or it can be integrated into Visual Studio.
-  * To use standalone, simply open Qt Designer from the Windows start menu or via right-click on a .ui file and "Open with".
-  * To integrate Qt Creator with Visual Studio
+  * Qt Designer can be used in standalone mode or via Qt Creator to edit **.ui** items seen in the solution.
+  * To use standalone, simply open Qt Designer from the Windows start menu or via right-click on a **.ui** file and select "Open with".
+  * To integrate Qt Creator into Visual Studio
     * Right-click a **.ui** item in Visual Studio and select **Open With...**
     * Select **Add** then enter the path of your Qt Designer **bin** folder
     * Select **Set as Default** then press **OK**
