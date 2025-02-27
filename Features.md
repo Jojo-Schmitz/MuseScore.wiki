@@ -91,11 +91,11 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
     https://stonemusic.stores.jp/items/67176151ce1b810155a57f25
   * Music Type Foundry:
     https://www.notationcentral.com/product-tag/mtf/
-    - MTF Arnold
-    - MTF Beethoven
-    - MTF Cadence
-    - MTF Haydn
-    - MTF Scorlatti
+    - MTF-Arnold-SMuFL
+    - MTF-Beethoven-SMuFL
+    - MTF-Cadence-SMuFL
+    - MTF-Haydn-SMuFL
+    - MTF-Scorlatti-SMuFL
   * Also sold LS Iris by Luis Salgueiro. But the business closed down. It seems the fonts cannot be obtained anymore.
   * Norfonts:
     https://norfonts.ma/en/product-tag/dorico/
