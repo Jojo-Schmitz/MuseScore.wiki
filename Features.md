@@ -89,8 +89,8 @@ This page lists some features MuseScore 3 Evolution has, which Mu4 does not (yet
 * Commercial Fonts
   * Chaconne Ex (the font from the Japanese version of Finale):
     https://stonemusic.stores.jp/items/67176151ce1b810155a57f25
-  * Music Type Foundry.
-    Abraham Lee used to sell Smufl versions of his Lilypond fonts. Personal licences were available at&nbsp;$1.
+  * Music Type Foundry:
+    https://www.notationcentral.com/product-tag/mtf/
     - MTF Arnold
     - MTF Beethoven
     - MTF Cadence
