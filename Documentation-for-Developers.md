@@ -51,6 +51,6 @@
 ### 3.1 Changing options in CMakeList.txt  
 
 Changing options in CMakeList.txt requires a re-build of the CMake cache.
-  * In MSVS 2022, from the **Project** menu select **Delete Cache and Reconfigure**.   
+  * In MS VS 2022, from the **Project** menu select **Delete Cache and Reconfigure**.   
 
 See [Disabling CMake option has no effect](https://stackoverflow.com/questions/35744647/disabling-cmake-option-has-no-effect) for more details.
