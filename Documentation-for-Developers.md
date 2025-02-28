@@ -1,7 +1,8 @@
 ### Contents
 
-1. Optional Settings and Components
-2. Links to Learning Materials
+1. [Optional settings and components](#1-optional-settings-and-components)
+2. [Links to learning materials](#2-links-to-learning-materials)
+3. [Tips & Tricks](#3-tips--tricks)
 
 ---
   
@@ -19,14 +20,36 @@
 
 ![qt03](https://github.com/user-attachments/assets/1a30f5bc-aa82-4733-9314-d10208b15f34)
 
+---
+
 ## 2. Links to Learning Materials
+
+### 2.1 GitHub
 
   * [GitHub Docs](https://docs.github.com)
   * [Git in Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/version-control/git-with-visual-studio?view=vs-2022)  
-  * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/handbook/developers-handbook/finding-your-way-around/git-workflow)  
+
+### 2.2 CMake
+
   * [CMake Official Homepage](https://cmake.org/)
   * [A CMake Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)  
   * [CMake in Visual Studio 2022](https://learn.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170)  
+
+### 2.3 MuseScore
+
+  * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/handbook/developers-handbook/finding-your-way-around/git-workflow)  
+  * [MuseScore Plugins API](https://musescore.github.io/MuseScore_PluginAPI_Docs/plugins/html/class_ms_1_1_plugin_a_p_i_1_1_plugin_a_p_i.html)
+
+### 2.4 Microsoft Visual Studio
+
   * [Microsoft Visual Studio 2022 with C++](https://learn.microsoft.com/cpp/?view=msvc-170)  
 
-  * [MuseScore Plugins API](https://musescore.github.io/MuseScore_PluginAPI_Docs/plugins/html/class_ms_1_1_plugin_a_p_i_1_1_plugin_a_p_i.html)
+---
+
+## 3. Tips & Tricks
+
+### 3.1 Changing options in CMakeList.txt  
+
+  Changing 
+
+See [Disabling CMake option has no effect](https://stackoverflow.com/questions/35744647/disabling-cmake-option-has-no-effect)
