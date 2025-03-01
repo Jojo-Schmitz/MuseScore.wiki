@@ -45,7 +45,6 @@
 ### 2.4 Microsoft Visual Studio
 
   * [Microsoft Visual Studio 2022 with C++](https://learn.microsoft.com/cpp/?view=msvc-170)  
-  * [CMake Projects in Visual Studio](https://learn.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170)
 
 ---
 
