@@ -18,7 +18,7 @@
     * Select **Set as Default** then press **OK**
     * **.ui** items will now open in Qt Designer from within Visual Studio
 
-![qt03](https://github.com/user-attachments/assets/1a30f5bc-aa82-4733-9314-d10208b15f34)
+    ![qt03](https://github.com/user-attachments/assets/1a30f5bc-aa82-4733-9314-d10208b15f34)
 
 ---
 
@@ -55,7 +55,9 @@
 
 Changing options in CMakeList.txt requires a re-build of the CMake cache.
 
-  * In Microsoft Visual Studio 2022, from the **Project** menu select **Delete Cache and Reconfigure**.   
+  * In Microsoft Visual Studio 2022, from the **Project** menu select **Delete Cache and Reconfigure**.
+   
+    ![DeleteCache](https://github.com/user-attachments/assets/7e417b0e-4600-45d9-bec5-fa174ddc1d9b)
 
-See StackOverflow discussion: [Disabling CMake option has no effect](https://stackoverflow.com/questions/35744647/disabling-cmake-option-has-no-effect) for more details.
+  * See StackOverflow discussion: [Disabling CMake option has no effect](https://stackoverflow.com/questions/35744647/disabling-cmake-option-has-no-effect) for more details.
 
