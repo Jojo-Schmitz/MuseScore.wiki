@@ -35,7 +35,7 @@
   * [A CMake Tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)  
   * [CMake in Visual Studio 2022](https://learn.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-170)  
 
-### 2.3 MuseScore
+### 2.3 MuseScore 3.x
 
   * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/handbook/developers-handbook/finding-your-way-around/git-workflow)
   * [MuseScore Developers' Handbook: Exploring Code and Data Structures](https://musescore.org/en/handbook/developers-handbook/finding-your-way-around/exploring-code-and-data-structures)
