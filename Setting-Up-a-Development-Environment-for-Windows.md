@@ -2,7 +2,7 @@
 
 ### Overview
 
-1. Download and Install Software Components
+1. [Download and Install Software Components](#1-software-components)
 
    * Microsoft Visual Studio
    * Qt
@@ -10,9 +10,9 @@
    * 7-Zip  
    * MuseScore 3 Dependencies  
 
-2.  Download MuseScore 3.7 Source Code
+2.  [Download MuseScore 3.7 Source Code](#2-download-musescore-37-evolution-source-code)
 
-3.  Build MuseScore 3.7
+3.  [Build MuseScore 3.7](#3-build-musescore-37)
 
 ---
 
@@ -51,9 +51,9 @@ You can skip download and installation of components that you already have insta
 
   Download directly from this link: [MuseScore 3 Dependencies](https://s3.amazonaws.com/utils.musescore.org/dependencies.7z)
 
-You now have all the required software in your downloads folder:  
+* You now have all the required software in your downloads folder:  
 
-![dev01](https://github.com/user-attachments/assets/c3141b0d-c803-4ffc-9abc-322a1ca39f84)
+    ![dev01](https://github.com/user-attachments/assets/c3141b0d-c803-4ffc-9abc-322a1ca39f84)
 
 ---
 
@@ -112,7 +112,7 @@ Click **Next** then follow the installation through to the end. (This install ca
   * Open Windows Settings and search for **env**
   * Select **Edit the system environment variables**
 
-![sys01](https://github.com/user-attachments/assets/a6dc3945-e81e-4c94-8d43-84305c675557)
+    ![sys01](https://github.com/user-attachments/assets/a6dc3945-e81e-4c94-8d43-84305c675557)
 
   * Click the **Environment Variables** button
   * In **System Variables**, select **Path** then **Edit**
@@ -120,7 +120,7 @@ Click **Next** then follow the installation through to the end. (This install ca
   * You can type it in manually or browse for it
   * Example:
 
-![sys02](https://github.com/user-attachments/assets/65b97e6e-df50-4536-b8fc-35769a338f35)
+    ![sys02](https://github.com/user-attachments/assets/65b97e6e-df50-4536-b8fc-35769a338f35)
 
   * Click **OK** then **OK** to confirm the change
 
@@ -130,7 +130,7 @@ Click **Next** then follow the installation through to the end. (This install ca
 
   * Run the installer. Follow the prompts.
 
-![jack](https://github.com/user-attachments/assets/1e744f00-26af-4cec-9ce8-1e45a5c5111e)
+    ![jack](https://github.com/user-attachments/assets/1e744f00-26af-4cec-9ce8-1e45a5c5111e)
 
 ---
 
@@ -138,7 +138,7 @@ Click **Next** then follow the installation through to the end. (This install ca
 
   * Run the installer. Follow the prompts.
 
-![7zip](https://github.com/user-attachments/assets/966f535c-25fc-4735-b2fc-697399f1b695)
+    ![7zip](https://github.com/user-attachments/assets/966f535c-25fc-4735-b2fc-697399f1b695)
 
 ---
 
@@ -147,7 +147,7 @@ Click **Next** then follow the installation through to the end. (This install ca
   * Open the downloaded **dependencies.7z** file and select **Extract** to extract the contents.
   * This create a **dependencies** folder with these contents:  
 
-![depd01](https://github.com/user-attachments/assets/10e3f4a9-f39f-4d21-9f61-d3286f373956)
+    ![depd01](https://github.com/user-attachments/assets/10e3f4a9-f39f-4d21-9f61-d3286f373956)
 
   * The **libx86** folder can get deleted, if you don't intend to build for 32-bit Windows. Likewise for the libx64 folder and 64-bit Windows.
 
@@ -177,13 +177,13 @@ The page should look like this:
   * Click on the **Fork** button near the top-right of the page
   * Choose a name for your copy of the repository
 
-![fork02](https://github.com/user-attachments/assets/428ae1e3-b2c1-4d3c-a0b4-b5836b6d5ab9)
+    ![fork02](https://github.com/user-attachments/assets/428ae1e3-b2c1-4d3c-a0b4-b5836b6d5ab9)
 
   * Click the **Create Fork** button at the bottom-right.
   * It only takes seconds to create your new repository, which is a copy of Jojo's 3.x branch.  
   * Your repository is now ready to be cloned to your local computer.
 
-![fork03](https://github.com/user-attachments/assets/d5bc5959-a525-4801-aaba-deb9122d06cc)
+    ![fork03](https://github.com/user-attachments/assets/d5bc5959-a525-4801-aaba-deb9122d06cc)
 
 ---
 
@@ -198,12 +198,12 @@ The page should look like this:
     * Note: The details shown below are only my examples
     * Make sure to use the values for your personal repository and preferred path
 
-![Repo01](https://github.com/user-attachments/assets/b504b4f0-2f2a-4d95-a14b-01847875ba0b)
+    ![Repo01](https://github.com/user-attachments/assets/b504b4f0-2f2a-4d95-a14b-01847875ba0b)
 
   * Click the **Clone** button
   * Wait while your repository is cloned from GitHub to your local computer
 
-![Repo02](https://github.com/user-attachments/assets/7b6da9ab-f5bc-4377-8133-698ec3076e53)
+    ![Repo02](https://github.com/user-attachments/assets/7b6da9ab-f5bc-4377-8133-698ec3076e53)
 
   * Close Visual Studio
 
@@ -213,7 +213,7 @@ The page should look like this:
 
   * Move the **dependencies** folder created in step 1.2.5 into your cloned repo.
 
-![Repo03](https://github.com/user-attachments/assets/8b9f5b30-84ac-4eca-843c-a4d45ba7acab)
+    ![Repo03](https://github.com/user-attachments/assets/8b9f5b30-84ac-4eca-843c-a4d45ba7acab)
 
 ---
 
@@ -223,7 +223,7 @@ The page should look like this:
   * From the **Extensions** menu select **Qt VS Tools** and then **Qt Versions**
   * Click on **Autodetect** to finish the setup
 
-![vs02](https://github.com/user-attachments/assets/1285c1f8-13ac-4cb7-aa13-9e6d937e2cf7)
+    ![vs02](https://github.com/user-attachments/assets/1285c1f8-13ac-4cb7-aa13-9e6d937e2cf7)
 
 ---
 
@@ -239,20 +239,36 @@ The MuseScore source code and all dependencies are now ready for a build.
   * Select your MuseScore 3.7 Repo folder
   * This will start **CMake** which should complete with the message **CMake generation finished**
 
-![CMake01](https://github.com/user-attachments/assets/48efd342-c5d3-461b-80e4-4a95138026cf)
+    ![CMake01](https://github.com/user-attachments/assets/48efd342-c5d3-461b-80e4-4a95138026cf)
 
   * Set the **Target System** to **Local Machine** and **Configuration** to **x64 Release**
 
-![CMake02](https://github.com/user-attachments/assets/65331bd4-4dd2-476d-ab02-6aa9859c5899)
+    ![CMake02](https://github.com/user-attachments/assets/65331bd4-4dd2-476d-ab02-6aa9859c5899)
 
   * This will re-run **CMake** which should again finish with **CMake generation finished**
   * From the **Build** menu select **Build All**
   * This will process the local repo and should complete with the message **Build All succeeded.**
   * From the **Build** menu select **Install mscore** which should finish with **Install succeeded.**
 
-![Build01](https://github.com/user-attachments/assets/a3a910ce-0216-451a-bafc-55965393b754)
+    ![Build01](https://github.com/user-attachments/assets/a3a910ce-0216-451a-bafc-55965393b754)
 
   * This creates MuseScore3.exe in the folder indicated before the **Install succeeded** message.
   * Your local version of **MuseScore 3.7 Evolution** is ready to run!
 
     Note: Run MuseScore from the install location, not from the build location.
+
+### 3.2 Tidy up
+
+MSVC 2022 will build the solution in the **out** folder and this will trigger many items in the **Git** change log:
+
+![gitignore01](https://github.com/user-attachments/assets/5e218a87-54b7-4379-b34d-54deffcaa27a)
+
+These are not relevant to any upstream changes and can be excluded from the change log.
+
+  * Add **out** after **dependencies** in the **.gitignore** file to disregard files in the build's **out** folder:
+
+    ![gitignore02](https://github.com/user-attachments/assets/b90ce14c-8428-4c52-a940-4e541777929f)
+
+  * Now the change log will be reflect only 'real' changes:
+
+    ![gitignore03](https://github.com/user-attachments/assets/14d32864-84f6-46bb-a791-f05c0961849c)
