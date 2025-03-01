@@ -37,7 +37,9 @@
 
 ### 2.3 MuseScore
 
-  * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/handbook/developers-handbook/finding-your-way-around/git-workflow)  
+  * [MuseScore Developers' Handbook: Git Workflow](https://musescore.org/handbook/developers-handbook/finding-your-way-around/git-workflow)
+  * [MuseScore Developers' Handbook: Exploring Code and Data Structures](https://musescore.org/en/handbook/developers-handbook/finding-your-way-around/exploring-code-and-data-structures)
+  * [MuseScore Developers' Handbook: Coding Rules](https://musescore.org/en/handbook/developers-handbook/finding-your-way-around/musescore-coding-rules)
   * [MuseScore Plugins API](https://musescore.github.io/MuseScore_PluginAPI_Docs/plugins/html/class_ms_1_1_plugin_a_p_i_1_1_plugin_a_p_i.html)
 
 ### 2.4 Microsoft Visual Studio
