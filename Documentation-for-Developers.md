@@ -46,6 +46,11 @@
 
   * [Microsoft Visual Studio 2022 with C++](https://learn.microsoft.com/cpp/?view=msvc-170)  
 
+### 2.5 Qt
+
+  * [Qt Tutorial for Beginners](https://wiki.qt.io/Qt_for_Beginners)
+  * [Qt Documentaton](https://doc.qt.io/)
+
 ---
 
 ## 3. Tips & Tricks
