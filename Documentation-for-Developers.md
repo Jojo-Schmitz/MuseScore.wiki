@@ -48,7 +48,7 @@
 
 ### 2.5 Qt
 
-  * [Qt Tutorial for Beginners](https://wiki.qt.io/Qt_for_Beginners)
+  * [Qt Tutorial for Beginners](https://wiki.qt.io/Qt_for_Beginners) - worth reading all of this short document
   * [Qt Documentaton](https://doc.qt.io/)
 
 ---
