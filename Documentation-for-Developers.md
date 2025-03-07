@@ -26,8 +26,9 @@
 
 ### 2.1 GitHub
 
-  * [GitHub Docs](https://docs.github.com)
-  * [Git in Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/version-control/git-with-visual-studio?view=vs-2022)  
+  * [GitHub Docs](https://docs.github.com) Official documentation
+  * [Git in Visual Studio 2022](https://learn.microsoft.com/en-us/visualstudio/version-control/git-with-visual-studio?view=vs-2022) from Microsoft Learn
+  * [Git and Github Tutorial for Beginners](https://youtu.be/3RjQznt-8kE) A 12-part series of short YouTube videos.
 
 ### 2.2 CMake
 
