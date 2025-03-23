@@ -66,3 +66,9 @@ Changing options in CMakeList.txt requires a re-build of the CMake cache.
 
   * See StackOverflow discussion: [Disabling CMake option has no effect](https://stackoverflow.com/questions/35744647/disabling-cmake-option-has-no-effect) for more details.
 
+### 3.2 Output debug messages to a file
+
+In Win 11, Qt QDebug sends debug messages of [the debug build](https://musescore.org/en/developers-handbook/how-use-debug-version-musescore) to Terminal/conhost by default, which [does not have "disable word wrap" option](https://github.com/microsoft/terminal/issues/1860#issuecomment-2625554083) unlike previous cmd.
+
+To write to a log file instead, edit [
+mscoreMessageHandler in mscore\musescore.cpp](https://github.com/Jojo-Schmitz/MuseScore/blob/3d008bc248fa2da1c895ef99cdbd21f4f83b25fd/mscore/musescore.cpp#L3969) as suggested on https://stackoverflow.com/questions/4954140/how-to-redirect-qdebug-qwarning-qcritical-etc-output/11202102#11202102. Find it under `out\install\x64-debug\bin` or `msvc.install_x64\bin`.
