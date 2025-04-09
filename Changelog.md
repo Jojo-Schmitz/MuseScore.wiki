@@ -3,6 +3,5 @@ The full changelog can be always be viewed at https://github.com/musescore/MuseS
 TODO: A condensed changelog should get added here, one day...
 
 Quite a lot has been done to MusicXML im- and export, to bring/keep this version on par with MuseScore 4.x.
-Also backwards compatibility, the ability to read all 4.x scores, has been implemented.
 
 See also [MuseScore 3 Evolution Features](Features)
