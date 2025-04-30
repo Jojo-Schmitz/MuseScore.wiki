@@ -3,7 +3,7 @@
 ## Pre-requisites for Installation
 
 * A computer meeting the specification for running 3.6.2. (See also [Musescore 3 Installation Guide](https://musescore.org/en/handbook/3/installation))<br>
-   Note: Actually for Mac it needs to be 10.13 at least rather than 10.10.
+   Note: Actually for Mac it needs to be macOS 10.13 at least rather than macOS 10.10.
 
 * An OS which can extract .zip archives **and** .7z archives (like the latest Windows 11)<br>
  -- or --<br>
