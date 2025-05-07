@@ -3,7 +3,7 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
 ## Option to disable new score wizard
   To be found in the Advanced preferences under 'ui/application/useNewWizard'.
   Contributed by [@coding-moding](/coding-moding).<br>
-  (see also issue [#690](../issues/690))
+  (see also issue [#690](../issues/690) and pull request [#700](../pull/700))
 
 ## Option to disable mouse-based note entry
   To be found in the Advanced preferences.
