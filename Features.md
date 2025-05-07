@@ -7,7 +7,7 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
 
 ## Option to disable mouse-based note entry
   To be found in the Advanced preferences under 'ui/score/noteEntry/disableMouseEntry' .
-  Also a keyboard shortcut to toggle is possible to be set up.
+  Also a keyboard shortcut to toggle this is possible to be set up.
 
 ## Reading/importing Mu4 scores
   __NEW:__ As of today (30 May 2024) the Mu4 import includes all style settings (which have a counterpart in Mu3), special kudos to [@worldwideweary](/worldwideweary)!<br>
