@@ -72,12 +72,12 @@ Note: Mu4 will be able to do this too, as of version 4.6.
   * GoldenAge:
     https://github.com/benwiggy/GoldenAge
   * Ekmelos:
-    http://www.ekmelic-music.org/en/extra/ekmelos.htm
+    http://www.ekmelic-music.org/en/extra/ekmelos.htm<br>
+    But see also issue [#928](../issues/928) and pull request [#929](../pull/929)
   * eNote legato:
     https://github.com/eNote-GmbH/Legato
   * Leipzig (verovio):
-    https://github.com/rism-digital/verovio/tree/develop/fonts<br>
-    But see also issue [#928](../issues/928) and pull request [#929](../pull/929)
+    https://github.com/rism-digital/verovio/tree/develop/fonts
   * Sebastian by Florian Kretlow:
     https://github.com/fkretlow/sebastian/releases
   * Valerio by Ben Byram-Wigfield (aka benwiggy):
