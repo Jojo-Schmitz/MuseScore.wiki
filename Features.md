@@ -76,10 +76,10 @@ Note: Mu4 will be able to do this too, as of version 4.6.
   * eNote legato:
     https://github.com/eNote-GmbH/Legato
   * Leipzig (verovio):
-    https://github.com/rism-digital/verovio/tree/develop/fonts
-  * Sebastian by Florian Kretlow:
-    https://github.com/fkretlow/sebastian/releases<br>
+    https://github.com/rism-digital/verovio/tree/develop/fonts<br>
     But see also issue [#928](../issues/928) and pull request [#929](../pull/929)
+  * Sebastian by Florian Kretlow:
+    https://github.com/fkretlow/sebastian/releases
   * Valerio by Ben Byram-Wigfield (aka benwiggy):
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.<br>
