@@ -112,7 +112,8 @@ Note: Mu4 will be able to do this too, as of version 4.6.
     Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no .json file os provided.
     A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it may not work. Instead you can try the attached ones:
       - [aloisenu_json.zip](../files/10918441/aloisenu_json.zip)
-      - [AloisenGrooveU_json.zip](../files/10932162/AloisenGrooveU_json.zip)
+      - [AloisenGrooveU_json.zip](../files/10932162/AloisenGrooveU_json.zip)<br>
+   Note: AloisenGrooveU doesn't work in Mu4.6
 
 For a preview of the fonts, see https://elbsound.studio/music-font-comparison.php
 
