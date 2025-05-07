@@ -3,7 +3,7 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
 ## Option to disable new score wizard
   To be found in the Advanced preferences under 'ui/application/useNewWizard'.
   Contributed by [@coding-moding](/coding-moding).<br>
-  (see also issue [#690](../../issues/690))
+  (see also issue [#690](../issues/690))
 
 ## Option to disable mouse-based note entry
   To be found in the Advanced preferences.
@@ -14,12 +14,12 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
   Note: This is work in progress, for every new Mu4 version...
 
   Known restrictions:
-  - Anything new in Mu4 (and not yet backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats, new style settings, etc.) and so get lost, but also may cause other issues ([report](../../issues/new) them!).
+  - Anything new in Mu4 (and not yet backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats, new style settings, etc.) and so get lost, but also may cause other issues ([report](../issues/new) them!).
   - Linked parts are ignored, you'd need to generate and format them again.
   - You'll see an "error" message like this:<br>
     ![Screenshot 2024-04-30 165213](../assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)<br>
-    This isn't really an error, so just hit "Ignore" (see also issue [#173](../../issues/173)).
-<!--  - Saving a score online should work (it does for me), but apparently it doesn't for everyone, see issue [#261](../../issues/261), as a workaround use MuseScore 3.6.2 to do the upload.-->
+    This isn't really an error, so just hit "Ignore" (see also issue [#173](../issues/173)).
+<!--  - Saving a score online should work (it does for me), but apparently it doesn't for everyone, see issue [#261](../issues/261), as a workaround use MuseScore 3.6.2 to do the upload.-->
 
 ## Using external SMuFL fonts
 
@@ -54,7 +54,7 @@ Note: Mu4 will be able to do this too, as of version 4.6.
 * SIL Font Licence
   * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
-    (Workaround for issue [#405](../../issues/405))
+    (Workaround for issue [#405](../issues/405))
   * Finale SMuFL Fonts:
     https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
     - Finale Ash
@@ -79,11 +79,11 @@ Note: Mu4 will be able to do this too, as of version 4.6.
     https://github.com/rism-digital/verovio/tree/develop/fonts
   * Sebastian by Florian Kretlow:
     https://github.com/fkretlow/sebastian/releases<br>
-    But see also issue [#928](../../issues/928) and pull request [#929](../../pull/929)
+    But see also issue [#928](../issues/928) and pull request [#929](../pull/929)
   * Valerio by Ben Byram-Wigfield (aka benwiggy):
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.<br>
-    See also pull request [#328](../../pull/328), which tries to fix an issue with this font's stems.
+    See also pull request [#328](../pull/328), which tries to fix an issue with this font's stems.
  
 * Free (unknown licence)
   * Cap1800 
@@ -118,10 +118,10 @@ For a preview of the fonts, see https://elbsound.studio/music-font-comparison.ph
 ## Tab Layout improvements 
   - Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff
   - Make use of Capo Text in tab/linked tab scores.
-    Still pending though, see pull request [#430](../../pull/403) and its build artifacts.
+    Still pending though, see pull request [#430](../pull/403) and its build artifacts.
 
 ## Albums
-  Still pending though, see pull request [#79](../../pull/79) and its build artifacts.
+  Still pending though, see pull request [#79](../pull/79) and its build artifacts.
 
 ***
 <a id="note1" href="#note1ref"><sup>*)</sup></a> Instructions taken from [here](../pull/82#issuecomment-1457911746)
