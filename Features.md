@@ -78,7 +78,7 @@ Note: Mu4 will be able to do this too, as of version 4.6.
     https://github.com/eNote-GmbH/Legato
   * Leipzig (verovio):
     https://github.com/rism-digital/verovio/tree/develop/fonts<br>
-    It seems some older version of it suffer from issue [#928](../issues/928), so make sure to use the latest version
+    It seems some older versions of it suffer from issue [#928](../issues/928), so make sure to use the latest version
   * Sebastian by Florian Kretlow:
     https://github.com/fkretlow/sebastian/releases
   * Valerio by Ben Byram-Wigfield (aka benwiggy):
