@@ -89,7 +89,7 @@ Note: Mu4 will be able to do this too, as of version 4.6.
 * Free (unknown licence)
   * Cap1800 
     remapped by Nor Eddine Bahha (Norfonts)
-    download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/6
+    download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/8
 
 * Commercial Fonts
   * Chaconne Ex (the font from the Japanese version of Finale):
