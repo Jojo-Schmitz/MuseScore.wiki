@@ -65,6 +65,7 @@ Note: Mu4 will be able to do this too, as of version 4.6.
     - Finale Engraver
     - Finale Jazz
     - Finale Jazz Text
+    - Finale Jazz Text Lowercase
     - Finale Legacy
     - Finale Lyrics (a text font, so doesn't really belong here)
     - Finale Maestro (meanwhile built in)
