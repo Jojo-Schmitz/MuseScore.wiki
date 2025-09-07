@@ -85,7 +85,9 @@ Note: Mu4 will be able to do this too, as of version 4.6.
   * Valerio by Ben Byram-Wigfield (aka benwiggy):
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.<br>
-    See also pull request [#328](../pull/328), which tries to fix an issue with this font's stems.
+    See also pull request [#328](../pull/328), which tries to fix an issue with this font's stems.<br>
+    Meanwhile though try out Primitivo, a copy of Valerio, but fixed to work with MuseScore,<br>
+    you'd get it from https://github.com/diedeno/SMuFL-Font-Primitivo.
  
 * Free (unknown licence)
   * Cap1800 
