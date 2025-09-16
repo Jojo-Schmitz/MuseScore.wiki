@@ -52,6 +52,8 @@ Note: Mu4 will be able to do this too, as of version 4.6.
 ### Standard Music Font Layout (SMuFL) compatible Fonts.
 
 * SIL Font Licence
+  * Chardonnay (stems from Paganini / Parnassus):
+    https://github.com/diedeno/OS-SMuFL-Fonts/tree/main/Chardonnay
   * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
     (Workaround for issue [#405](../issues/405))
@@ -70,12 +72,12 @@ Note: Mu4 will be able to do this too, as of version 4.6.
     - Finale Lyrics (a text font, so doesn't really belong here)
     - Finale Maestro (meanwhile built in)
     - Finale Maestro Text (meanwhile built in)
-  * GoldenAge:
-    https://github.com/benwiggy/GoldenAge
   * Ekmelos:
     http://www.ekmelic-music.org/en/extra/ekmelos.htm<br>
     But see also issue [#928](../issues/928) and pull request [#929](../pull/929)
-  * eNote legato:
+  * GoldenAge:
+    https://github.com/benwiggy/GoldenAge
+  * Legato (eNote):
     https://github.com/eNote-GmbH/Legato
   * Leipzig (verovio):
     https://github.com/rism-digital/verovio/tree/develop/fonts<br>
