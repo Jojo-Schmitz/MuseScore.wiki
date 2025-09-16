@@ -103,9 +103,9 @@ Note: Mu4 will be able to do this too, as of version 4.6.
     - MTF-Haydn-SMuFL
     - MTF-Scorlatti-SMuFL
   * Also sold LS Iris by Luis Salgueiro. But the business closed down. It seems the fonts cannot be obtained anymore.
-  * Norfonts:
+  * Norfonts:<br>
     https://norfonts.ma/en/product-tag/dorico/
-  * November 2:
+  * November 2:<br>
     https://www.klemm-music.de/notation/november2/en/index.php
 
 * Copyrighted
