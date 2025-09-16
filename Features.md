@@ -52,12 +52,12 @@ Note: Mu4 will be able to do this too, as of version 4.6.
 ### Standard Music Font Layout (SMuFL) compatible Fonts.
 
 * SIL Font Licence
-  * Chardonnay (stems from Paganini / Parnassus):
+  * Chardonnay (stems from Paganini / Parnassus):<br>
     https://github.com/diedeno/OS-SMuFL-Fonts/tree/main/Chardonnay
-  * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):
+  * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):<br>
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
     (Workaround for issue [#405](../issues/405))
-  * Finale SMuFL Fonts:
+  * Finale SMuFL Fonts:<br>
     https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
     - Finale Ash
     - Finale Ash Text
@@ -72,25 +72,24 @@ Note: Mu4 will be able to do this too, as of version 4.6.
     - Finale Lyrics (a text font, so doesn't really belong here)
     - Finale Maestro (meanwhile built in)
     - Finale Maestro Text (meanwhile built in)
-  * Ekmelos:
+  * Ekmelos:<br>
     http://www.ekmelic-music.org/en/extra/ekmelos.htm<br>
     But see also issue [#928](../issues/928) and pull request [#929](../pull/929)
-  * GoldenAge:
+  * GoldenAge:<br>
     https://github.com/benwiggy/GoldenAge
   * Legato (eNote):
     https://github.com/eNote-GmbH/Legato
-  * Leipzig (verovio):
+  * Leipzig (verovio):<br>
     https://github.com/rism-digital/verovio/tree/develop/fonts<br>
     It seems some older versions of it suffer from issue [#928](../issues/928), so make sure to use the latest version
-  * Sebastian by Florian Kretlow:
+  * Sebastian by Florian Kretlow:<br>
     https://github.com/fkretlow/sebastian/releases
-  * Valerio by Ben Byram-Wigfield (aka benwiggy):
+  * Valerio by Ben Byram-Wigfield (aka benwiggy):<br>
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.
 
 * Free (unknown licence)
-  * Cap1800 
-    remapped by Nor Eddine Bahha (Norfonts)
+  * Cap1800, remapped by Nor Eddine Bahha (Norfonts):<br>
     download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/8
 
 * Commercial Fonts
