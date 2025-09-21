@@ -1,4 +1,4 @@
-The full changelog can be always be viewed at https://github.com/musescore/MuseScore/compare/3.6.2...Jojo-Schmitz:MuseScore:3.x, it is more than 1330 (!) commits ahead of MuseScore 3.6.2, this lists all changes since 3.6.2, starting with the oldest.
+The full changelog can be always be viewed at https://github.com/musescore/MuseScore/compare/3.6.2...Jojo-Schmitz:MuseScore:3.x, it is more than 1360 (!) commits ahead of MuseScore 3.6.2, this lists all changes since 3.6.2, starting with the oldest.
 Another way look at the changes, but latest first, is at https://github.com/Jojo-Schmitz/MuseScore/commits/3.x/
 
 TODO: A condensed changelog should get added here, one day...
