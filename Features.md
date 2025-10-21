@@ -87,6 +87,9 @@ Note: Mu4 will be able to do this too, as of version 4.6.
   * Valerio by Ben Byram-Wigfield (aka benwiggy):<br>
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.
+    - See https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064/14 for Valerio 1.001
+    - See https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064/26 for Valerio 1.1
+    - See https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064/34 for Valerio 1.2
 
 * Free (unknown licence)
   * Cap1800, remapped by Nor Eddine Bahha (Norfonts):<br>
