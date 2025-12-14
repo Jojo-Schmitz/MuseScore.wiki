@@ -14,7 +14,13 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
   Note: This is work in progress, for every new Mu4 version...
 
   Known restrictions:
-  - Anything new in Mu4 (and not yet backported to Mu3) basically just gets ignored (e.g. 2- and 4-measure repeats, new style settings, etc.) and so get lost, but also may cause other issues ([report](../issues/new) them!).
+  - Anything new in Mu4 (and not yet backported to Mu3) basically just gets ignored and so get lost, but also may cause other issues ([report](../issues/new) them!). Example are:
+      * Quite many (new) style settings
+      * 2- and 4-measure repeats
+      * System locks
+      * ~Chord symbols~
+      * Nashville numbers
+      * ~Two-chord tremolos~
   - Linked parts are ignored, you'd need to generate and format them again.
   - You'll see an "error" message like this:<br>
     ![Screenshot 2024-04-30 165213](../assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)<br>
