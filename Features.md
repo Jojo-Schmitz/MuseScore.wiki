@@ -29,7 +29,7 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
 
 ## Using external SMuFL fonts
 
-Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly different way.
+Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly different way as far as configuration goes.
 
 ### How to use custom Scorefonts<a href="#note1" id="note1ref"><sup>*)</sup></a>
    Install the fonts the usual way (as per your OS) and their metadata as per https://w3c.github.io/smufl/latest/specification/font-metadata-locations.html, system-wide or for the user only. Actually, for now, copy the fonts into the same directory as the metadata files.<br>
