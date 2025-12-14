@@ -20,7 +20,7 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
       * System locks (4.5+) (see also issue [#903](../issues/903))
       * ~Chord symbols (4.6+)~ (fixed)
       * Nashville numbers (4.6+) (see also issue [#1087](../issues/1087))
-      * ~Two-chord tremolos~ (fixed)
+      * ~Two-chord tremolos (see also issue [#1104](../issues/1104) and pull request [#1105](../pull/1105))~ (fixed)
   - Linked parts are ignored, you'd need to generate and format them again.
   - You'll see an "error" message like this:<br>
     ![Screenshot 2024-04-30 165213](../assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)<br>
