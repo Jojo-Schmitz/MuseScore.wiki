@@ -18,9 +18,9 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
       * Quite many (new) style settings
       * 2- and 4-measure repeats
       * System locks
-      * ~Chord symbols~
+      * ~Chord symbols~ (fixed)
       * Nashville numbers
-      * ~Two-chord tremolos~
+      * ~Two-chord tremolos~ (fixed)
   - Linked parts are ignored, you'd need to generate and format them again.
   - You'll see an "error" message like this:<br>
     ![Screenshot 2024-04-30 165213](../assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)<br>
