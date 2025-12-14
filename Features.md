@@ -14,7 +14,7 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
   Note: This is work in progress, for every new Mu4 version...
 
   Known restrictions:
-  - Anything new in Mu4 (and not yet backported to Mu3) basically just gets ignored and so get lost, but also may cause other issues ([report](../issues/new) them!). Example are:
+  - Anything new in Mu4 (and not yet backported to Mu3) basically just gets ignored and so get lost, but also may cause other issues ([report](../issues/new) them!). Examples are:
       * Quite many (new) style settings
       * 2- and 4-measure repeats
       * System locks
