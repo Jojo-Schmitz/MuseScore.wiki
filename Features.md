@@ -16,11 +16,11 @@ This page lists some features MuseScore 3 Evolution has, which MuseScore Studio 
   Known restrictions:
   - Anything new or fundamentally changed in Mu4 (and not yet backported to Mu3) basically just gets ignored and so gets lost, but also may cause other issues ([report](../issues/new) them!). Examples are:
       * Quite many (new) style settings
-      * 2- and 4-measure repeats (see also issue [#438](../issues/438) and pull request [#519](../pull/519))
-      * System locks (4.5+) (see also issue [#903](../issues/903))
-      * ~Chord symbols (4.6+) (see also issue [#1078](../issues/1078) and pull request [#1079](../pull/1079))~ (fixed)
-      * Nashville numbers (4.6+) (see also issue [#1087](../issues/1087))
-      * ~Two-chord tremolos (4.4+) (see also issue [#1104](../issues/1104) and pull request [#1105](../pull/1105))~ (fixed)
+      * 2- and 4-measure repeats (new in 4.0+) (see also issue [#438](../issues/438) and pull request [#519](../pull/519))
+      * System locks (new in 4.5+) (see also issue [#903](../issues/903))
+      * ~Chord symbols (changed in 4.6+) (see also issue [#1078](../issues/1078) and pull request [#1079](../pull/1079))~ (fixed)
+      * Nashville numbers (changed in 4.6+) (see also issue [#1087](../issues/1087))
+      * ~Two-chord tremolos (changed in 4.4+) (see also issue [#1104](../issues/1104) and pull request [#1105](../pull/1105))~ (fixed)
   - Linked parts are ignored, you'd need to generate and format them again.
   - You'll see an "error" message like this:<br>
     ![Screenshot 2024-04-30 165213](../assets/1786669/0fb034a7-8882-4ca3-a793-fe928f6ad1dd)<br>
