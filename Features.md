@@ -83,7 +83,8 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     http://www.ekmelic-music.org/en/extra/ekmelos.htm<br>
     But see also issue [#928](../issues/928) and pull request [#929](../pull/929)
   * GoldenAge:<br>
-    https://github.com/benwiggy/GoldenAge
+    https://github.com/benwiggy/GoldenAge<br>
+    Make sure to use 1.65 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones)
   * Legato (eNote):
     https://github.com/eNote-GmbH/Legato
   * Leipzig (verovio):<br>
@@ -91,7 +92,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     It seems some older versions of it suffer from issue [#928](../issues/928), so make sure to use the latest version
   * Sebastian by Florian Kretlow:<br>
     https://github.com/fkretlow/sebastian/releases<br>
-    Make sure to use 1.35, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones)
+    Make sure to use 1.35 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones)
   * Valerio by Ben Byram-Wigfield (aka benwiggy):<br>
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.
