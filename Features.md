@@ -79,7 +79,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     - Finale Jazz Text
     - Finale Jazz Text Lowercase
     - Finale Legacy
-    - Finale Lyrics (a text font, so doesn't really belong here)
+    - Finale Lyrics (a plain text font, so doesn't really belong here)
     - Finale Maestro (meanwhile built in)
     - Finale Maestro Text (meanwhile built in)
   * Ekmelos:<br>
