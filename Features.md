@@ -66,7 +66,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     (Workaround for issue [#405](../issues/405))
   * Eugene:<br>
     https://github.com/mikkopatama/eugenefont<br>
-    Still work in progress, see also https://musescore.org/en/node/391622
+    Still work in progress, see also https://musescore.org/en/node/391622.
   * Finale SMuFL Fonts:<br>
     https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
     - Finale Ash
@@ -84,28 +84,28 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     - Finale Maestro Text (meanwhile built in)
   * Ekmelos:<br>
     http://www.ekmelic-music.org/en/extra/ekmelos.htm<br>
-    But see also issue [#928](../issues/928) and pull request [#929](../pull/929)
+    But see also issue [#928](../issues/928) and pull request [#929](../pull/929).
   * GoldenAge:<br>
     https://github.com/benwiggy/GoldenAge<br>
-    Make sure to use 1.65 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones)
+    Make sure to use 1.65 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones).
   * Legato (eNote):<br>
     https://github.com/eNote-GmbH/Legato
   * Leipzig (verovio):<br>
     https://github.com/rism-digital/verovio/tree/develop/fonts<br>
-    It seems some older versions of it suffer from issue [#928](../issues/928), so make sure to use the latest version
+    It seems some older versions of it suffer from issue [#928](../issues/928), so make sure to use the latest version.
   * Sebastian by Florian Kretlow:<br>
     https://github.com/fkretlow/sebastian/releases<br>
-    Make sure to use 1.35 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones)
+    Make sure to use 1.35 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones).
   * Valerio by Ben Byram-Wigfield (aka benwiggy):<br>
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.
-    - See https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064/14 for Valerio 1.001
-    - See https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064/26 for Valerio 1.1
-    - See https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064/34 for Valerio 1.2
+    - See https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064/14 for Valerio 1.001.
+    - See https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064/26 for Valerio 1.1.
+    - See https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064/34 for Valerio 1.2.
 
 * Free (unknown licence)
   * Cap1800, remapped by Nor Eddine Bahha (Norfonts):<br>
-    download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/8
+    Download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/8.
 
 * Commercial Fonts
   * Chaconne Ex (the font from the Japanese version of Finale):<br>
@@ -131,7 +131,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
       - [AloisenGrooveU_json.zip](../files/10932162/AloisenGrooveU_json.zip)<br>
    Note: AloisenGrooveU needs the .json file(s) from https://github.com/diedeno/SMuFL-extra to work in Mu4.6, these may work for 3.7 too.
 
-For a preview of the fonts, see https://elbsound.studio/music-font-comparison.php
+For a preview of the fonts, see https://elbsound.studio/music-font-comparison.php.
 
 ## Tab Layout improvements 
   - Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff
