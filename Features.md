@@ -46,7 +46,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     │   ├── Sebastian Text.otf<br>
     │   ├── Sebastian.otf<br>
     │   └── metadata.json<br>
-  - You need the font(s) (.otf or .ttf) and a .json file. Rename the musical symbols font's .json file to "metadata.json" (the .jason for the musical text file gets ignored anyhow), see above.
+  - You need the font(s) (.otf or .ttf) and a .json file. Rename the musical symbols font's .json file to "metadata.json" (the .json for the musical text file gets ignored anyhow), see above.
   - Restart MuseScore. 
   - You should be able to select the newly installed font(s) via Format > Style > Score > Musical Symbols Font (and ... Musical Text Font).
   - If there is no text font available, you can always choose the text font from another package.
