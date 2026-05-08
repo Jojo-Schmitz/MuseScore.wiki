@@ -129,7 +129,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it may not work. Instead you can try the attached ones:
       - [aloisenu_json.zip](../files/10918441/aloisenu_json.zip)
       - [AloisenGrooveU_json.zip](../files/10932162/AloisenGrooveU_json.zip)<br>
-   Note: AloisenGrooveU needs the .json file(s) from https://github.com/diedeno/SMuFL-extra to work in Mu4.6, these may work for 3.7 too.
+   Note: AloisenGrooveU needs the .json file(s) from https://github.com/diedeno/SMuFL-extra to work in Mu4.6+, these may work for 3.7 too.
 
 For a preview of the fonts, see https://elbsound.studio/music-font-comparison.php.
 
