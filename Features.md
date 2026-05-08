@@ -64,7 +64,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):<br>
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
     (Workaround for issue [#405](../issues/405))
-  * Eugene<br>
+  * Eugene:<br>
     https://github.com/mikkopatama/eugenefont<br>
     Still work in progress, see also https://musescore.org/en/node/391622
   * Finale SMuFL Fonts:<br>
@@ -88,7 +88,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * GoldenAge:<br>
     https://github.com/benwiggy/GoldenAge<br>
     Make sure to use 1.65 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones)
-  * Legato (eNote):
+  * Legato (eNote):<br>
     https://github.com/eNote-GmbH/Legato
   * Leipzig (verovio):<br>
     https://github.com/rism-digital/verovio/tree/develop/fonts<br>
@@ -108,9 +108,9 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     download cap1800.zip from https://forums.steinberg.net/t/1800-style-font/763178/8
 
 * Commercial Fonts
-  * Chaconne Ex (the font from the Japanese version of Finale):
+  * Chaconne Ex (the font from the Japanese version of Finale):<br>
     https://stonemusic.stores.jp/items/67176151ce1b810155a57f25
-  * Music Type Foundry:
+  * Music Type Foundry:<br>
     https://www.notationcentral.com/product-tag/mtf/
     - MTF-Arnold-SMuFL
     - MTF-Beethoven-SMuFL
@@ -124,7 +124,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     https://www.klemm-music.de/notation/november2/en/index.php
 
 * Copyrighted
-  * AloisenU and AloisenGrooveU
+  * AloisenU and AloisenGrooveU:<br>
     Fonts used in Overture. No official support for other apps. You’ll have to download the app to get the font, and no .json file is provided.
     A .json file can be downloaded here: https://notat.io/viewtopic.php?t=259&start=10 => but it may not work. Instead you can try the attached ones:
       - [aloisenu_json.zip](../files/10918441/aloisenu_json.zip)
