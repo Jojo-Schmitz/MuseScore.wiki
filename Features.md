@@ -61,6 +61,9 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
 * SIL Font Licence
   * Chardonnay (stems from Paganini / Parnassus):<br>
     https://github.com/diedeno/OS-SMuFL-Fonts/tree/main/Chardonnay
+  * Ekmelos:<br>
+    http://www.ekmelic-music.org/en/extra/ekmelos.htm<br>
+    But see also issue [#928](../issues/928) and pull request [#929](../pull/929).
   * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):<br>
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
     (Workaround for issue [#405](../issues/405))
@@ -82,9 +85,6 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     - Finale Lyrics (a plain text font, so doesn't really belong here)
     - Finale Maestro (meanwhile built in)
     - Finale Maestro Text (meanwhile built in)
-  * Ekmelos:<br>
-    http://www.ekmelic-music.org/en/extra/ekmelos.htm<br>
-    But see also issue [#928](../issues/928) and pull request [#929](../pull/929).
   * GoldenAge:<br>
     https://github.com/benwiggy/GoldenAge<br>
     Make sure to use 1.65 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones).
@@ -96,6 +96,8 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * Sebastian by Florian Kretlow:<br>
     https://github.com/fkretlow/sebastian/releases<br>
     Make sure to use 1.35 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones).
+  * Skye by John Green:<br>
+    https://github.com/JohnG0070/Skye
   * Valerio by Ben Byram-Wigfield (aka benwiggy):<br>
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.
