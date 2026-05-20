@@ -67,7 +67,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):<br>
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
     (Workaround for issue [#405](../issues/405))
-  * Eugene:<br>
+  * Eugene by Mikko Patama:<br>
     https://github.com/mikkopatama/eugenefont<br>
     Still work in progress, see also https://musescore.org/en/node/391622.
   * Finale SMuFL Fonts:<br>
