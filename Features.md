@@ -117,7 +117,10 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     - MTF-Arnold-SMuFL
     - MTF-Beethoven-SMuFL
     - MTF-Cadence-SMuFL
+    - MTF-GutenBerg-1939-SMuFL
     - MTF-Haydn-SMuFL
+    - MTF-Improvisio-SMuFL
+    - MTF-Ross-SMuFL
     - MTF-Scorlatti-SMuFL
   * Also sold LS Iris by Luis Salgueiro. But the business closed down. It seems the fonts cannot be obtained anymore.
   * Norfonts:<br>
