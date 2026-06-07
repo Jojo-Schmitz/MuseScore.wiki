@@ -1,5 +1,5 @@
 You can contribute to this project by
 
-a) Reporting issues
-b) providing fixes
-c) donating
+* Reporting issues 
+* Providing fixes
+* Donating
