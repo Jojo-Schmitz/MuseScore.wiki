@@ -20,6 +20,13 @@ The name "Evolution" was chosen for a good reason: this is (sort of) a "rolling 
 
 ## [Contribute](Contribute)
 
+You can contribute to this project by
+
+* Providing support in the [MuseScore Forums](https://musescore.org/en/forum)
+* Reporting [issues](#issues) 
+* Providing [fixes](#pull-requests)
+* Making [donations](https://www.paypal.me/JojoSchmitz)
+
 ## [Issues](../issues)
 
   * If you find bugs (esp. regressions vs. MuseScore 3.6.2), please report them [here](../issues/new/choose), of course only after having made sure a) you're on the latest version and b) it hadn't been reported already ;-).
