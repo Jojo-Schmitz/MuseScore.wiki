@@ -64,7 +64,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * Chardonnay (stems from Paganini / Parnassus):<br>
     https://github.com/diedeno/OS-SMuFL-Fonts/tree/main/Chardonnay
   * Ekmelos:<br>
-    http://www.ekmelic-music.org/en/extra/ekmelos.htm<br>
+    http://www.ekmelic-music.org/en/extra/ekmelos.html<br>
     But see also issue [#928](../issues/928) and pull request [#929](../pull/929).
   * Emmentaler (a.k.a. MScore), in a Pre-MuseScore 3.5 version (like for historical reasons):<br>
     https://github.com/musescore/MuseScore/tree/3.4.2/fonts/mscore<br>
