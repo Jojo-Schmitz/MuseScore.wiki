@@ -1,5 +1,6 @@
 You can contribute to this project by
 
-* Reporting issues 
-* Providing fixes
-* Donating
+* Providing support in the [MuseScore Forums](https://musescore.org/en/forum)
+* Reporting [issues](../issues) 
+* Providing [fixes](../pulls)
+* Making [donations](https://www.paypal.me/JojoSchmitz)
