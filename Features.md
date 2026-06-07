@@ -59,6 +59,8 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
 ### Standard Music Font Layout (SMuFL) compatible Fonts.
 
 * SIL Font Licence
+  * Bettenhoven ("SMuFLiszed" port of LilyPond's "Beethhoven"):<br>
+    https://github.com/JohnG0070/Bettenhoven
   * Chardonnay (stems from Paganini / Parnassus):<br>
     https://github.com/diedeno/OS-SMuFL-Fonts/tree/main/Chardonnay
   * Ekmelos:<br>
