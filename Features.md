@@ -71,7 +71,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     (Workaround for issue [#405](../issues/405))
   * Eugene by Mikko Patama:<br>
     https://github.com/mikkopatama/eugenefont<br>
-    Still work in progress, see also https://musescore.org/en/node/391622.
+    See also https://musescore.org/en/node/391622.
   * Finale SMuFL Fonts:<br>
     https://makemusic.zendesk.com/hc/en-us/articles/1500013053461-MakeMusic-Fonts-and-Licensing-Information
     - Finale Ash
