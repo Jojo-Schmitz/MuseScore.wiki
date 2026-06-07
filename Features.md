@@ -98,7 +98,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     It seems some older versions of it suffer from issue [#928](../issues/928), so make sure to use the latest version.
   * Sebastian by Florian Kretlow:<br>
     https://github.com/fkretlow/sebastian/releases<br>
-    Make sure to use 1.35 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather then the combined ones).
+    Make sure to use 1.35 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather than the combined ones).
   * Skye by John Green:<br>
     https://github.com/JohnG0070/Skye
   * Valerio by Ben Byram-Wigfield (aka benwiggy):<br>
