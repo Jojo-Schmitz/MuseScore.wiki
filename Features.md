@@ -100,7 +100,8 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
     https://github.com/fkretlow/sebastian/releases<br>
     Make sure to use 1.35 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather than the combined ones).
   * Skye by John Green:<br>
-    https://github.com/JohnG0070/Skye
+    https://github.com/JohnG0070/Skye<br>
+    See also https://musescore.org/en/node/392450.
   * Valerio by Ben Byram-Wigfield (aka benwiggy):<br>
     See Dorico forum, https://forums.steinberg.net/t/valerio-a-16th-century-music-font/941064.<br>
     Remember to rename (copy) Valerio.json to metadata.json and make sure to use version 1.001 or later.
