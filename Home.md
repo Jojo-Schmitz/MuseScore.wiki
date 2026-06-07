@@ -18,6 +18,8 @@ The name "Evolution" was chosen for a good reason: this is (sort of) a "rolling 
 
 ## [MuseScore 3 Evolution Features](Features)
 
+## [Contribute](Contribute)
+
 ## [Issues](../issues)
 
   * If you find bugs (esp. regressions vs. MuseScore 3.6.2), please report them [here](../issues/new/choose), of course only after having made sure a) you're on the latest version and b) it hadn't been reported already ;-).
