@@ -50,11 +50,11 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
 * Extract the **.zip** file to produce a **.7z** file
   ![image](../assets/1786669/ad590b0e-878e-4bd4-bfb1-b15bc46e20cd)
-  For the PortableApp extract the **.zip** file o produce a **.exe** file
+  For the PortableApp extract the **.zip** file or just the a **.exe** file from within that **.zip**
 
 * Extract the **.7z** file to produce a folder with the same name as the **.7z** file
   ![image](../assets/1786669/18b70f32-9739-4a3b-b621-49d995bccb94)
-  For the PortableApp run the **.exe** file
+  For the PortableApp run the **.exe** file and override the Windows protection warning
 
 * Move this new folder to a more suitable location since the downloads folder is typically only used as a staging area.
 
