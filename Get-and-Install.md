@@ -50,11 +50,11 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
 * Extract the **.zip** file to produce a **.7z** file
   ![image](../assets/1786669/ad590b0e-878e-4bd4-bfb1-b15bc46e20cd)
-  For the PortableApp extract the **.zip** file or just the a **.exe** file from within that **.zip**
+  For the PortableApp extract the **.zip** file or just the a **.exe** file from within that **.zip**.
 
 * Extract the **.7z** file to produce a folder with the same name as the **.7z** file
   ![image](../assets/1786669/18b70f32-9739-4a3b-b621-49d995bccb94)
-  For the PortableApp run the **.exe** file and override the Windows protection warning
+  For the PortableApp run the **.exe** file and override the Windows protection warning.
 
 * Move this new folder to a more suitable location since the downloads folder is typically only used as a staging area.
 
@@ -66,11 +66,11 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
 * Open the **bin** folder and locate the **MuseScore3Evo.exe** file (as of June 14, 2026, [4f459ba](https://github.com/Jojo-Schmitz/MuseScore/commit/4f459ba8f39681e478a7352718655c1517d149b4), before that **MuseScore3.exe**, image below not updated though).
   ![image](../assets/1786669/dd63a60e-af06-4621-a90c-4c4e7bb0fb71)
-  For the PortableApp open the folder you specified when running the **.exe**
+  For the PortableApp open the folder you specified when running the **.exe**.
 
 * Double-click the file to run **MuseScore 3 Evolution**
   ![image](../assets/1786669/1a482da5-82bb-4a0c-9052-ae87206d1b64)
-  For the PortableApp double click MuseScorePortable.exe
+  For the PortableApp double click MuseScorePortable.exe.
 
 * You can make a shortcut on the Windows Start Menu by right-clicking the **.exe** file and then choosing **Pin to Start**
   ![image](../assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
