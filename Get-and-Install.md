@@ -41,7 +41,7 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
           If this happens then use the 32-bit package (Mu3.7_xxxxxxxxx_Win32_3.x) instead (it uses Qt 5.9 rather than Qt 5.15, just like all 3.x up to 3.6.2 did).
           Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win32Portable_3.x), it is also 32-bit (and is also using Qt 5.9).
 
-  Note 3: The package names will be different for MacOS and Linux.
+  Note 3: The package names will be different for MacOS (Mu3.7_xxxxxxxxx_Mac_3.x_Apple and Mu3.7_xxxxxxxxx_Mac_3.x_Inter]) and Linux (Mu3.7_xxxxxxxxx_Lin_aarch64_3.x, Mu3.7_xxxxxxxxx_Lin_armv7l_3.x and Mu3.7_xxxxxxxxx_Lin_x86_64_3.x). Pick the one matching your computer's architecture.
 
   ![image](../assets/1786669/bece3ae0-1682-4740-87c0-54be2c6cefe9)
 
