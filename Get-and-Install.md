@@ -64,15 +64,13 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 * The folder contents will look similar to this:
   ![image](../assets/1786669/e4939d5a-dd60-4631-a616-b847af59ed02)
 
-* Open the **bin** folder and locate the **MuseScore3.exe** file.
+* Open the **bin** folder and locate the **MuseScore3Evo.exe** file.
   ![image](../assets/1786669/dd63a60e-af06-4621-a90c-4c4e7bb0fb71)
   For the PortableApp open the folder you specified when running the **.exe**
 
 * Double-click the file to run **MuseScore 3 Evolution**
   ![image](../assets/1786669/1a482da5-82bb-4a0c-9052-ae87206d1b64)
   For the PortableApp double click MuseScorePortable.exe
-
-* Optional: Rename **MuseScore3.exe** to distinguish it from MuseScore 3.6.2, for example to **MuseScore 3 Evolution.exe**, or, to prevent spaces in the name, **MuseScore3Evo.exe**.
 
 * You can make a shortcut on the Windows Start Menu by right-clicking the **.exe** file and then choosing **Pin to Start**
   ![image](../assets/1786669/b88bc324-c5e2-4c1b-8bc5-21868b960620)
