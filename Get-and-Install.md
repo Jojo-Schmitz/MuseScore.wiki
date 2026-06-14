@@ -64,7 +64,7 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 * The folder contents will look similar to this:
   ![image](../assets/1786669/e4939d5a-dd60-4631-a616-b847af59ed02)
 
-* Open the **bin** folder and locate the **MuseScore3Evo.exe** file (as of June 14, 2026, [4f459ba](https://github.com/Jojo-Schmitz/MuseScore/commit/4f459ba8f39681e478a7352718655c1517d149b4), before that **MuseScore3.exe**, image below not updated though).
+* Open the **bin** folder and locate the **MuseScore3Evo.exe** file (as of June 14, 2026, 11am UTC [4f459ba](https://github.com/Jojo-Schmitz/MuseScore/commit/4f459ba8f39681e478a7352718655c1517d149b4), before that **MuseScore3.exe**, image below not updated though).
   ![image](../assets/1786669/dd63a60e-af06-4621-a90c-4c4e7bb0fb71)
   For the PortableApp open the folder you specified when running the **.exe**.
 
