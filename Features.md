@@ -62,7 +62,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * Bettenhoven (John Green's SMuFL compliant re-mapping of Abraham Lee's LilyPond font "Beethoven"):<br>
     https://github.com/JohnG0070/Bettenhoven<br>
     See also https://musescore.org/en/node/393410.
-  * Chardonnay (stems from Paganini / Parnassus):<br>
+  * Chardonnay (Diego Denolf's SMuFL remapping of Abraham Lee's Paganini / Kristof Bastiaensen's Parnassus):<br>
     https://github.com/diedeno/OS-SMuFL-Fonts/tree/main/Chardonnay
   * Ekmelos:<br>
     http://www.ekmelic-music.org/en/extra/ekmelos.html<br>
