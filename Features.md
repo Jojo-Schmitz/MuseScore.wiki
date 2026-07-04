@@ -59,7 +59,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
 ### Standard Music Font Layout (SMuFL) compatible Fonts.
 
 * SIL Font Licence
-  * Bettenhoven (SMuFL compliant re-mapping of Abraham Lee's LilyPond font "Beethoven"):<br>
+  * Bettenhoven (John Green's SMuFL compliant re-mapping of Abraham Lee's LilyPond font "Beethoven"):<br>
     https://github.com/JohnG0070/Bettenhoven<br>
     See also https://musescore.org/en/node/393410.
   * Chardonnay (stems from Paganini / Parnassus):<br>
