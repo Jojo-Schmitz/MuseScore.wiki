@@ -96,6 +96,9 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * Leipzig (verovio):<br>
     https://github.com/rism-digital/verovio/tree/develop/fonts<br>
     It seems some older versions of it suffer from issue [#928](../issues/928), so make sure to use the latest version.
+  * Punzón by Mikko Patama:<br>
+    https://github.com/mikkopatama/punzonfont<br>
+    See also https://musescore.org/en/node/394932.
   * Sebastian by Florian Kretlow:<br>
     https://github.com/fkretlow/sebastian/releases<br>
     Make sure to use 1.35 or later, which fixes an issue with dynamics (in MuseScore, which does use single glyphs rather than the combined ones).
