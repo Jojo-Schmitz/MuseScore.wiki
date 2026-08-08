@@ -62,6 +62,8 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * Bettenhoven (John Green's SMuFL compliant re-mapping of Abraham Lee's LilyPond font "Beethoven"):<br>
     https://github.com/JohnG0070/Bettenhoven<br>
     See also https://musescore.org/en/node/393410.
+  * Bravura (to override the builtin one)<br>
+    https://github.com/steinbergmedia/bravura
   * Chardonnay (Diego Denolf's SMuFL remapping of Abraham Lee's Paganini / Kristof Bastiaensen's Parnassus):<br>
     https://github.com/diedeno/OS-SMuFL-Fonts/tree/main/Chardonnay
   * Ekmelos:<br>
@@ -96,6 +98,8 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * Leipzig (verovio):<br>
     https://github.com/rism-digital/verovio/tree/develop/fonts<br>
     It seems some older versions of it suffer from issue [#928](../issues/928), so make sure to use the latest version.
+  * Petalima (to override the builtin one)<br>
+    https://github.com/steinbergmedia/petaluma
   * Punzón by Mikko Patama:<br>
     https://github.com/mikkopatama/punzonfont<br>
     See also https://musescore.org/en/node/394932.
