@@ -98,7 +98,7 @@ Note: Mu4 will be able to do this too, as of version 4.6, albeit in a slighly di
   * Leipzig (verovio):<br>
     https://github.com/rism-digital/verovio/tree/develop/fonts<br>
     It seems some older versions of it suffer from issue [#928](../issues/928), so make sure to use the latest version.
-  * Petalima (to override the builtin one)<br>
+  * Petaluma (to override the builtin one)<br>
     https://github.com/steinbergmedia/petaluma
   * Punzón by Mikko Patama:<br>
     https://github.com/mikkopatama/punzonfont<br>
