@@ -32,14 +32,16 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 ### Workflow Details
 
 * In the Artifacts area of the workflow details (scroll down the page to see it) click on the 64-bit package (Mu3.7_xxxxxxxxx_Win64_3.x) to download it. 
-  It uses Qt 5.15, unlike 3.x up to 3.6.2, this, among other things like many bug fixes, allows for ECMAScript 7 syntax in plugins.
-  Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win64Portable_3.x), it is also 64-bit (and is also using Qt 5.15).
+  
+  Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win64Portable_3.x), it is also 64-bit.
 
   Note 1: For some configurations of Windows the 64-bit version can be problematic (e.g. missing plugins) or not suitable at all (e.g. in a 32-bit Windows 7).
-          If this happens then use the 32-bit package (Mu3.7_xxxxxxxxx_Win32_3.x) instead (it uses Qt 5.9 rather than Qt 5.15, just like all 3.x up to 3.6.2 did).
-          Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win32Portable_3.x), it is also 32-bit (and is also using Qt 5.9).
+          If this happens, then use the 32-bit package (Mu3.7_xxxxxxxxx_Win32_3.x) instead.
+          Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win32Portable_3.x), it is also 32-bit.
 
   Note 2: The package names will be different for MacOS (Mu3.7_xxxxxxxxx_Mac_3.x_Apple and Mu3.7_xxxxxxxxx_Mac_3.x_Intel]) and Linux (Mu3.7_xxxxxxxxx_Lin_aarch64_3.x, Mu3.7_xxxxxxxxx_Lin_armv7l_3.x and Mu3.7_xxxxxxxxx_Lin_x86_64_3.x). Pick the one matching your computer's operating system and CPU architecture.
+  Note 3: All artifacts now use Qt 5.15, unlike 3.x up to 3.6.2, this, among other things like many bug fixes, allows for ECMAScript 7 syntax in plugins.
+
 
   ![image](../assets/1786669/bece3ae0-1682-4740-87c0-54be2c6cefe9)
 
