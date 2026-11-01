@@ -39,7 +39,7 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
           If this happens, then use the 32-bit package (Mu3.7_xxxxxxxxx_Win32_3.x) instead.
           Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win32Portable_3.x), it is also 32-bit.
 
-  Note 2: The package names will be different for MacOS (Mu3.7_xxxxxxxxx_Mac_3.x_Apple and Mu3.7_xxxxxxxxx_Mac_3.x_Intel]) and Linux (Mu3.7_xxxxxxxxx_Lin_aarch64_3.x, Mu3.7_xxxxxxxxx_Lin_armv7l_3.x and Mu3.7_xxxxxxxxx_Lin_x86_64_3.x). Pick the one matching your computer's operating system and CPU architecture.
+  Note 2: The package names will be different for MacOS (Mu3.7_xxxxxxxxx_MacOS_Apple_3.x and Mu3.7_xxxxxxxxx_MacOS_Intel_3.x]) and Linux (Mu3.7_xxxxxxxxx_Lin_aarch64_3.x, Mu3.7_xxxxxxxxx_Lin_armv7l_3.x and Mu3.7_xxxxxxxxx_Lin_x86_64_3.x). Pick the one matching your computer's operating system and CPU architecture.
   Note 3: All artifacts now use Qt 5.15, unlike 3.x up to 3.6.2, this, among other things like many bug fixes, allows for ECMAScript 7 syntax in plugins.
 
 
