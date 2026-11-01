@@ -31,15 +31,15 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
 ### Workflow Details
 
-* In the Artifacts area of the workflow details (scroll down the page to see it) click on the 64-bit package (Mu3.7_xxxxxxxxx_Win64_3.x) to download it. 
+* In the Artifacts area of the workflow details (scroll down the page to see it) click on the 64-bit package (Mu3.7_xxxxxxxxx_Windows_64_3.x) to download it. 
   
-  Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win64Portable_3.x), it is also 64-bit.
+  Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Windows_64_PortableApp_3.x), it is also 64-bit.
 
   Note 1: For some configurations of Windows the 64-bit version can be problematic (e.g. missing plugins) or not suitable at all (e.g. in a 32-bit Windows 7).
-          If this happens, then use the 32-bit package (Mu3.7_xxxxxxxxx_Win32_3.x) instead.
-          Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Win32Portable_3.x), it is also 32-bit.
+          If this happens, then use the 32-bit package (Mu3.7_xxxxxxxxx_Windows_32_3.x) instead.
+          Alternativly there's now also a PortableApp (Mu3.7_xxxxxxxxx_Windows_32 PortableApp_3.x), it is also 32-bit.
 
-  Note 2: The package names will be different for MacOS (Mu3.7_xxxxxxxxx_MacOS_Apple_3.x and Mu3.7_xxxxxxxxx_MacOS_Intel_3.x]) and Linux (Mu3.7_xxxxxxxxx_Lin_aarch64_3.x, Mu3.7_xxxxxxxxx_Lin_armv7l_3.x and Mu3.7_xxxxxxxxx_Lin_x86_64_3.x). Pick the one matching your computer's operating system and CPU architecture.
+  Note 2: The package names will be different for MacOS (Mu3.7_xxxxxxxxx_macOS_Apple_3.x and Mu3.7_xxxxxxxxx_macOS_Intel_3.x]) and Linux (Mu3.7_xxxxxxxxx_Linus_aarch64_3.x, Mu3.7_xxxxxxxxx_Linux_armv7l_3.x and Mu3.7_xxxxxxxxx_Linux_x86_64_3.x). Pick the one matching your computer's operating system and CPU architecture.
   Note 3: All artifacts now use Qt 5.15, unlike 3.x up to 3.6.2, this, among other things like many bug fixes, allows for ECMAScript 7 syntax in plugins.
 
 
