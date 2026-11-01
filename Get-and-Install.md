@@ -41,6 +41,7 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
   Note 2: The package names will be different for MacOS (Mu3.7_xxxxxxxxx_macOS_Apple_3.x and Mu3.7_xxxxxxxxx_macOS_Intel_3.x]) and Linux (Mu3.7_xxxxxxxxx_Linus_aarch64_3.x, Mu3.7_xxxxxxxxx_Linux_armv7l_3.x and Mu3.7_xxxxxxxxx_Linux_x86_64_3.x). Pick the one matching your computer's operating system and CPU architecture.
   Note 3: All artifacts now use Qt 5.15, unlike 3.x up to 3.6.2, this, among other things like many bug fixes, allows for ECMAScript 7 syntax in plugins.
+  Note 4: Naming scheme of the package names may change slighltly at times (e.g. "Mac" vs. "macOS"), so use common sense ;-)
 
 
   ![image](../assets/1786669/bece3ae0-1682-4740-87c0-54be2c6cefe9)
