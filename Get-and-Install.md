@@ -1,4 +1,4 @@
-# How to get and install MuseScore 3 Evolution<a href="#note1" id="note1ref"><sup>*)</sup></a>
+# How to get and install MuseScore 3.7 Evolution<a href="#note1" id="note1ref"><sup>*)</sup></a>
 
 ## Pre-requisites for Installation
 
