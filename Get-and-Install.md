@@ -10,11 +10,11 @@
  The 7-Zip File Manager (free and open-source software, available from [7-Zip](https://www.7-zip.org/)).<br>
  If you're fine with using a PortableApp: 7-Zip is not needed, it comes as a self-extracting archive inside a .zip archive (which Windows can handle since long).
 
-* A GitHub account for downloading Musescore 3.7.0 artifacts (a free account is sufficient).
+* A GitHub account for downloading Musescore 3.7 Evolution artifacts (a free account is sufficient).
 
 * Up to date antivirus, since this is always a sensible precaution when installing software.
 
-## Installing Musescore 3.7.0
+## Installing Musescore 3.7 Evolution
 
 * The procedure is shown for Windows 10 and later and takes only a few minutes. Other O/S installations are similar, although for macOS there have been reported some mixed results, esp. for Macs using Apple silicone AKA M1/M2, so for that please check [this forum post](https://musescore.org/en/node/347226#comment-1244134). Seems the (no) sound issue has been resolved now, the lack of notarization too has been resolved now (for all builds except those for PRs)!<br>
 See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-test-builds, it describes basically the same thing, but does so also for Linux and macOS, just not specificially for MuseScore 3.7 Evolution, same goes for https://musescore.org/en/nightly-builds.
