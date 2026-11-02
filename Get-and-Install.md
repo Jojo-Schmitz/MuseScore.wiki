@@ -24,7 +24,7 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 * Click on [**Actions**](../actions) to list "All worksflows"
   ![image](../assets/1786669/2ce06e36-9e7b-48f4-8675-b0f4c70b272d)
 
-* Choose a [**3.x** workflow](../actions?query=branch%3A3.x) (preferably the top-most and most recent one) that has a green tick showing successful completion (unless you fancy testing something that may not work as it should, or the one build for nightlies, see below) and that matches your OS. There now are ['nightly builds'](../actions?query=event%3Aschedule) happening every morning at around 6am UTC (finished about 10-30 minutes later, actually scheduled for 1:20 UTC, but GitHub CI seems to act up on this and have its own mind), easily identified by the name "Build: All".
+* Choose a [**3.x** workflow](../actions?query=branch%3A3.x) (preferably the top-most and most recent one) that has a green tick showing successful completion (unless you fancy testing something that may not work as it should) and that matches your OS.
 
 * Click on the workflow **title** to link to the workflow details page (the below image needs to get updated, there's now only one workflow for all plattforms).
   ![image](../assets/1786669/884e403c-b90a-4514-bca0-076121e98d34)
