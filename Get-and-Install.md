@@ -11,7 +11,7 @@
  If you're fine with using a (Windows) PortableApp: 7-Zip is not needed, it comes as a self-extracting archive inside a .zip archive (which Windows can handle since long).
 
 * A GitHub account for downloading Musescore 3.7 Evolution artifacts (a free account is sufficient).
-   Note: no longer needed if you 'only' want the latest version
+   Note: no longer needed if you just want the latest version!
 
 * Up to date antivirus, since this is always a sensible precaution when installing software.
 
@@ -22,7 +22,7 @@
 To obtaín the latest version, go to https://github.com/Jojo-Schmitz/MuseScore/releases/tag/continuous and pick the file that matches your Operating system and architecture.
 Here the files named MuseScore-3.7.0.xxx.AppImage are for Linux, x86_64 (Intel 64-bit), aarch64 (Arm, 64-bit), armv7z (Arm, 32-bit), the files named MuseScore-3.7.0.xxx.dmg are for Mac, Apple and Intel and the files named MuseScore-3.7.0.xxx.7z and MuseScore-3.7.0.xxx.paf-exe are for Windows, the latter are PortableApps, both in a x86_64 (Windows, 64-bit) and a x86 (Windows 32-bit) Variant.
 
-To obtain versions other than the latest:
+To obtain versions other than the latest (like for testing a PR's builds or compare the latest to an older version):
 See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-test-builds, it describes basically the same thing, but does so also for Linux and macOS, just not specificially for MuseScore 3.7 Evolution, same goes for https://musescore.org/en/nightly-builds.
 
 * Navigate to the GitHub Musescore repository [Jojo-Schmitz/MuseScore](../) (well, you're here already) and **login** to GitHub.
