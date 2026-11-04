@@ -52,14 +52,17 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
   ![image](../assets/1786669/bece3ae0-1682-4740-87c0-54be2c6cefe9)
 
-### Workflow Details (for all versions, here described for Windows only though)
-
 * Download the package to the Downloads folder on your computer.
   ![image](../assets/1786669/94d2614c-a115-43fb-a665-512faf38c6f6)
 
 * Extract the **.zip** file to produce a **.7z** file
   ![image](../assets/1786669/ad590b0e-878e-4bd4-bfb1-b15bc46e20cd)
   For the PortableApp extract the **.zip** file or just the a **.exe** file from within that **.zip**.
+
+### Workflow Details (for all versions, here described for Windows only though)
+
+* Download the package to the Downloads folder on your computer.
+  ![image](../assets/1786669/94d2614c-a115-43fb-a665-512faf38c6f6)
 
 * Extract the **.7z** file to produce a folder with the same name as the **.7z** file
   ![image](../assets/1786669/18b70f32-9739-4a3b-b621-49d995bccb94)
