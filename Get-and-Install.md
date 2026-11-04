@@ -11,12 +11,18 @@
  If you're fine with using a (Windows) PortableApp: 7-Zip is not needed, it comes as a self-extracting archive inside a .zip archive (which Windows can handle since long).
 
 * A GitHub account for downloading Musescore 3.7 Evolution artifacts (a free account is sufficient).
+   Note: no longer needed if you 'only' want the latest version
 
 * Up to date antivirus, since this is always a sensible precaution when installing software.
 
 ## Installing Musescore 3.7 Evolution
 
 * The procedure is shown for Windows 10 and later and takes only a few minutes. Other O/S installations are similar, although for macOS there have been reported some mixed results, esp. for Macs using Apple silicone AKA M1/M2, so for that please check [this forum post](https://musescore.org/en/node/347226#comment-1244134). Seems the (no) sound issue has been resolved now, the lack of notarization too has been resolved now (for all builds except those for PRs)!<br>
+
+To obtaín the latest version, go to https://github.com/Jojo-Schmitz/MuseScore/releases/tag/continuous and pick the file that matches your Operating system and architecture.
+Here the files named MuseScore-3.7.0.xxx.AppImage are for Linux, x86_64 (Intel 64-bit), aarch64 (Arm, 664-bit), armv7z (Arm, 32-bit), the files named MuseScore-3.7.0.xxx.dmg are for Mac, Apple and Intel and the files named MuseScore-3.7.0.xxx.7z and MuseScore-3.7.0.xxx.paf-exe are for Windows, the latter are PortableApps, both in a x86_64 (Windows, 64-bit) and a x86 (Windows 32-bit) Variant.
+
+To obtain versions other than the latest:
 See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-test-builds, it describes basically the same thing, but does so also for Linux and macOS, just not specificially for MuseScore 3.7 Evolution, same goes for https://musescore.org/en/nightly-builds.
 
 * Navigate to the GitHub Musescore repository [Jojo-Schmitz/MuseScore](../) (well, you're here already) and **login** to GitHub.
@@ -24,12 +30,12 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 * Click on [**Actions**](../actions) to list "All worksflows"
   ![image](../assets/1786669/2ce06e36-9e7b-48f4-8675-b0f4c70b272d)
 
-* Choose a [**3.x** workflow](../actions?query=branch%3A3.x) (preferably the top-most and most recent one) that has a green tick showing successful completion (unless you fancy testing something that may not work as it should) and that matches your OS.
+* Choose a [**3.x** workflow](../actions?query=branch%3A3.x) that has a green tick showing successful completion (unless you fancy testing something that may not work as it should) and that matches your OS.
 
 * Click on the workflow **title** to link to the workflow details page (the below image needs to get updated, there's now only one workflow for all plattforms).
   ![image](../assets/1786669/884e403c-b90a-4514-bca0-076121e98d34)
 
-### Workflow Details
+### Workflow Details (for non-latest versions)
 
 * In the Artifacts area of the workflow details (scroll down the page to see it) click on the 64-bit package (Mu3.7_xxxxxxxxx_Windows_64_3.x) to download it. 
   
@@ -45,6 +51,8 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
 
 
   ![image](../assets/1786669/bece3ae0-1682-4740-87c0-54be2c6cefe9)
+
+### Workflow Details (for all versions, here described for Windows only though)
 
 * Download the package to the Downloads folder on your computer.
   ![image](../assets/1786669/94d2614c-a115-43fb-a665-512faf38c6f6)
