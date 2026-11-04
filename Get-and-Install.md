@@ -19,7 +19,7 @@
 
 * The procedure is shown for Windows 10 and later and takes only a few minutes. Other O/S installations are similar, although for macOS there have been reported some mixed results, esp. for Macs using Apple silicone AKA M1/M2, so for that please check [this forum post](https://musescore.org/en/node/347226#comment-1244134). Seems the (no) sound issue has been resolved now, the lack of notarization too has been resolved now (for all builds except those for PRs)!<br>
 
-To obtaín the latest version, go to https://github.com/Jojo-Schmitz/MuseScore/releases/tag/continuous and pick the file that matches your Operating system and architecture.
+To obtaín the latest version, go to https://github.com/Jojo-Schmitz/MuseScore/releases/tag/continuous and download the file that matches your Operating System and architecture.
 Here the files named MuseScore-3.7.0.xxx.AppImage are for Linux, x86_64 (Intel 64-bit), aarch64 (Arm, 64-bit), armv7z (Arm, 32-bit), the files named MuseScore-3.7.0.xxx.dmg are for Mac, Apple and Intel and the files named MuseScore-3.7.0.xxx.7z and MuseScore-3.7.0.xxx.paf-exe are for Windows, the latter are PortableApps, both in a x86_64 (Windows, 64-bit) and a x86 (Windows 32-bit) Variant.
 
 To obtain versions other than the latest (like for testing a PR's builds or compare the latest to an older version):
@@ -60,9 +60,6 @@ See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-tes
   For the PortableApp extract the **.zip** file or just the a **.exe** file from within that **.zip**.
 
 ### Workflow Details (for all versions, here described for Windows only though)
-
-* Download the package to the Downloads folder on your computer.
-  ![image](../assets/1786669/94d2614c-a115-43fb-a665-512faf38c6f6)
 
 * Extract the **.7z** file to produce a folder with the same name as the **.7z** file
   ![image](../assets/1786669/18b70f32-9739-4a3b-b621-49d995bccb94)
