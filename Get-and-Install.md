@@ -20,7 +20,7 @@
 * The procedure is shown for Windows 10 and later and takes only a few minutes. Other O/S installations are similar, although for macOS there have been reported some mixed results, esp. for Macs using Apple silicone AKA M1/M2, so for that please check [this forum post](https://musescore.org/en/node/347226#comment-1244134). Seems the (no) sound issue has been resolved now, the lack of notarization too has been resolved now (for all builds except those for PRs)!<br>
 
 To obtaín the latest version, go to https://github.com/Jojo-Schmitz/MuseScore/releases/tag/continuous and pick the file that matches your Operating system and architecture.
-Here the files named MuseScore-3.7.0.xxx.AppImage are for Linux, x86_64 (Intel 64-bit), aarch64 (Arm, 664-bit), armv7z (Arm, 32-bit), the files named MuseScore-3.7.0.xxx.dmg are for Mac, Apple and Intel and the files named MuseScore-3.7.0.xxx.7z and MuseScore-3.7.0.xxx.paf-exe are for Windows, the latter are PortableApps, both in a x86_64 (Windows, 64-bit) and a x86 (Windows 32-bit) Variant.
+Here the files named MuseScore-3.7.0.xxx.AppImage are for Linux, x86_64 (Intel 64-bit), aarch64 (Arm, 64-bit), armv7z (Arm, 32-bit), the files named MuseScore-3.7.0.xxx.dmg are for Mac, Apple and Intel and the files named MuseScore-3.7.0.xxx.7z and MuseScore-3.7.0.xxx.paf-exe are for Windows, the latter are PortableApps, both in a x86_64 (Windows, 64-bit) and a x86 (Windows 32-bit) Variant.
 
 To obtain versions other than the latest:
 See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-test-builds, it describes basically the same thing, but does so also for Linux and macOS, just not specificially for MuseScore 3.7 Evolution, same goes for https://musescore.org/en/nightly-builds.
