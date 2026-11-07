@@ -21,7 +21,7 @@
 
 To obtaín the latest version, go to https://github.com/Jojo-Schmitz/MuseScore/releases/tag/continuous and download the file that matches your Operating System and architecture.
 
-![image]("https://github.com/user-attachments/assets/57170554-e6ac-4980-897a-ac949d8650fc")
+![image]("../assets/1786669/57170554-e6ac-4980-897a-ac949d8650fc")
 
 Here the files named MuseScore-3.7.0.xxx.AppImage are for Linux, x86_64 (Intel 64-bit), aarch64 (Arm, 64-bit), armv7z (Arm, 32-bit), the files named MuseScore-3.7.0.xxx.dmg are for Mac, Apple and Intel and the files named MuseScore-3.7.0.xxx.7z and MuseScore-3.7.0.xxx.paf-exe are for Windows, the latter are PortableApps, both in a x86_64 (Windows, 64-bit) and a x86 (Windows 32-bit) Variant.
 
