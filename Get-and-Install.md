@@ -23,7 +23,7 @@ To obtaín the latest version, go to https://github.com/Jojo-Schmitz/MuseScore/r
 
 <img src="https://github.com/user-attachments/assets/bd04f765-833e-4b00-8db0-275120f08fdd"/>
 
-Here the files named MuseScore-3.7.0.xxx.AppImage are for Linux, x86_64 (Intel 64-bit), aarch64 (Arm, 64-bit), armv7z (Arm, 32-bit), the files named MuseScore-3.7.0.xxx.dmg are for Mac, Apple and Intel and the files named MuseScore-3.7.0.xxx.7z and MuseScore-3.7.0.xxx.paf-exe are for Windows, the latter are PortableApps, both in a x86_64 (Windows, 64-bit) and a x86 (Windows 32-bit) Variant.
+Here the files named MuseScore-3.7.0.xxx.AppImage (and MuseScore-3.7.0.xxx.AppImage.zsync) are for Linux, x86_64 (Intel 64-bit), aarch64 (Arm, 64-bit), armv7z (Arm, 32-bit), the files named MuseScore-3.7.0.xxx.dmg are for Mac, Apple and Intel and the files named MuseScore-3.7.0.xxx.7z and MuseScore-3.7.0.xxx.paf-exe are for Windows, the latter are PortableApps, both in a x86_64 (Windows, 64-bit) and a x86 (Windows 32-bit) Variant.
 
 To obtain versions other than the latest (like for testing a PR's builds or compare the latest to an older version):
 See also https://github.com/musescore/MuseScore/wiki/Downloading-and-running-test-builds, it describes basically the same thing, but does so also for Linux and macOS, just not specificially for MuseScore 3.7 Evolution, same goes for https://musescore.org/en/nightly-builds.
