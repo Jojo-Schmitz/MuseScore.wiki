@@ -11,6 +11,7 @@ Musescore 3.7.0 can be 'installed' alongside 3.6.2 and MuseScore Studio 4 (and M
 ## [How to get and install MuseScore 3 Evolution](Get-and-Install)<a href="#note1" id="note1ref"><sup>*)</sup></a>
 
 The name "Evolution" was chosen for a good reason: this is (sort of) a "rolling release", so check for updates often, at least once a week&nbsp;;-)
+In a nutshell: you'll get it from  https://github.com/Jojo-Schmitz/MuseScore/releases/tag/continuous
 
 ## [MuseScore 3 Evolution Changelog](Changelog)
 
