@@ -157,7 +157,7 @@ For a preview of the fonts, see https://elbsound.studio/music-font-comparison.ph
 ## Albums
   Still pending though, see pull request [#79](../pull/79) and its build artifacts.
 
-## Ability to import Tables it files
+## Ability to import TablEdit files
 
 ***
 <a id="note1" href="#note1ref"><sup>*)</sup></a> Instructions taken from [here](../pull/82#issuecomment-1457911746)
