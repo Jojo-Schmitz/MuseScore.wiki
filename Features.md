@@ -147,7 +147,8 @@ Note: Mu4 is able to do this too now, as of version 4.6, albeit in a slighly dif
       - [AloisenGrooveU_json.zip](../files/10932162/AloisenGrooveU_json.zip)<br>
    Note: AloisenGrooveU needs the .json file(s) from https://github.com/diedeno/SMuFL-extra to work in Mu4.6+, these may work for 3.7 too.
 
-For a preview of the fonts, see https://elbsound.studio/music-font-comparison.php.
+For a preview of the fonts, see https://elbsound.studio/music-font-comparison.php.<br>
+All non-commercial fonts have been tested and verrfied to work.
 
 ## Tab Layout improvements 
   - Allow fingering string text to affect which tablature string is attempted to apply on a linked staff/tab staff
